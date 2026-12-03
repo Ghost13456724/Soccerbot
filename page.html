@@ -1,0 +1,692 @@
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1016">
+<title>Soccer Bot</title>
+<style>
+:root{--bg:#0b1016;--panel:#141b25;--panel2:#1b2431;--line:#263140;--txt:#eaf0f6;--dim:#8f9fb3;
+  --good:#3ddc84;--mid:#f5c451;--low:#8a9bb0;--bad:#ff6b6b;--blue:#58a6ff;--ink:#062313;
+  --hero1:#11281c;--hero2:#141b25;--sel:#13251b;--r:14px}
+[data-theme=light]{--bg:#f3f5f8;--panel:#ffffff;--panel2:#eef1f5;--line:#dbe1e9;--txt:#131a22;--dim:#5d6b7c;
+  --good:#12894a;--mid:#a86a00;--low:#7a8797;--bad:#d03b3b;--blue:#2b6fd6;--ink:#ffffff;
+  --hero1:#e2f5ea;--hero2:#ffffff;--sel:#e6f6ec}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--good);outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 14px}
+.num{font-variant-numeric:tabular-nums}
+
+/* header */
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;padding:10px 0 8px}
+.brand h1{margin:0;font-size:20px;letter-spacing:.2px;flex:none}
+.brand h1 span{color:var(--good)}
+.search{position:relative;flex:1;min-width:0}
+.search input{width:100%;height:40px;padding:0 36px;border-radius:20px;border:1px solid var(--line);background:var(--panel);font-size:15px}
+.search input::placeholder{color:var(--dim)}
+.search input::-webkit-search-cancel-button{display:none}
+.search svg{position:absolute;left:12px;top:11px;width:18px;height:18px;stroke:var(--dim);fill:none;stroke-width:2}
+.search button{position:absolute;right:5px;top:5px;width:30px;height:30px;border:0;border-radius:15px;background:var(--panel2);color:var(--dim)}
+.icon{flex:none;width:40px;height:40px;border-radius:20px;border:1px solid var(--line);background:var(--panel);font-size:16px}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:1;border:0;background:none;padding:9px 12px;color:var(--dim);font-weight:600;font-size:14px;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs button.on{color:var(--txt);border-bottom-color:var(--good)}
+.tabs b{background:var(--bad);color:#fff;border-radius:9px;font-size:11px;padding:1px 6px;margin-left:4px}
+.ticker{display:flex;gap:8px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.ticker::-webkit-scrollbar{display:none}
+.tick{flex:none;border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:6px 12px;font-size:12.5px;white-space:nowrap}
+.tick em{font-style:normal;color:var(--dim);margin-right:6px}
+.tick b{color:var(--good);margin-left:8px;font-weight:600}
+
+/* layout */
+main{padding:4px 0 150px}
+section[hidden]{display:none}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.8px;color:var(--dim);margin:22px 0 8px;font-weight:600;display:flex;justify-content:space-between;align-items:baseline}
+h2 a{color:var(--good);text-transform:none;letter-spacing:0;font-weight:600;text-decoration:none;cursor:pointer}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.dim{color:var(--dim);font-size:13px}
+.empty{text-align:center;color:var(--dim);padding:28px 10px}
+.banner{background:var(--panel2);border:1px solid var(--mid);color:var(--mid);border-radius:var(--r);padding:10px 14px;font-size:13.5px;margin-bottom:10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}}
+
+/* home top */
+.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.9px;color:var(--good);font-weight:700}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:9px 14px;font-weight:600;font-size:14px}
+.btn.p{background:var(--good);border-color:var(--good);color:var(--ink)}
+.top5{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:4px 12px}
+.top5 .t5h{display:flex;justify-content:space-between;padding:8px 0 4px;font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--dim);font-weight:600}
+.t5{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:9px 0}
+.t5 .r1{display:flex;justify-content:space-between;gap:8px;font-weight:650}
+.t5 .r2{display:flex;justify-content:space-between;gap:8px;color:var(--dim);font-size:12.5px}
+.t5 .r1 span:last-child{white-space:nowrap}
+.t5 .bar{margin:6px 0 4px}
+
+/* stats */
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px;text-align:center}
+.stat b{display:block;font-size:22px}
+.stat small{color:var(--dim);font-size:11.5px;text-transform:uppercase;letter-spacing:.6px}
+
+/* filters */
+.frow{display:flex;justify-content:space-between;align-items:center;gap:10px}
+input[type=range]{width:100%;height:34px;margin:2px 0 0;accent-color:var(--good)}
+.scale{display:flex;justify-content:space-between;color:var(--dim);font-size:11px;margin-top:-4px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:12px 0 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--panel2);border-radius:17px;padding:7px 13px;font-size:13px;white-space:nowrap}
+.chip.on{background:var(--good);border-color:var(--good);color:var(--ink);font-weight:700}
+.sep{flex:none;width:1px;background:var(--line);margin:4px 2px}
+.bank{display:flex;align-items:center;gap:8px;color:var(--dim);font-size:13px}
+.bank input{width:86px;height:34px;border-radius:9px;border:1px solid var(--line);background:var(--panel2);padding:0 8px;text-align:right}
+.count{display:flex;justify-content:space-between;gap:10px;color:var(--dim);font-size:13px;margin:14px 2px 8px}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:760px){.list{grid-template-columns:1fr}}
+
+/* pick card */
+.pick{display:block;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px;min-width:0}
+.pick[role=button]{cursor:pointer}
+.pick.on{border-color:var(--good);background:var(--sel)}
+.head{display:flex;align-items:center;gap:12px}
+.ring{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--c) calc(var(--p)*1%),var(--line) 0)}
+.ring span{width:42px;height:42px;border-radius:50%;background:var(--panel);display:grid;place-items:center;font-weight:700;font-size:14px}
+.pick.on .ring span{background:var(--sel)}
+.body{flex:1;min-width:0}
+.lab{font-weight:650;font-size:15.5px;line-height:1.25}
+.sub{opacity:.88;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub2{color:var(--dim);font-size:12.5px}
+.price{flex:none;text-align:right}
+.price b{display:block;font-size:19px}
+.price small{color:var(--dim);font-size:11px}
+.price.fair b{color:var(--dim);font-weight:600}
+.extra{margin-top:10px;padding-top:9px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.books,.why{color:var(--dim);font-size:12.5px}
+.why{font-size:13px;line-height:1.5}
+.tag{align-self:flex-start;font-size:12px;padding:3px 9px;border-radius:10px;border:1px solid var(--good);color:var(--good);font-weight:600}
+.tag.w{border-color:var(--mid);color:var(--mid)}
+.news{font-size:12.5px;color:var(--mid)}
+
+/* ready-built slips */
+.slipcard{display:flex;flex-direction:column;gap:4px;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px;min-width:0}
+.slipcard .legs{color:var(--dim);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.slipcard .o{display:flex;justify-content:space-between;align-items:baseline;margin-top:4px}
+.slipcard .o b{font-size:20px}
+.slipcard .o span{color:var(--good);font-size:12.5px;font-weight:600}
+
+/* match card */
+.match{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;align-self:start;min-width:0}
+.match summary{list-style:none;cursor:pointer;padding:12px}
+.match summary::-webkit-details-marker{display:none}
+.mtop{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.chev{color:var(--dim);transition:transform .15s}
+.match[open] .chev{transform:rotate(180deg)}
+.tri{display:flex;height:26px;border-radius:8px;overflow:hidden;margin-top:10px;font-size:12px;font-weight:700}
+.seg{display:grid;place-items:center;min-width:34px;color:#07140c}
+.seg.H{background:#3ddc84}.seg.D{background:#66758a;color:#fff}.seg.A{background:#58a6ff}
+.trilab{display:flex;justify-content:space-between;color:var(--dim);font-size:11.5px;margin-top:4px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.fact{background:var(--panel2);padding:9px 6px;text-align:center}
+.fact b{display:block;font-size:15px}
+.fact small{color:var(--dim);font-size:11px}
+.formrow{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;border-top:1px solid var(--line);font-size:13px}
+.form{display:flex;gap:3px}
+.form i{width:18px;height:18px;border-radius:4px;display:grid;place-items:center;font-style:normal;font-size:10.5px;font-weight:700;color:#fff}
+.form .W{background:#1f9d57}.form .D{background:#66758a}.form .L{background:#d04a4a}
+.mrow{display:grid;grid-template-columns:minmax(0,1.5fr) 1fr 42px 74px;gap:8px;align-items:center;padding:9px 12px;border-top:1px solid var(--line);font-size:13.5px;cursor:pointer}
+.mrow.on{background:var(--sel);box-shadow:inset 3px 0 0 var(--good)}
+.mrow b{text-align:right}
+.mod{text-align:right;color:var(--dim);font-size:12.5px}
+.mod.has{color:var(--txt);font-weight:600}
+.bar{height:5px;background:var(--line);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%}
+.refline{padding:7px 12px;border-top:1px solid var(--line);font-size:13px;line-height:1.45}
+.refline.news{color:var(--mid)}
+.ghead{padding:8px 12px 4px;font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:var(--dim);border-top:1px solid var(--line);background:var(--panel2)}
+
+/* league groups and favourites */
+.grp{margin-bottom:6px}
+.grp>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:10px 2px 8px;font-weight:650}
+.grp>summary::-webkit-details-marker{display:none}
+.grp>summary .n{color:var(--dim);font-weight:500;font-size:13px;margin-left:auto}
+.grp[open]>summary .chev{transform:rotate(180deg)}
+.star{flex:none;border:0;background:none;padding:2px 6px 2px 0;font-size:18px;line-height:1;color:var(--dim)}
+.star.on{color:var(--mid)}
+.favrow{display:flex;gap:6px;flex-wrap:wrap;padding:8px 12px;border-top:1px solid var(--line)}
+.favrow .chip{padding:5px 11px}
+
+/* record */
+.tile b{font-size:20px}
+.pos{color:var(--good)}.neg{color:var(--bad)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+td,th{padding:8px 4px;border-bottom:1px solid var(--line);text-align:right}
+tr:last-child td{border-bottom:0}
+td:first-child,th:first-child{text-align:left}
+th{color:var(--dim);font-weight:500;font-size:12px}
+.grow{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.grow:last-child{border-bottom:0}
+.mark{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff}
+.mark.y{background:#1f9d57}.mark.n{background:#d04a4a}
+.grow .g1{flex:1;min-width:0}
+.grow .g1 div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* live */
+.lrow{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.lrow:last-child{border-bottom:0}
+.ltag{flex:none;width:78px;font-size:11.5px;color:var(--dim);font-weight:600}
+.ltag.in{color:var(--bad)}
+.lcard{border-bottom:1px solid var(--line)}
+.lcard:last-child{border-bottom:0}
+.lcard summary{list-style:none;cursor:pointer;border-bottom:0}
+.lcard summary::-webkit-details-marker{display:none}
+.lcard[open] .chev{transform:rotate(180deg)}
+.lteams{flex:1;display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;min-width:0}
+.lteams span:first-child{text-align:right}
+.lteams b{min-width:44px;text-align:center}
+.lbody{padding:2px 0 14px 88px;display:flex;flex-direction:column;gap:7px;align-items:flex-start}
+.lev{display:grid;grid-template-columns:44px 1fr;column-gap:8px;font-size:13.5px}
+.lev .sub2{grid-column:2}
+.lstats{max-width:320px}
+.lstats td{text-align:center!important;padding:5px 4px;font-size:13px}
+.lstats td:nth-child(2){color:var(--dim);font-size:12px}
+@media(max-width:560px){.lbody{padding-left:0}.ltag{width:64px}}
+
+/* accumulator bar */
+#slip{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--sel);border-top:2px solid var(--good);padding:10px 0 12px;max-height:70vh;overflow:auto}
+#slip .bar1{display:flex;gap:10px;align-items:center}
+#slip .txt{flex:1;font-size:13.5px;min-width:0}
+#slip .txt b{display:block;font-size:15px}
+#slip button{flex:none;background:none;border:1px solid var(--good);color:var(--good);border-radius:9px;padding:7px 11px}
+#legs{margin-top:8px;border-top:1px solid var(--line)}
+.leg{display:flex;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.leg div{flex:1;min-width:0}
+.leg button{border:0!important;color:var(--dim)!important;padding:4px 8px!important}
+footer{color:var(--dim);font-size:12px;margin-top:26px;line-height:1.5}
+
+/* phone: tabs move to a bar at the bottom, in thumb reach */
+@media(max-width:760px){
+  .tabs{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:0 4px env(safe-area-inset-bottom);gap:0}
+  .tabs button{padding:13px 2px 12px;font-size:12.5px;border-bottom:0;border-top:2px solid transparent;min-width:0}
+  .tabs button.on{border-top-color:var(--good)}
+  .brand{padding-bottom:10px}
+  #slip{bottom:calc(47px + env(safe-area-inset-bottom))}
+  main{padding-bottom:210px}
+}
+</style></head><body>
+
+<header class="top"><div class="wrap">
+  <div class="brand">
+    <h1>Soccer<span>Bot</span></h1>
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input id="q" type="search" placeholder="Search team, league or market" aria-label="Search team, league or market" autocomplete="off">
+      <button id="qx" aria-label="Clear search" hidden>&#x2715;</button>
+    </div>
+    <button class="icon" id="theme" aria-label="Switch light or dark mode">&#9680;</button>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-t="home" class="on">Home</button><button data-t="picks">Predictions</button><button data-t="matches">Matches</button>
+    <button data-t="record">Results</button><button data-t="live">Live<b id="liven" hidden></b></button>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<section id="v-home">
+  <div class="ticker" id="ticker"></div>
+  <div id="world"></div>
+  <div class="frow" style="margin:0 2px 8px"><span class="dim" id="hsub"></span><span id="hchip" style="flex:none"></span></div>
+  <div class="top5" id="top5"></div>
+  <div class="grid4" id="stats" style="margin-top:10px"></div>
+  <h2>The bot's strongest picks</h2>
+  <div class="grid3" id="strong"></div>
+  <h2>Ready-built slips <span class="dim" style="text-transform:none;letter-spacing:0">tap one to load it</span></h2>
+  <div class="grid4" id="slips"></div>
+  <h2>Best pick in each market <a data-go="picks">Every prediction</a></h2>
+  <div class="grid2" id="bymarket"></div>
+</section>
+
+<section id="v-picks" hidden>
+  <h2>Filter</h2>
+  <div class="panel">
+    <div class="frow"><span class="dim">Minimum confidence</span><b id="confv"></b></div>
+    <input type="range" id="conf" min="10" max="95" step="1" value="65" aria-label="Minimum confidence">
+    <div class="scale"><span>long shot</span><span>likely</span><span>near certain</span></div>
+    <div class="chips" id="chips"></div>
+    <div class="frow" style="margin-top:10px">
+      <span class="dim">Stakes are sized for this bankroll</span>
+      <label class="bank">Bankroll <input type="number" id="bank" value="100" min="0" inputmode="decimal"></label>
+    </div>
+  </div>
+  <div class="count"><span id="count"></span><span>Tap a pick to add it to an accumulator</span></div>
+  <div class="list" id="picks"></div>
+</section>
+
+<section id="v-matches" hidden>
+  <div class="chips" id="mchips"></div>
+  <div class="count"><span id="mcount"></span><span>Tap a match for every market</span></div>
+  <div id="matches"></div>
+</section>
+
+<section id="v-record" hidden>
+  <h2>Live record: what the bot actually said before kick-off</h2>
+  <div class="dim" id="fwdnote" style="margin-bottom:10px"></div>
+  <div class="panel" id="fwd"></div>
+  <h2>Last 30 days, re-predicted blind</h2>
+  <div class="dim" id="btnote" style="margin-bottom:10px"></div>
+  <div class="grid3" id="tiles"></div>
+  <div class="grid2">
+    <div><h2>When the bot said X%, how often did it win?</h2><div class="panel" id="bands"></div></div>
+    <div><h2>By market (picks rated 50% or higher)</h2><div class="panel" id="groups"></div></div>
+  </div>
+  <h2>Recent results: the bot's top bettable pick per match</h2>
+  <div class="panel" id="graded"></div>
+</section>
+
+<section id="v-live" hidden>
+  <div class="chips" id="lchips"></div>
+  <div id="live" style="margin-top:8px"></div>
+</section>
+
+<footer>Probabilities are estimates from a simple model, not guarantees. "Best odds" is the best bookmaker price in the feed
+(match result and over/under 2.5 goals only). "Fair price" means the feed has no bookmaker price for that market, so it shows the
+break-even price: only take a bigger one. Kick-off times are in your own time zone. 18+. Only bet what you can afford to lose.
+<span id="meta"></span></footer>
+</main>
+
+<div id="slip" hidden><div class="wrap">
+  <div class="bar1"><div class="txt"><b id="slipb"></b><span id="slipt"></span></div><button id="legsbtn">Legs</button><button id="clear">Clear</button></div>
+  <div id="legs" hidden></div>
+</div></div>
+
+<script>
+const D = __DATA__;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const pct = x => Math.round(x * 100) + "%";
+const color = p => p >= .75 ? "var(--good)" : p >= .6 ? "var(--mid)" : "var(--low)";
+const S = { group: "All", when: "all", priced: false, q: "", main: true, tiny: true, live: "all" };
+const slip = new Set(), fav = new Set();   // fav: league and team names the user starred
+const byMatch = D.matches.map(() => []); D.picks.forEach((p, i) => byMatch[p.m].push(i));
+const mtext = D.matches.map(m => (m.h + " " + m.a + " " + m.lg).toLowerCase());
+const hit = text => S.q.split(/\s+/).every(t => text.includes(t));
+const ORDER = D.picks.map((p, i) => i).sort((a, b) => D.picks[b].p - D.picks[a].p);
+const bettable = p => p.o && p.o >= D.minOdds;
+
+// kick-off times in the viewer's own time zone (the feeds are UK time / UTC)
+const hm = d => d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+const day0 = d => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+// "main leagues": top divisions are flagged by bot.py; big cups and UEFA competitions are recognised by name here
+// ponytail: a name list, so a competition the feed names differently is treated as minor; star it to keep it
+const CUPS = /uefa (champions|europa|conference|nations)|fa cup|carabao|efl cup|copa del rey|coppa italia|dfb|german cup|coupe de france|fifa world cup|club world cup/i;
+const MINOR = /women|u-?\d\d|youth|reserve/i;
+const isTop = lg => CUPS.test(lg) && !MINOR.test(lg);
+const base = lg => (lg || "Other").split(",")[0];   // "Copa del Rey, Second Round" -> "Copa del Rey"
+D.matches.forEach(m => {
+  m.top = m.top || isTop(m.lg);
+  if (!m.ko) return;
+  const d = new Date(m.ko); m.days = Math.round((day0(d) - day0(new Date())) / 864e5);
+  m.when = (m.days == 0 ? "Today" : m.days == 1 ? "Tomorrow" : d.toLocaleDateString("en-GB", { weekday: "short", day: "2-digit", month: "short" })) + " " + hm(d);
+});
+const favMatch = m => fav.has(base(m.lg)) || fav.has(m.h) || fav.has(m.a);
+const vis = mi => !S.main || D.matches[mi].top || favMatch(D.matches[mi]);   // the main-leagues switch; favourites always show
+let soonest = 0, SOON = [];
+function recalc() {   // "today" falls back to the next day that has a visible match
+  const days = D.matches.filter((m, i) => vis(i) && m.days >= 0).map(m => m.days);
+  soonest = days.length ? Math.min(...days) : 0;
+  SOON = ORDER.filter(i => vis(D.picks[i].m) && D.matches[D.picks[i].m].days == soonest);
+}
+function mainChip() {
+  const b = el("button", "chip" + (S.main ? " on" : ""), "Main leagues only");
+  b.title = "Top divisions, big cups, UEFA competitions and anything you starred"; b.onclick = () => { S.main = !S.main; save(); renderAll(); };
+  return b;
+}
+function toggleFav(name) { fav.has(name) ? fav.delete(name) : fav.add(name); save(); renderAll(); }
+function star(name) {
+  const on = fav.has(name), b = el("button", "star" + (on ? " on" : ""), on ? "★" : "☆");
+  b.setAttribute("aria-label", on ? "Remove " + name + " from favourites" : "Add " + name + " to favourites");
+  b.onclick = e => { e.preventDefault(); e.stopPropagation(); toggleFav(name); };
+  return b;
+}
+// one collapsible block per competition; favourites first, then main leagues, then the rest
+const openG = {};
+function groups(items, lg, top, hot) {
+  const g = new Map(); items.forEach(x => { const k = base(lg(x)); if (!g.has(k)) g.set(k, []); g.get(k).push(x); });
+  return [...g].map(([k, xs]) => [k, xs, fav.has(k) || xs.some(hot) ? 0 : xs.some(top) ? 1 : 2]).sort((a, b) => a[2] - b[2]);
+}
+function group(key, title, n, body, open) {
+  const d = el("details", "grp"), s = el("summary");
+  d.open = S.q ? true : key in openG ? openG[key] : open;
+  d.ontoggle = () => { if (!S.q) openG[key] = d.open; };
+  s.append(star(title), el("span", "", title), el("span", "n num", n), el("span", "chev", "▾")); d.append(s, body);
+  return d;
+}
+
+function stake(p, o) {
+  const bank = +$("bank").value || 0, edge = p * o - 1;
+  return edge <= 0 ? 0 : Math.min(D.kelly * edge / (o - 1), D.maxStake) * bank;
+}
+function button(e, fn) {
+  e.setAttribute("role", "button"); e.tabIndex = 0; e.onclick = fn;
+  e.onkeydown = ev => { if (ev.key == "Enter" || ev.key == " ") { ev.preventDefault(); fn(); } };
+}
+function sync(i) { document.querySelectorAll('[data-i="' + i + '"]').forEach(e => e.classList.toggle("on", slip.has(i))); }
+function toggle(i) { slip.has(i) ? slip.delete(i) : slip.add(i); sync(i); renderSlip(); }
+function setSlip(list) { const old = [...slip]; slip.clear(); list.forEach(i => slip.add(i)); [...old, ...list].forEach(sync); renderSlip(); }
+function go(tab) {
+  [...$("tabs").children].forEach(b => b.classList.toggle("on", b.dataset.t == tab));
+  ["home", "picks", "matches", "record", "live"].forEach(x => $("v-" + x).hidden = x != tab);
+  window.scrollTo(0, 0);
+}
+function bar(p) { const b = el("div", "bar"), f = el("i"); f.style.width = pct(p); f.style.background = color(p); b.append(f); return b; }
+function formBadges(f) { const d = el("span", "form"); [...(f || "")].forEach(c => d.append(el("i", c, c))); return d; }
+
+function why(p, m) {
+  const [xh, xa, xc, xy] = m.x, out = [];
+  const goals = m.h + " " + xh.toFixed(1) + ", " + m.a + " " + xa.toFixed(1);
+  if (p.g == "Corners" && xc) out.push("The model projects " + xc.toFixed(1) + " corners in this match.");
+  else if (p.g == "Cards" && xy) out.push("The model projects " + xy.toFixed(1) + " yellow cards in this match.");
+  else if (p.g == "Goals") out.push("The model projects " + (xh + xa).toFixed(1) + " goals (" + goals + ").");
+  else out.push("Projected goals: " + goals + ".");
+  if (p.g == "Cards" && m.ref && m.ref.y) out.push("Referee " + m.ref.name + " averages " + m.ref.y + " yellows a game (league " + m.ref.ly + ").");
+  if (m.mnews) out.push("Around the match: " + m.mnews + ".");
+  if (m.fh || m.fa) out.push("Last five: " + m.h + " " + (m.fh || "n/a") + ", " + m.a + " " + (m.fa || "n/a") + ".");
+  if (p.o) { const fair = 1 / p.p;
+    out.push("Fair price " + fair.toFixed(2) + "; the best bookmaker price is " + p.o.toFixed(2) + ", " +
+      (p.o > fair * 1.03 ? "above" : p.o < fair * .97 ? "below" : "about level with") + " it."); }
+  return out.join(" ");
+}
+
+function pickCard(i, opt = {}) {
+  const p = D.picks[i], m = D.matches[p.m], c = el("div", "pick" + (slip.has(i) ? " on" : ""));
+  if (opt.kicker) c.append(el("div", "kicker", opt.kicker));
+  const head = el("div", "head"), ring = el("div", "ring"), body = el("div", "body"), price = el("div", "price" + (p.o ? "" : " fair"));
+  if (opt.kicker) head.style.marginTop = "8px";
+  ring.style.setProperty("--p", Math.round(p.p * 100)); ring.style.setProperty("--c", color(p.p));
+  ring.append(el("span", "num", pct(p.p)));
+  body.append(el("div", "lab", p.l), el("div", "sub", m.h + " v " + m.a), el("div", "sub2", m.lg + " · " + m.when));
+  price.append(el("b", "num", (p.o || 1 / p.p).toFixed(2)), el("small", "", p.o ? "best odds" : "fair price"));
+  head.append(ring, body, price); c.append(head);
+  const extra = el("div", "extra");
+  if (opt.why) extra.append(el("div", "why", why(p, m)));
+  if (p.b) extra.append(el("div", "books", p.b));
+  // "value bet" tags removed 2026-12-02: backing them lost 17-30% in two 30-day backtests (see Results tab)
+  if (m.n) extra.append(el("div", "news", "News: " + m.n));
+  if (extra.children.length) c.append(extra);
+  c.dataset.i = i; button(c, () => toggle(i));
+  return c;
+}
+
+function matchCard(mi) {
+  const m = D.matches[mi], d = el("details", "match"), s = el("summary"), top = el("div", "mtop"), t = el("div");
+  d.dataset.mi = mi;
+  const prob = k => { const i = byMatch[mi].find(i => D.picks[i].k == k); return i == null ? 0 : D.picks[i].p; };
+  t.append(el("div", "lab", m.h + " v " + m.a), el("div", "sub2", m.lg + " · " + m.when));
+  top.append(t, el("span", "chev", "▾")); s.append(top);
+  const tri = el("div", "tri num"), lab = el("div", "trilab");
+  ["H", "D", "A"].forEach(k => { const seg = el("div", "seg " + k, pct(prob(k))); seg.style.flex = Math.max(prob(k), .01); tri.append(seg); });
+  lab.append(el("span", "", m.h), el("span", "", "Draw"), el("span", "", m.a));
+  s.append(tri, lab);
+  if (m.n) { const n = el("div", "news", "News: " + m.n); n.style.marginTop = "8px"; s.append(n); }
+  d.append(s);
+  const facts = el("div", "facts");
+  [[m.x[0].toFixed(1) + " – " + m.x[1].toFixed(1), "projected goals"], [m.x[2] ? m.x[2].toFixed(1) : "n/a", "projected corners"],
+   [m.x[3] ? m.x[3].toFixed(1) : "n/a", "projected yellows"]].forEach(([v, l]) => { const f = el("div", "fact"); f.append(el("b", "num", v), el("small", "", l)); facts.append(f); });
+  d.append(facts);
+  const fr = el("div", "favrow");
+  [m.h, m.a].forEach(t => { const b = el("button", "chip" + (fav.has(t) ? " on" : ""), (fav.has(t) ? "★ " : "☆ ") + t);
+    b.setAttribute("aria-pressed", fav.has(t)); b.title = "Favourite teams always show and sort first"; b.onclick = () => toggleFav(t); fr.append(b); });
+  d.append(fr);
+  [[m.h, m.fh], [m.a, m.fa]].forEach(([name, f]) => { if (!f) return; const r = el("div", "formrow"); r.append(el("span", "", name + " · last " + f.length), formBadges(f)); d.append(r); });
+  if (m.src == "espn") d.append(el("div", "refline", "Built from bookmaker prices only: this league is outside the bot's history, so there is no form, corners, cards, referee or news here."));
+  if (m.ref || m.mnews) {
+    d.append(el("div", "ghead", m.ref ? "Referee · " + m.ref.name : "Around the match"));
+    if (m.ref) m.ref.lines.forEach(t => d.append(el("div", "refline", t)));
+    (m.refnews || []).forEach(t => d.append(el("div", "refline news", "Referee in the news: " + t)));
+    if (m.mnews) d.append(el("div", "refline news", "Around the match: " + m.mnews));
+  }
+  let g = "";
+  byMatch[mi].forEach(i => {
+    const p = D.picks[i];
+    if (p.g != g) { g = p.g; d.append(el("div", "ghead", g)); }
+    const r = el("div", "mrow" + (slip.has(i) ? " on" : ""));
+    r.append(el("span", "", p.l), bar(p.p), el("b", "num", pct(p.p)), el("span", "mod num" + (p.o ? " has" : ""), p.o ? p.o.toFixed(2) : "fair " + (1 / p.p).toFixed(2)));
+    r.dataset.i = i; button(r, () => toggle(i)); d.append(r);
+  });
+  return d;
+}
+
+function combo(list) {
+  let prob = 1, price = 1, priced = true, same = false; const seen = new Set();
+  for (const i of list) { const p = D.picks[i]; prob *= p.p; if (p.o) price *= p.o; else priced = false; if (seen.has(p.m)) same = true; seen.add(p.m); }
+  return { prob, price: priced ? price : 1 / prob, priced, same };
+}
+function renderSlip() {
+  const s = $("slip");
+  if (!slip.size) { s.hidden = true; $("legs").hidden = true; return; }
+  s.hidden = false;
+  const c = combo(slip);
+  $("slipb").textContent = "Accumulator · " + slip.size + (slip.size == 1 ? " leg" : " legs") + " · " + (c.prob * 100).toFixed(1) + "% to win";
+  let t;
+  if (c.priced) { const ev = c.prob * c.price - 1;
+    t = "Odds " + c.price.toFixed(2) + " · expected return " + (ev > 0 ? "+" : "") + Math.round(ev * 100) + "% · stake " + stake(c.prob, c.price).toFixed(2);
+  } else t = "Fair odds " + c.price.toFixed(2) + ". A leg has no bookmaker price, so only take a bigger price than this.";
+  if (c.same) t += " Two legs are from the same match, so the real chance differs.";
+  $("slipt").textContent = t;
+  $("legs").replaceChildren(...[...slip].map(i => { const p = D.picks[i], m = D.matches[p.m], r = el("div", "leg"), d = el("div"), x = el("button", "", "✕");
+    d.append(el("b", "", p.l), el("div", "sub2", m.h + " v " + m.a + " · " + pct(p.p) + " · " + (p.o ? p.o.toFixed(2) : "fair " + (1 / p.p).toFixed(2))));
+    x.setAttribute("aria-label", "Remove " + p.l); x.onclick = () => toggle(i); r.append(d, x); return r; }));
+}
+
+function renderPicks() {
+  const min = $("conf").value / 100;
+  $("confv").textContent = pct(min) + " or higher";
+  const list = ORDER.filter(i => {
+    const p = D.picks[i], m = D.matches[p.m];
+    return p.p >= min && (S.group == "All" || p.g == S.group) && (S.when == "all" || m.days == +S.when) && (!S.priced || p.o)
+      && (S.q || vis(p.m)) && (!S.tiny || (p.o || 1 / p.p) >= D.minOdds)   // near-certain picks that pay nothing are noise
+      && hit(mtext[p.m] + " " + p.l.toLowerCase() + " " + p.g.toLowerCase());
+  });
+  $("count").textContent = list.length + (list.length == 1 ? " prediction" : " predictions") + (list.length > 150 ? ", top 150 shown" : "");
+  $("picks").replaceChildren(...list.slice(0, 150).map(i => pickCard(i)));
+  if (!list.length) { const e = el("div", "empty", S.q ? "Nothing matches \"" + S.q + "\" with these filters. Try a lower confidence or a different search." : "Nothing this confident. Slide the scale down.");
+    e.style.gridColumn = "1/-1"; $("picks").append(e); }
+}
+function renderMatches() {
+  const all = D.matches.map((m, i) => i).filter(i => hit(mtext[i])), M = i => D.matches[i];
+  const list = all.filter(i => S.q || vis(i)).sort((a, b) => (M(a).ko || "").localeCompare(M(b).ko || ""));
+  $("mchips").replaceChildren(mainChip());
+  $("mcount").textContent = list.length + (list.length == 1 ? " match" : " matches") +
+    (all.length > list.length ? " · " + (all.length - list.length) + " more in other leagues" : "");
+  $("matches").replaceChildren(...groups(list, i => M(i).lg, i => M(i).top, i => favMatch(M(i))).map(([k, xs, rank]) => {
+    const b = el("div", "list"); b.append(...xs.map(matchCard)); return group("m:" + k, k, xs.length, b, rank < 2); }));
+  if (!list.length) $("matches").append(el("div", "empty", S.q ? "No upcoming match for \"" + S.q + "\"." : "No matches in the main leagues right now. Turn off \"Main leagues only\" to see the rest."));
+}
+// live feed names differ from the fixture feed ("Manchester United" vs "Man United"): match on a shared word stem
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/'/g, " ").split(/\s+/);
+const sameTeam = (ours, theirs) => { const T = norm(theirs);
+  return norm(ours).some(t => t.length >= 4 && T.some(x => x.length >= 4 && (x.startsWith(t) || t.startsWith(x)))); };
+const fixtureFor = L => D.matches.findIndex(m => sameTeam(m.h, L.h) && sameTeam(m.a, L.a));
+function openMatch(mi) {
+  $("q").value = D.matches[mi].h; $("q").oninput(); go("matches");
+  const f = [...document.querySelectorAll("#matches details.match")].find(d => d.dataset.mi == mi); if (f) f.open = true;
+}
+const liveOpen = new Set();
+function liveCard(L) {
+  const key = L.h + "|" + L.a, d = el("details", "lcard"), s = el("summary", "lrow"), mid = el("span", "lteams");
+  d.open = liveOpen.has(key); d.ontoggle = () => d.open ? liveOpen.add(key) : liveOpen.delete(key);
+  mid.append(el("span", "", L.h), el("b", "num", L.state == "pre" ? "v" : L.hs + " - " + L.as), el("span", "", L.a));
+  s.append(el("span", "ltag" + (L.state == "in" ? " in" : ""), L.state == "pre" && L.ko ? hm(new Date(L.ko)) : L.tag), mid, el("span", "chev", "▾")); d.append(s);
+  const body = el("div", "lbody");
+  L.events.forEach(e => { const r = el("div", "lev"); r.append(el("b", "num", e.min), el("span", "", e.type + (e.who ? " · " + e.who : "")), el("span", "sub2", e.team)); body.append(r); });
+  if (L.state != "pre" && !L.events.length) body.append(el("div", "sub2", "No goals or cards yet."));
+  if (L.stats.some(s => +s[1] || +s[2])) { const t = el("table", "num");  // some leagues send all zeros: hide those
+    L.stats.forEach(([label, h, a]) => { const tr = el("tr"); tr.append(el("td", "", h), el("td", "", label), el("td", "", a)); t.append(tr); }); t.className = "num lstats"; body.append(t); }
+  if (L.venue) body.append(el("div", "sub2", "Venue: " + L.venue));
+  const mi = fixtureFor(L);
+  if (mi >= 0) { const m = D.matches[mi], p = k => { const i = byMatch[mi].find(i => D.picks[i].k == k); return i == null ? "-" : pct(D.picks[i].p); };
+    body.append(el("div", "sub2", "Bot's pre-match view: " + m.h + " " + p("H") + " · draw " + p("D") + " · " + m.a + " " + p("A") + " · over 2.5 " + p("O") + " · BTTS " + p("BTTS")));
+    const b = el("button", "btn", "Open the bot's predictions"); b.onclick = () => openMatch(mi); body.append(b);
+  } else body.append(el("div", "sub2", "The bot has no prediction for this match (league not in its feed)."));
+  d.append(body);
+  return d;
+}
+function renderLive() {
+  const order = { in: 0, pre: 1, post: 2 };
+  const fx = L => { const mi = fixtureFor(L); return mi < 0 ? null : D.matches[mi]; };
+  const Ltop = L => isTop(L.lg || "") || !!(fx(L) || {}).top;
+  const Lfav = L => fav.has(base(L.lg)) || fav.has(L.h) || fav.has(L.a) || !!(fx(L) && favMatch(fx(L)));
+  const pool = D.live.filter(L => hit((L.h + " " + L.a + " " + (L.lg || "")).toLowerCase()) && (S.q || !S.main || Ltop(L) || Lfav(L)));
+  const rows = pool.filter(L => S.live == "all" || L.state == S.live)
+    .sort((a, b) => order[a.state] - order[b.state] || (a.ko || "").localeCompare(b.ko || ""));
+  $("lchips").replaceChildren(...[["all", "All"], ["in", "Live"], ["post", "Finished"], ["pre", "Upcoming"]].map(([k, label]) => {
+    const n = k == "all" ? pool.length : pool.filter(L => L.state == k).length, b = el("button", "chip" + (S.live == k ? " on" : ""), label + " (" + n + ")");
+    b.onclick = () => { S.live = k; renderLive(); }; return b; }), el("span", "sep"), mainChip());
+  $("live").replaceChildren(...groups(rows, L => L.lg, Ltop, L => L.state == "in" || Lfav(L)).map(([k, xs]) => {
+    const b = el("div", "panel"); b.style.padding = "2px 14px"; b.append(...xs.map(liveCard)); return group("l:" + k, k, xs.length, b, true); }));
+  if (!rows.length) $("live").append(el("div", "empty", S.q ? "No live match for \"" + S.q + "\"." :
+    pool.length ? "Nothing in this list right now." : S.main ? "No main-league matches on the live feed today. Turn off \"Main leagues only\" to see the rest." : "No matches on the live feed right now."));
+  const n = pool.filter(L => L.state == "in").length;
+  $("liven").hidden = !n; $("liven").textContent = n;
+  const tile = $("livestat"); if (tile) tile.textContent = n;
+}
+async function pollLive() {
+  // straight from the scores feed (it allows any page to read it), so this also works on the static cloud copy.
+  // Same shape as live_events() in bot.py: keep the two in step.
+  try {
+    const r = await fetch("https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard", { cache: "no-store" });
+    if (!r.ok) return;
+    const STATS = [["possessionPct", "Possession %"], ["totalShots", "Shots"], ["shotsOnTarget", "On target"], ["wonCorners", "Corners"], ["foulsCommitted", "Fouls"]];
+    D.live = ((await r.json()).events || []).map(e => {
+      const c = e.competitions[0], t = {}, ids = {}, state = c.status.type.state;
+      c.competitors.forEach(x => { t[x.homeAway] = x; ids[x.team.id] = x.team.displayName; });
+      const stat = x => Object.fromEntries((x.statistics || []).map(v => [v.name, v.displayValue || ""]));
+      const sh = stat(t.home), sa = stat(t.away), sc = x => state == "pre" ? "" : (x.score || "");
+      return { state, tag: state == "in" ? "LIVE " + (c.status.displayClock || "") : state == "post" ? "FT" : e.date.slice(11, 16) + " UTC",
+        h: t.home.team.displayName, a: t.away.team.displayName, hs: sc(t.home), as: sc(t.away), venue: (c.venue || {}).fullName || "", ko: e.date,
+        lg: c.altGameNote || ((e.season || {}).slug || "").split("-").slice(2).join(" ").replace(/\b\w/g, ch => ch.toUpperCase()),
+        events: (c.details || []).map(d => ({ min: (d.clock || {}).displayValue || "", type: (d.type || {}).text || "",
+          team: ids[(d.team || {}).id] || "", who: ((d.athletesInvolved || [])[0] || {}).displayName || "" })),
+        stats: state == "pre" ? [] : STATS.map(([k, label]) => [label, sh[k] || "", sa[k] || ""]) };
+    });
+    renderLive();
+  } catch (e) {}
+}
+setInterval(pollLive, 30000); pollLive();
+
+function table(rows, first) {
+  const t = el("table", "num"), h = el("tr");
+  [first, "Picks", "Bot said", "Actually won"].forEach(x => h.append(el("th", "", x))); t.append(h);
+  rows.forEach(r => { const tr = el("tr");
+    [r.name, r.n, r.n ? pct(r.exp) : "-", r.n ? pct(r.hit) : "-"].forEach(x => tr.append(el("td", "", x))); t.append(tr); });
+  return t;
+}
+function chip(text, isOn, fn) { const b = el("button", "chip" + (isOn() ? " on" : ""), text); b.onclick = () => { fn(); drawChips(); renderPicks(); }; return b; }
+function drawChips() {
+  const day = (label, v) => chip(label, () => S.when == v, () => S.when = S.when == v ? "all" : v);
+  $("chips").replaceChildren(
+    ...["All", ...new Set(D.picks.map(p => p.g))].map(g => chip(g, () => S.group == g, () => S.group = g)),
+    el("span", "sep"), day("Today", "0"), day("Tomorrow", "1"),
+    chip("With bookmaker odds", () => S.priced, () => S.priced = !S.priced),
+    chip("Hide odds under " + D.minOdds.toFixed(2), () => S.tiny, () => { S.tiny = !S.tiny; save(); }), mainChip());
+}
+
+// distinct-match helpers for the home page
+function bestOf(filter, n, pool = SOON) {
+  const seen = new Set(), out = [];
+  for (const i of pool) { const p = D.picks[i]; if (seen.has(p.m) || !filter(p)) continue; seen.add(p.m); out.push(i); if (out.length == n) break; }
+  return out;
+}
+function toOdds(target) {  // most confident bettable picks, one per match, until the combined price reaches the target
+  const out = []; let price = 1; const seen = new Set();
+  for (const i of SOON) { const p = D.picks[i]; if (!bettable(p) || seen.has(p.m)) continue; out.push(i); seen.add(p.m); price *= p.o; if (price >= target) return out; }
+  return [];
+}
+
+function home() {
+  const dayName = soonest == 0 ? "today" : soonest == 1 ? "tomorrow" : "next match day";
+  ["ticker", "top5", "stats", "strong", "slips", "bymarket"].forEach(id => $(id).replaceChildren());   // re-run when a switch changes
+  $("hsub").textContent = "Updated " + D.built;
+  $("hchip").replaceChildren(mainChip());
+  D.matches.forEach((m, mi) => { if (m.days != soonest || !vis(mi)) return; const i = bestOf(p => p.m == mi && bettable(p), 1)[0], b = el("button", "tick");
+    b.append(el("em", "", m.when.split(" ").pop()), document.createTextNode(m.h + " v " + m.a));
+    if (i != null) b.append(el("b", "", D.picks[i].l + " · " + D.picks[i].o.toFixed(2)));
+    b.onclick = () => openMatch(mi);
+    $("ticker").append(b); });
+  const t5 = bestOf(bettable, 5), h = el("div", "t5h");
+  h.append(el("span", "", "Top 5 bettable picks " + dayName), el("span", "", "chance · odds")); $("top5").append(h);
+  t5.forEach(i => { const p = D.picks[i], m = D.matches[p.m], b = el("button", "t5" + (slip.has(i) ? " on" : "")), r1 = el("div", "r1"), r2 = el("div", "r2");
+    r1.append(el("span", "", p.l), el("span", "num", pct(p.p) + " · " + p.o.toFixed(2)));
+    r2.append(el("span", "", m.h + " v " + m.a), el("span", "", m.lg + " · " + m.when.split(" ").pop()));
+    b.append(r1, bar(p.p), r2); b.onclick = () => toggle(i); $("top5").append(b); });
+  if (!t5.length) $("top5").append(el("div", "empty", "No bookmaker prices in the feed yet."));
+
+  const conf = D.bt.bands.filter(b => parseInt(b.name) >= 60), n = conf.reduce((a, b) => a + b.n, 0);
+  const liveNow = D.live.filter(L => L.state == "in").length;
+  [[n ? pct(conf.reduce((a, b) => a + b.hit * b.n, 0) / n) : "-", "Hit rate, 60%+ picks, 30 days"], [SOON.length, "Predictions " + dayName],
+   [liveNow, "Live now"], [D.bt.matches, "Matches graded, 30 days"]].forEach(([v, l]) => { const s = el("div", "stat"), b = el("b", "num", v);
+     if (l == "Live now") { b.id = "livestat"; s.style.cursor = "pointer"; s.onclick = () => go("live"); }
+     s.append(b, el("small", "", l)); $("stats").append(s); });
+
+  bestOf(bettable, 3).forEach((i, n) => $("strong").append(pickCard(i, { kicker: n ? "Rated #" + (n + 1) : "Bet of the day", why: true })));
+  if (!$("strong").children.length) $("strong").append(el("div", "empty", "No bookmaker prices in the feed yet."));
+
+  [["Banker", bestOf(bettable, 1)], ["2 odds", toOdds(2)], ["5 odds acca", toOdds(5)], ["BTTS acca", bestOf(p => p.k == "BTTS", 3)],
+   ["Over 2.5 acca", bestOf(p => p.k == "O", 3)], ["Home wins", bestOf(p => p.k == "H", 3)], ["Double chance", bestOf(p => p.k == "1X" || p.k == "X2", 3)],
+   ["Corners treble", bestOf(p => p.g == "Corners", 3)]].forEach(([name, list]) => {
+    if (!list.length) return;
+    const c = combo(list), b = el("button", "slipcard"), o = el("div", "o");
+    o.append(el("b", "num", (c.priced ? "" : "fair ") + c.price.toFixed(2)), el("span", "", pct(c.prob) + " to win"));
+    b.append(el("div", "kicker", name), el("div", "", list.length + (list.length == 1 ? " selection" : " selections")),
+      el("div", "legs", list.map(i => D.picks[i].l).join(" · ")), o);
+    b.title = list.map(i => D.picks[i].l + " (" + D.matches[D.picks[i].m].h + " v " + D.matches[D.picks[i].m].a + ")").join(", ");
+    b.onclick = () => { setSlip(list); $("legs").hidden = false; };
+    $("slips").append(b); });
+
+  [...new Set(D.picks.map(p => p.g))].forEach(g => { const i = bestOf(p => p.g == g && (p.o || 1 / p.p) >= D.minOdds, 1)[0]; if (i != null) $("bymarket").append(pickCard(i, { kicker: g + " pick", why: true })); });
+}
+function renderAll() { recalc(); home(); drawChips(); renderPicks(); renderMatches(); renderLive(); }
+
+// setup
+$("meta").textContent = " Updated " + D.built + (D.researched ? " · news read " + D.researched.replace("T", " ") : "") + ".";
+if (D.world) $("world").append(el("div", "banner", "This week: " + D.world));
+let store = {}; try { store = JSON.parse(localStorage.getItem("soccerbot") || "{}"); } catch (e) {}
+if (store.conf) $("conf").value = store.conf; if (store.bank) $("bank").value = store.bank;
+if (store.theme) document.documentElement.dataset.theme = store.theme;
+if (store.main === false) S.main = false; if (store.tiny === false) S.tiny = false; (store.fav || []).forEach(x => fav.add(x));
+function save() { try { localStorage.setItem("soccerbot", JSON.stringify({ conf: $("conf").value, bank: $("bank").value,
+  theme: document.documentElement.dataset.theme, main: S.main, tiny: S.tiny, fav: [...fav] })); } catch (e) {} }
+$("theme").onclick = () => { document.documentElement.dataset.theme = document.documentElement.dataset.theme == "dark" ? "light" : "dark"; save(); };
+$("conf").oninput = () => { save(); renderPicks(); };
+$("bank").oninput = () => { save(); renderPicks(); renderSlip(); };
+$("q").oninput = () => { S.q = $("q").value.trim().toLowerCase(); $("qx").hidden = !S.q; renderPicks(); renderMatches(); renderLive();
+  if (S.q && !$("v-home").hidden) go("picks"); };
+$("qx").onclick = () => { $("q").value = ""; $("q").oninput(); $("q").focus(); };
+$("clear").onclick = () => setSlip([]);
+$("legsbtn").onclick = () => { $("legs").hidden = !$("legs").hidden; };
+$("tabs").onclick = e => { const b = e.target.closest("button"); if (b) go(b.dataset.t); };
+document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => go(b.dataset.go));
+
+const fw = D.fwd;
+$("fwdnote").textContent = "Every prediction is saved before kick-off and marked when the result comes in, news adjustments and all. " +
+  (fw.since ? "Logging since " + fw.since + ": " + fw.matches + " matches marked, " + fw.pending + " waiting for a result." : "");
+if (fw.matches) { const r = fw.roi_conf;
+  $("fwd").append(table(fw.bands, "Confidence"), el("div", "dim", "Backing every 60%+ pick with a bookmaker price: " + r.n + " bets, return " +
+    (r.n ? (r.roi > 0 ? "+" : "") + (r.roi * 100).toFixed(1) + "%" : "-")));
+} else $("fwd").append(el("div", "empty", "Nothing marked yet. This fills in as the matches logged today finish; check back tomorrow."));
+const bt = D.bt, sign = x => (x > 0 ? "+" : "") + (x * 100).toFixed(1) + "%";
+$("btnote").textContent = bt.matches + " finished matches, each predicted using only results from before it was played. News research is not replayed.";
+[["Backing every pick rated 60%+", bt.roi_conf], ["Backing the value bets", bt.roi_value], ["Backing the unusually big value bets", bt.roi_suspect]].forEach(([t, r]) => {
+  const tile = el("div", "stat tile"); tile.append(el("b", "num " + (r.roi >= 0 ? "pos" : "neg"), r.n ? sign(r.roi) : "-"), el("small", "", t + " (" + r.n + " bets)")); $("tiles").append(tile); });
+$("bands").append(table(bt.bands, "Confidence"));
+$("groups").append(table(bt.groups, "Market"));
+const won = bt.graded.filter(g => g.won).length;
+if (bt.graded.length) $("graded").append(el("div", "dim", "Last " + bt.graded.length + " shown: " + won + " won, " + (bt.graded.length - won) + " lost."));
+bt.graded.forEach(g => { const r = el("div", "grow"), d = el("div", "g1");
+  d.append(el("div", "", g.t), el("div", "sub2", g.day + " · " + g.l + " · " + pct(g.p)));
+  r.append(el("span", "mark " + (g.won ? "y" : "n"), g.won ? "✓" : "✗"), d, el("b", "num", g.o ? g.o.toFixed(2) : "")); $("graded").append(r); });
+if (!bt.graded.length) $("graded").append(el("div", "empty", "No graded matches in the feed yet."));
+
+renderAll(); renderSlip();
+</script></body></html>

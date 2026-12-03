@@ -1,0 +1,21 @@
+{
+  "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
+  "_updated": "2026-12-03T12:05",
+  "_world": "",
+  "_refs": {
+    "P Tierney": [
+      "Paul Tierney to referee Tottenham vs Fulham, Spurs' first game under him since 2024 - \u61c2\u7403\u5e1d"
+    ]
+  },
+  "_matches": {
+    "Tottenham v Fulham": ""
+  },
+  "Tottenham": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Fulham": {
+    "mult": 0.94,
+    "note": "staff_change: Jes\u00fas Rueda appointed as Fulham's new Assistant Manager"
+  }
+}
