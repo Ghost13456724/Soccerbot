@@ -853,9 +853,10 @@ def serve(port=8000):
 
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
-            body = state["html"].encode("utf-8")  # live scores: the page reads the scores feed itself
+            static = {"/manifest.json": "application/json", "/icon.png": "image/png"}.get(self.path)  # home-screen install files
+            body = (HTML.parent / "docs" / self.path[1:]).read_bytes() if static else state["html"].encode("utf-8")
             self.send_response(200)
-            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Type", static or "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
             self.wfile.write(body)
