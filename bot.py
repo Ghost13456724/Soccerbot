@@ -800,7 +800,7 @@ def page():
         entries[f'fd|{r["Div"]}|{r["Date"]}|{h}'] = {
             "ko": ko.isoformat(), "t": f"{h} v {a}", "div": r["Div"], "d": r["Date"], "h": h,
             "p": {k: round(v, 4) for k, v in m["p"].items()}, "o": {k: o for k in COL if (o := odds(r, "Max", k))}}
-        matches.append({"h": h, "a": a, "lg": LEAGUES.get(r["Div"], r["Div"]), "when": f'{day} {r.get("Time", "")}'.strip(),
+        matches.append({"id": f'fd|{r["Div"]}|{r["Date"]}|{h}', "h": h, "a": a, "lg": LEAGUES.get(r["Div"], r["Div"]), "when": f'{day} {r.get("Time", "")}'.strip(),
                         "n": m["note"], "days": days, "ko": ko.isoformat() + "Z", "top": r["Div"] in TOP_DIVS, "x": [round(v, 2) for v in m["x"]],
                         "fh": forms(r["Div"]).get(h, ""), "fa": forms(r["Div"]).get(a, ""),
                         "ref": ref_profile(r["Div"], r.get("Referee"), h, a),
@@ -812,7 +812,7 @@ def page():
                           "b": " · ".join(f"{n} {x:.2f}" for b, n in BOOKS.items() if (x := odds(r, b, k)))})
     for e in espn_matches([(m["r"]["HomeTeam"], m["r"]["AwayTeam"]) for m in ms]):
         i, h, a = len(matches), e["h"], e["a"]
-        matches.append({"h": h, "a": a, "lg": e["lg"], "when": f'{dayname(e["ko"].date())} {e["ko"]:%H:%M}', "n": "",
+        matches.append({"id": e["id"], "h": h, "a": a, "lg": e["lg"], "when": f'{dayname(e["ko"].date())} {e["ko"]:%H:%M}', "n": "",
                         "days": (e["ko"].date() - today).days, "ko": e["ko"].isoformat() + "Z", "x": [round(v, 2) for v in e["x"]], "fh": "", "fa": "",
                         "ref": None, "refnews": [], "mnews": "", "src": "espn"})
         own = {"H": f"{h} to win", "A": f"{a} to win", "1X": f"{h} or draw", "X2": f"{a} or draw"}
@@ -827,8 +827,13 @@ def page():
         pool = [i for i, pk in enumerate(picks) if pk["o"] and pk["o"] >= MIN_ODDS and matches[pk["m"]]["days"] <= days]
         if pool:
             best[label] = max(pool, key=lambda i: picks[i]["p"])
+    fwd = record_update(entries)
+    # results by match id for the page's "My slips": [markets that won, markets that lost], last three weeks
+    cut = (datetime.now() - timedelta(days=21)).isoformat()
+    res = {k: [",".join(m for m, v in e["res"].items() if v), ",".join(m for m, v in e["res"].items() if not v)]
+           for k, e in json.loads(RECORD.read_text(encoding="utf-8")).items() if e.get("res") and e["ko"] > cut}
     data = {"built": f"{datetime.now():%a %d %b %H:%M}", "researched": ctx.get("_updated", ""), "world": ctx.get("_world", ""),
-            "matches": matches, "picks": picks, "best": best, "bt": backtest(30), "live": live_events(), "fwd": record_update(entries),
+            "matches": matches, "picks": picks, "best": best, "bt": backtest(30), "live": live_events(), "fwd": fwd, "res": res,
             "kelly": KELLY, "maxStake": MAX_STAKE, "minEdge": MIN_EDGE, "suspect": SUSPECT, "minOdds": MIN_ODDS}
     return HTML.read_text(encoding="utf-8").replace("__DATA__", json.dumps(data).replace("</", "<\\/"))  # no </script> breakout from news text
 

@@ -160,6 +160,11 @@ input[type=range]{width:100%;height:34px;margin:2px 0 0;accent-color:var(--good)
 .favrow{display:flex;gap:6px;flex-wrap:wrap;padding:8px 12px;border-top:1px solid var(--line)}
 .favrow .chip{padding:5px 11px}
 
+.chg{font-size:12.5px;color:var(--blue)}
+.mark.w{background:var(--low)}
+.t5h{align-items:center}
+.t5h .chip{padding:3px 10px;font-size:11.5px;text-transform:none;letter-spacing:0;margin-left:4px}
+
 /* record */
 .tile b{font-size:20px}
 .pos{color:var(--good)}.neg{color:var(--bad)}
@@ -274,6 +279,9 @@ footer{color:var(--dim);font-size:12px;margin-top:26px;line-height:1.5}
 </section>
 
 <section id="v-record" hidden>
+  <h2>My slips</h2>
+  <div class="dim" id="myslipsnote" style="margin-bottom:10px"></div>
+  <div class="grid2" id="myslips"></div>
   <h2>Live record: what the bot actually said before kick-off</h2>
   <div class="dim" id="fwdnote" style="margin-bottom:10px"></div>
   <div class="panel" id="fwd"></div>
@@ -300,7 +308,7 @@ break-even price: only take a bigger one. Kick-off times are in your own time zo
 </main>
 
 <div id="slip" hidden><div class="wrap">
-  <div class="bar1"><div class="txt"><b id="slipb"></b><span id="slipt"></span></div><button id="legsbtn">Legs</button><button id="clear">Clear</button></div>
+  <div class="bar1"><div class="txt"><b id="slipb"></b><span id="slipt"></span></div><button id="saveslip">Save</button><button id="legsbtn">Legs</button><button id="clear">Clear</button></div>
   <div id="legs" hidden></div>
 </div></div>
 
@@ -310,7 +318,7 @@ const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const pct = x => Math.round(x * 100) + "%";
 const color = p => p >= .75 ? "var(--good)" : p >= .6 ? "var(--mid)" : "var(--low)";
-const S = { group: "All", when: "all", priced: false, q: "", main: true, tiny: true, live: "all" };
+const S = { group: "All", when: "all", priced: false, q: "", main: true, tiny: true, live: "all", span: "day" };
 const slip = new Set(), fav = new Set();   // fav: league and team names the user starred
 const byMatch = D.matches.map(() => []); D.picks.forEach((p, i) => byMatch[p.m].push(i));
 const mtext = D.matches.map(m => (m.h + " " + m.a + " " + m.lg).toLowerCase());
@@ -335,11 +343,12 @@ D.matches.forEach(m => {
 });
 const favMatch = m => fav.has(base(m.lg)) || fav.has(m.h) || fav.has(m.a);
 const vis = mi => !S.main || D.matches[mi].top || favMatch(D.matches[mi]);   // the main-leagues switch; favourites always show
-let soonest = 0, SOON = [];
+let soonest = 0, SOON = [], WEEK = [];
 function recalc() {   // "today" falls back to the next day that has a visible match
   const days = D.matches.filter((m, i) => vis(i) && m.days >= 0).map(m => m.days);
   soonest = days.length ? Math.min(...days) : 0;
   SOON = ORDER.filter(i => vis(D.picks[i].m) && D.matches[D.picks[i].m].days == soonest);
+  WEEK = ORDER.filter(i => vis(D.picks[i].m) && D.matches[D.picks[i].m].days >= 0 && D.matches[D.picks[i].m].days <= 6);
 }
 function mainChip() {
   const b = el("button", "chip" + (S.main ? " on" : ""), "Main leagues only");
@@ -417,6 +426,7 @@ function pickCard(i, opt = {}) {
   if (p.b) extra.append(el("div", "books", p.b));
   // "value bet" tags removed 2026-12-02: backing them lost 17-30% in two 30-day backtests (see Results tab)
   if (m.n) extra.append(el("div", "news", "News: " + m.n));
+  if (opt.chg && CH[p.m].length) extra.append(el("div", "chg", "Since your last visit: " + CH[p.m].join(" · ")));
   if (extra.children.length) c.append(extra);
   c.dataset.i = i; button(c, () => toggle(i));
   return c;
@@ -433,6 +443,7 @@ function matchCard(mi) {
   lab.append(el("span", "", m.h), el("span", "", "Draw"), el("span", "", m.a));
   s.append(tri, lab);
   if (m.n) { const n = el("div", "news", "News: " + m.n); n.style.marginTop = "8px"; s.append(n); }
+  if (CH[mi].length) { const n = el("div", "chg", "Since your last visit: " + CH[mi].join(" · ")); n.style.marginTop = "6px"; s.append(n); }
   d.append(s);
   const facts = el("div", "facts");
   [[m.x[0].toFixed(1) + " – " + m.x[1].toFixed(1), "projected goals"], [m.x[2] ? m.x[2].toFixed(1) : "n/a", "projected corners"],
@@ -617,7 +628,7 @@ function home() {
   const mine = D.matches.map((m, i) => i).filter(i => favMatch(D.matches[i]) && D.matches[i].days >= 0)
     .sort((a, b) => (D.matches[a].ko || "").localeCompare(D.matches[b].ko || "")).slice(0, 6);
   $("follow").replaceChildren(...mine.map(mi => { const m = D.matches[mi], i = bestOf(p => p.m == mi && (p.o || 1 / p.p) >= D.minOdds, 1, ORDER)[0];
-    return i == null ? null : pickCard(i, { kicker: (fav.has(m.h) ? m.h : fav.has(m.a) ? m.a : base(m.lg)) + " · " + m.when }); }).filter(Boolean));
+    return i == null ? null : pickCard(i, { kicker: (fav.has(m.h) ? m.h : fav.has(m.a) ? m.a : base(m.lg)) + " · " + m.when + (CH[mi].length ? " · updated" : ""), chg: true }); }).filter(Boolean));
   if (!$("follow").children.length) { const e = el("div", "dim", fav.size ? "Nothing coming up for what you follow in the next few days." :
     "Follow a team or league to see its next matches here: tap the ☆ beside a league in Matches, or a team name inside a match.");
     e.style.gridColumn = "1/-1"; $("follow").append(e); }
@@ -626,11 +637,14 @@ function home() {
     if (i != null) b.append(el("b", "", D.picks[i].l + " · " + D.picks[i].o.toFixed(2)));
     b.onclick = () => openMatch(mi);
     $("ticker").append(b); });
-  const t5 = bestOf(bettable, 5), h = el("div", "t5h");
-  h.append(el("span", "", "Top 5 bettable picks " + dayName), el("span", "", "chance · odds")); $("top5").append(h);
+  const week = S.span == "week", pool = week ? WEEK : SOON;
+  const t5 = bestOf(bettable, 5, pool), h = el("div", "t5h"), sw = el("span");
+  [["day", dayName[0].toUpperCase() + dayName.slice(1)], ["week", "This week"]].forEach(([k, label]) => {
+    const b = el("button", "chip" + (S.span == k ? " on" : ""), label); b.onclick = () => { S.span = k; home(); }; sw.append(b); });
+  h.append(el("span", "", "Top 5 bettable picks"), sw); $("top5").append(h);
   t5.forEach(i => { const p = D.picks[i], m = D.matches[p.m], b = el("button", "t5" + (slip.has(i) ? " on" : "")), r1 = el("div", "r1"), r2 = el("div", "r2");
     r1.append(el("span", "", p.l), el("span", "num", pct(p.p) + " · " + p.o.toFixed(2)));
-    r2.append(el("span", "", m.h + " v " + m.a), el("span", "", m.lg + " · " + m.when.split(" ").pop()));
+    r2.append(el("span", "", m.h + " v " + m.a), el("span", "", m.lg + " · " + (week ? m.when : m.when.split(" ").pop())));
     b.append(r1, bar(p.p), r2); b.onclick = () => toggle(i); $("top5").append(b); });
   if (!t5.length) $("top5").append(el("div", "empty", "No bookmaker prices in the feed yet."));
 
@@ -641,7 +655,7 @@ function home() {
      if (l == "Live now") { b.id = "livestat"; s.style.cursor = "pointer"; s.onclick = () => go("live"); }
      s.append(b, el("small", "", l)); $("stats").append(s); });
 
-  bestOf(bettable, 3).forEach((i, n) => $("strong").append(pickCard(i, { kicker: n ? "Rated #" + (n + 1) : "Bet of the day", why: true })));
+  bestOf(bettable, 3, pool).forEach((i, n) => $("strong").append(pickCard(i, { kicker: n ? "Rated #" + (n + 1) : week ? "Bet of the week" : "Bet of the day", why: true })));
   if (!$("strong").children.length) $("strong").append(el("div", "empty", "No bookmaker prices in the feed yet."));
 
   [["Banker", bestOf(bettable, 1)], ["2 odds", toOdds(2)], ["5 odds acca", toOdds(5)], ["BTTS acca", bestOf(p => p.k == "BTTS", 3)],
@@ -666,9 +680,59 @@ if (D.world) $("world").append(el("div", "banner", "This week: " + D.world));
 let store = {}; try { store = JSON.parse(localStorage.getItem("soccerbot") || "{}"); } catch (e) {}
 if (store.conf) $("conf").value = store.conf; if (store.bank) $("bank").value = store.bank;
 if (store.theme) document.documentElement.dataset.theme = store.theme;
+let slips = store.slips || [];
+// what each match looked like on the previous visit, to mark what moved since. A "visit" ends after an hour away.
+const snap = {}; D.matches.forEach((m, mi) => { const g = k => { const i = byMatch[mi].find(i => D.picks[i].k == k); return i == null ? {} : D.picks[i]; };
+  if (m.id) snap[m.id] = [Math.round((g("H").p || 0) * 100), g("H").o || 0, g("A").o || 0, ((m.n || "") + (m.mnews || "")).slice(0, 80)]; });
+const seen = store.seen || { at: 0, prev: {}, cur: {} };
+if (Date.now() - seen.at > 36e5) { seen.prev = seen.cur; seen.at = Date.now(); }
+seen.cur = snap;
+const CH = D.matches.map(m => { const a = seen.prev[m.id], b = snap[m.id], out = [];
+  if (!a || !b) return out;
+  if (Math.abs(b[0] - a[0]) >= 3) out.push(m.h + " win chance " + a[0] + "% → " + b[0] + "%");
+  [[1, m.h], [2, m.a]].forEach(([j, t]) => { if (a[j] && b[j] && Math.abs(b[j] - a[j]) >= .05) out.push(t + " price " + a[j].toFixed(2) + " → " + b[j].toFixed(2)); });
+  if (b[3] && b[3] != a[3]) out.push("new team news");
+  return out; });
 if (store.main === false) S.main = false; if (store.tiny === false) S.tiny = false; (store.fav || []).forEach(x => fav.add(x));
 function save() { try { localStorage.setItem("soccerbot", JSON.stringify({ conf: $("conf").value, bank: $("bank").value,
-  theme: document.documentElement.dataset.theme, main: S.main, tiny: S.tiny, fav: [...fav] })); } catch (e) {} }
+  theme: document.documentElement.dataset.theme, main: S.main, tiny: S.tiny, fav: [...fav], slips, seen })); } catch (e) {} }
+// My slips: accumulators the user saved; each leg is marked from the bot's graded results (D.res) and the mark is kept
+function saveSlip() {
+  if (!slip.size) return;
+  const legs = [...slip].map(i => { const p = D.picks[i], m = D.matches[p.m]; return { id: m.id, k: p.k, l: p.l, t: m.h + " v " + m.a, p: p.p, o: p.o || 0 }; });
+  const sig = legs.map(x => x.id + x.k).sort().join("|");
+  if (!slips.some(s => s.sig == sig)) slips.unshift({ sig, at: new Date().toISOString(), legs });
+  slips = slips.slice(0, 40); save(); renderMySlips();   // ponytail: keeps the latest 40
+  $("saveslip").textContent = "Saved ✓"; setTimeout(() => $("saveslip").textContent = "Save", 1500);
+}
+function legState(x) {
+  const r = (D.res || {})[x.id];
+  if (x.r == null && r) x.r = r[0].split(",").includes(x.k) ? true : r[1].split(",").includes(x.k) ? false : null;
+  return x.r == null ? null : x.r;
+}
+function renderMySlips() {
+  let won = 0, lost = 0, ret = 0, pricedN = 0;
+  $("myslips").replaceChildren(...slips.map((s, n) => {
+    const st = s.legs.map(legState), state = st.includes(false) ? "Lost" : st.every(x => x === true) ? "Won" : "Open";
+    const priced = s.legs.every(x => x.o), price = s.legs.reduce((a, x) => a * (x.o || 1 / x.p), 1);
+    if (state == "Won") won++; if (state == "Lost") lost++;
+    if (priced && state != "Open") { pricedN++; ret += state == "Won" ? price - 1 : -1; }
+    const c = el("div", "pick"), head = el("div", "frow"), del = el("button", "star", "✕");
+    const k = el("div", "kicker", state + " · " + s.legs.length + (s.legs.length == 1 ? " leg" : " legs") + " · " + (priced ? "odds " : "fair odds ") + price.toFixed(2));
+    k.style.color = state == "Lost" ? "var(--bad)" : state == "Open" ? "var(--dim)" : "";
+    del.setAttribute("aria-label", "Delete this slip"); del.onclick = () => { slips.splice(n, 1); save(); renderMySlips(); };
+    head.append(k, del); c.append(head);
+    s.legs.forEach((x, j) => { const r = el("div", "grow"), d = el("div", "g1"), m = st[j];
+      d.append(el("div", "", x.l), el("div", "sub2", x.t + " · " + pct(x.p) + (x.o ? " · " + x.o.toFixed(2) : "")));
+      const mk = el("span", "mark " + (m === true ? "y" : m === false ? "n" : "w"), m === true ? "✓" : m === false ? "✗" : "…");
+      mk.title = m === true ? "Won" : m === false ? "Lost" : "Waiting for the result"; r.append(mk, d); c.append(r); });
+    c.append(el("div", "sub2", "Saved " + new Date(s.at).toLocaleDateString("en-GB", { day: "2-digit", month: "short" })));
+    return c; }));
+  $("myslipsnote").textContent = !slips.length ? "Build an accumulator, then tap Save in the bar at the bottom to keep it here. Each leg is marked won or lost when the result comes in." :
+    (won + lost ? won + " won, " + lost + " lost" + (pricedN ? " · return at 1 unit each: " + (ret >= 0 ? "+" : "") + ret.toFixed(2) + " units" : "") + ". " : "") +
+    "Legs are marked when the bot grades the match, usually the day after. Slips are saved on this device only.";
+  save();
+}
 $("theme").onclick = () => { document.documentElement.dataset.theme = document.documentElement.dataset.theme == "dark" ? "light" : "dark"; save(); };
 $("conf").oninput = () => { save(); renderPicks(); };
 $("bank").oninput = () => { save(); renderPicks(); renderSlip(); };
@@ -676,6 +740,7 @@ $("q").oninput = () => { S.q = $("q").value.trim().toLowerCase(); $("qx").hidden
   if (S.q && !$("v-home").hidden) go("picks"); };
 $("qx").onclick = () => { $("q").value = ""; $("q").oninput(); $("q").focus(); };
 $("clear").onclick = () => setSlip([]);
+$("saveslip").onclick = saveSlip;
 $("legsbtn").onclick = () => { $("legs").hidden = !$("legs").hidden; };
 $("tabs").onclick = e => { const b = e.target.closest("button"); if (b) go(b.dataset.t); };
 document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => go(b.dataset.go));
@@ -700,5 +765,5 @@ bt.graded.forEach(g => { const r = el("div", "grow"), d = el("div", "g1");
   r.append(el("span", "mark " + (g.won ? "y" : "n"), g.won ? "✓" : "✗"), d, el("b", "num", g.o ? g.o.toFixed(2) : "")); $("graded").append(r); });
 if (!bt.graded.length) $("graded").append(el("div", "empty", "No graded matches in the feed yet."));
 
-renderAll(); renderSlip();
+renderAll(); renderSlip(); renderMySlips();
 </script></body></html>
