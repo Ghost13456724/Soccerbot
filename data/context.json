@@ -1,21 +1,1572 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-03T12:05",
+  "_updated": "2026-12-04T20:07",
   "_world": "",
   "_refs": {
+    "A Grieve": [],
+    "A Madley": [],
+    "A Young": [],
+    "C Kavanagh": [
+      "Match Officials: Chris Kavanagh to referee Manchester City vs Leeds United (Premier League) - Yahoo Sports",
+      "Farke hopes VAR row will not sway referee Chris Kavanagh in Leeds' trip to Man City - \u61c2\u7403\u5e1d"
+    ],
+    "C Stirling": [],
+    "D Bourne": [],
+    "D Brown": [],
+    "D Dickinson": [],
+    "D Drysdale": [],
+    "D McFarlane": [],
+    "D Nicolson": [],
+    "D Robertson": [],
+    "E Duckworth": [],
+    "F Hallam": [],
+    "G Irvine": [],
+    "G Soutar": [],
+    "I Snedden": [],
+    "J Beaton": [],
+    "J Bell": [],
+    "J Brooks": [
+      "Haaland and Man City furious with John Brooks' refereeing in 2-2 draw at Arsenal - \u61c2\u7403\u5e1d",
+      "Why John Brooks wasn't sent to the screen to view Arsenal 'handball' against Man City - AOL.co.uk"
+    ],
+    "J Busby": [],
+    "J Curran": [],
+    "J Gillett": [
+      "Match Officials: Jarred Gillett to Referee Brentford vs Man City (Premier League) - cityxtra.co.uk"
+    ],
+    "J Smith": [
+      "Josh Smith to referee Leeds United v Ipswich Town in Premier League - \u61c2\u7403\u5e1d"
+    ],
+    "J Westgate": [],
+    "J Wilkie": [],
+    "L Hogarth": [],
+    "L Smith": [
+      "Ref watch: Bradley Barcola twice mistreated - three Lewis Smith blunders in Liverpool vs Sunderland - Yahoo"
+    ],
+    "M Daly": [],
+    "M MacDermid": [],
+    "M Oliver": [
+      "Tottenham vs Arsenal referee: Michael Oliver\u2019s history with both clubs - Squawka",
+      "Michael Oliver's four key mistakes in Everton vs Liverpool Merseyside derby - \u61c2\u7403\u5e1d"
+    ],
+    "M Salisbury": [
+      "Ref Watch: Three Michael Salisbury glaring errors in Ipswich Town vs Aston Villa - Yahoo Sports",
+      "Michael Salisbury pile-on and Joao Gomes' temper: Four things you may have missed in Ipswich vs Aston Villa - Yahoo"
+    ],
+    "N Hair": [],
+    "N Walsh": [
+      "Nick Walsh\u2019s decision not to award Celtic a penalty vs Hearts makes a mockery of IFAB laws - 67 Hail Hail",
+      "Martin O'Neill faces SFA written warning over Nick Walsh comments, says Keith Wyness - \u61c2\u7403\u5e1d"
+    ],
+    "P Stuart": [],
     "P Tierney": [
       "Paul Tierney to referee Tottenham vs Fulham, Spurs' first game under him since 2024 - \u61c2\u7403\u5e1d"
-    ]
+    ],
+    "R Hardie": [],
+    "R Jones": [],
+    "R Lee": [],
+    "R Madley": [],
+    "R Ricardo": [],
+    "S Allison": [],
+    "S Attwell": [],
+    "S Barrott": [
+      "Leny Yoro red card: Key Match Incidents Panel supports referee Sam Barrott's decision to send Yoro off at Liverpool despite FA overturning red card - Sky Sports",
+      "Ref Watch: William Saliba controversy among three Sam Barrott blunders in Brentford vs Arsenal - Yahoo Sports"
+    ],
+    "S Copeland": [],
+    "S Hooper": [
+      "Chelsea vs Liverpool referee: Simon Hooper\u2019s history with both clubs - Squawka",
+      "Ref watch: Three Simon Hooper howlers in Brighton vs Newcastle include star escaping red card - Yahoo"
+    ],
+    "S Martin": [
+      "Speckner Martin Referee Stats: Cards per Game, Penalties and Matches | All Football - \u61c2\u7403\u5e1d"
+    ],
+    "S McLean": [
+      "Steven McLean to referee Rangers vs Dundee United at Ibrox on Wednesday - \u61c2\u7403\u5e1d"
+    ],
+    "S Murdoch": [],
+    "S Oldham": [],
+    "S Stockbridge": [],
+    "T Parsons": [],
+    "T Robinson": [],
+    "W Finnie": []
   },
   "_matches": {
-    "Tottenham v Fulham": ""
+    "Bayern Munich v Paderborn": "",
+    "Bielefeld v Dresden": "",
+    "Cottbus v Osnabruck": "",
+    "Sheffield United v West Ham": "",
+    "Wealdstone v Woking": "",
+    "Toulouse v Paris SG": "",
+    "Annecy v Laval": "",
+    "Boulogne v Pau FC": "",
+    "Clermont v Metz": "",
+    "Dijon v Sochaux": "",
+    "Grenoble v Guingamp": "",
+    "Montpellier v Nantes": "",
+    "Bologna v Roma": "",
+    "Pisa v Sampdoria": "",
+    "Telstar v Groningen": "",
+    "Sp Lisbon v Maritimo": "",
+    "Livingston v Raith Rvs": "",
+    "Dumbarton v Stranraer": "",
+    "Alaves v Espanol": "",
+    "Galatasaray v Rizespor": "",
+    "Augsburg v FC Koln": "",
+    "Freiburg v Hoffenheim": "",
+    "Leverkusen v M'gladbach": "",
+    "RB Leipzig v Mainz": "",
+    "Union Berlin v Hamburg": "",
+    "Ein Frankfurt v Werder Bremen": "",
+    "Kaiserslautern v Greuther Furth": "",
+    "Karlsruhe v Holstein Kiel": "",
+    "Nurnberg v Bochum": "",
+    "Hannover v Hertha": "",
+    "Chelsea v Liverpool": "",
+    "Aston Villa v Crystal Palace": "",
+    "Bournemouth v Hull": "",
+    "Leeds v Ipswich": "",
+    "Man United v Coventry": "",
+    "Nott'm Forest v Brighton": "",
+    "Brentford v Man City": "",
+    "Bolton v Blackburn": "",
+    "Bristol City v Swansea": "",
+    "Middlesbrough v Derby": "",
+    "Watford v Millwall": "",
+    "Cardiff v Lincoln": "",
+    "Charlton v Birmingham": "",
+    "Norwich v Wrexham": "",
+    "Portsmouth v West Brom": "",
+    "Stoke v QPR": "",
+    "Wolves v Southampton": "",
+    "Peterboro v Oxford": "",
+    "Tranmere v Salford": "",
+    "Walsall v Crawley Town": "",
+    "Gateshead v Hornchurch": "",
+    "Aldershot v Forest Green": "",
+    "Solihull v Eastleigh": "",
+    "Southend v Harrogate": "",
+    "Tamworth v Altrincham": "",
+    "Worthing v Boston Utd": "",
+    "Yeovil v Hartlepool": "",
+    "Lille v Auxerre": "",
+    "Lens v Le Havre": "",
+    "Monaco v Angers": "",
+    "Paris FC v Le Mans": "",
+    "Strasbourg v Lorient": "",
+    "Dunkerque v Red Star": "",
+    "St Etienne v Nancy": "",
+    "Monza v Como": "",
+    "Frosinone v Inter": "",
+    "Napoli v Lecce": "",
+    "Cesena v Carrarese": "",
+    "Mantova v Ascoli": "",
+    "Modena v Arezzo": "",
+    "Padova v Vicenza": "",
+    "Juve Stabia v Benevento": "",
+    "Willem II v Feyenoord": "",
+    "Sparta Rotterdam v Nijmegen": "",
+    "AZ Alkmaar v PSV Eindhoven": "",
+    "For Sittard v Zwolle": "",
+    "Nacional v Benfica": "",
+    "Santa Clara v Porto": "",
+    "Sp Braga v Arouca": "",
+    "Aberdeen v Dundee United": "",
+    "Celtic v St Johnstone": "",
+    "Dundee v Falkirk": "",
+    "Motherwell v Kilmarnock": "",
+    "St Mirren v Hearts": "",
+    "Morton v Inverness C": "",
+    "Partick v Dunfermline": "",
+    "Queens Park v Arbroath": "",
+    "Stenhousemuir v Ayr": "",
+    "Airdrie Utd v Peterhead": "",
+    "Alloa v Cove Rangers": "",
+    "Hamilton v East Kilbride": "",
+    "Queen of Sth v Montrose": "",
+    "Ross County v East Fife": "",
+    "Elgin v Annan Athletic": "",
+    "Forfar v Clyde": "",
+    "Kelty Hearts v Spartans": "",
+    "Stirling v Edinburgh City": "",
+    "Santander v La Coruna": "",
+    "Vallecano v Levante": "",
+    "Villarreal v Sociedad": "",
+    "Barcelona v Celta": "",
+    "Sociedad B v Leganes": "",
+    "Sabadell v Eibar": "",
+    "Andorra v Oviedo": "",
+    "Tenerife v Eldense": "",
+    "Konyaspor v Gaziantep": "",
+    "Amedspor v Alanyaspor": "",
+    "Buyuksehyr v Fenerbahce": "",
+    "Schalke 04 v Dortmund": "",
+    "Elversberg v Stuttgart": "",
+    "Darmstadt v Braunschweig": "",
+    "St Pauli v Heidenheim": "",
+    "Wolfsburg v Magdeburg": "",
+    "Everton v Fulham": "",
+    "Newcastle v Sunderland": "",
+    "Tottenham v Arsenal": "",
+    "Burnley v Preston": "",
+    "Troyes v Lyon": "",
+    "Rennes v Brest": "",
+    "Marseille v Nice": "",
+    "Kalamata v Levadeiakos": "",
+    "Asteras Tripolis v Kifisia": "",
+    "Panathinaikos v Aris": "",
+    "OFI Crete v Iraklis": "",
+    "PAOK v Volos NFC": "",
+    "Genoa v Torino": "",
+    "Lazio v Atalanta": "",
+    "Juventus v Udinese": "",
+    "Milan v Parma": "",
+    "Avellino v Sudtirol": "",
+    "Cremonese v Catanzaro": "",
+    "Verona v Palermo": "",
+    "Virtus Entella v Empoli": "",
+    "Heerenveen v Cambuur": "",
+    "Ajax v Utrecht": "",
+    "Go Ahead Eagles v Twente": "",
+    "Den Haag v Excelsior": "",
+    "Estrela v Gil Vicente": "",
+    "Rio Ave v Casa Pia": "",
+    "Estoril v Guimaraes": "",
+    "Famalicao v Academico Viseu": "",
+    "Osasuna v Elche": "",
+    "Ath Bilbao v Real Madrid": "",
+    "Getafe v Valencia": "",
+    "Ath Madrid v Betis": "",
+    "Celta B v Mallorca": "",
+    "Castellon v Almeria": "",
+    "Ceuta v Albacete": "",
+    "Sp Gijon v Granada": "",
+    "Girona v Valladolid": "",
+    "Erzurumspor v Kocaelispor": "",
+    "Besiktas v Samsunspor": "",
+    "Genclerbirligi v Eyupspor": "",
+    "Trabzonspor v Corum": "",
+    "Rodez v Reims": "",
+    "Panetolikos v Atromitos": "",
+    "Venezia v Sassuolo": "",
+    "Fiorentina v Cagliari": "",
+    "Alverca v Moreirense": "",
+    "Hibernian v Rangers": "",
+    "Sevilla v Malaga": "",
+    "Burgos v Cadiz": "",
+    "Cordoba v Las Palmas": "",
+    "Kasimpasa v Goztep": ""
   },
-  "Tottenham": {
+  "Bayern Munich": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Paderborn": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Bielefeld": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Dresden": {
+    "mult": 0.91,
+    "note": "off_pitch_distraction: Suspected criminal organisation! Stadium raid as police surround Dynamo Dresden ultras"
+  },
+  "Cottbus": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Osnabruck": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sheffield United": {
+    "mult": 1.06,
+    "note": "key_player_returns: Kalvin Phillips returns from red card"
+  },
+  "West Ham": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Wealdstone": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Woking": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Toulouse": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Paris SG": {
+    "mult": 0.91,
+    "note": "off_pitch_distraction: Neymar reveals Mbappe-Messi friction at PSG"
+  },
+  "Annecy": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Laval": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Boulogne": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Pau FC": {
+    "mult": 0.94,
+    "note": "fatigue_travel: Thierry Deb\u00e8s on mental fatigue before Boulogne trip"
+  },
+  "Clermont": {
+    "mult": 1.06,
+    "note": "key_player_returns: Okou, Hunou, Baallal and Boto return for Clermont"
+  },
+  "Metz": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Dijon": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sochaux": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Grenoble": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Guingamp": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Montpellier": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Nantes": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Bologna": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Roma": {
+    "mult": 1.06,
+    "note": "key_player_returns: Gasperini praises Roma signing's condition"
+  },
+  "Pisa": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sampdoria": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Telstar": {
+    "mult": 0.94,
+    "note": "injury: Mark Csinger injured for FC Groningen"
+  },
+  "Groningen": {
+    "mult": 1.06,
+    "note": "key_player_returns: Mark Csinger returns for Groningen vs Telstar"
+  },
+  "Sp Lisbon": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Maritimo": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Livingston": {
+    "mult": 0.94,
+    "note": "staff_change: Ex-golfer appointed as chief commercial officer"
+  },
+  "Raith Rvs": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Dumbarton": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Stranraer": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Alaves": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Espanol": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Galatasaray": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Rizespor": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Augsburg": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "FC Koln": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Freiburg": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Hoffenheim": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Leverkusen": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "M'gladbach": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "RB Leipzig": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Mainz": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Union Berlin": {
+    "mult": 0.91,
+    "note": "staff_change: Jess Thorup set to take over as Union Berlin head coach"
+  },
+  "Hamburg": {
+    "mult": 0.94,
+    "note": "suspension: Joshua Kimmich sent off for Bayern"
+  },
+  "Ein Frankfurt": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Werder Bremen": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Kaiserslautern": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Greuther Furth": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Karlsruhe": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Holstein Kiel": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Nurnberg": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Bochum": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Hannover": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Hertha": {
+    "mult": 1.06,
+    "note": "key_player_returns: Wagner: Hertha in fine form ahead of Hannover 96 clash"
+  },
+  "Chelsea": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Liverpool": {
+    "mult": 1.06,
+    "note": "key_player_returns: Milos Kerkez available for Chelsea clash"
+  },
+  "Aston Villa": {
+    "mult": 1.06,
+    "note": "key_player_returns: Brian Madjo returns, earns comeback win for Aston Villa"
+  },
+  "Crystal Palace": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Bournemouth": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Hull": {
+    "mult": 1.06,
+    "note": "key_player_returns: Oli McBurnie returns as most in-form striker in Europe"
+  },
+  "Leeds": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Ipswich": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Man United": {
+    "mult": 0.91,
+    "note": "staff_change: Jason Wilcox leaves Manchester United as director of football"
+  },
+  "Coventry": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Nott'm Forest": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Brighton": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Brentford": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Man City": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Bolton": {
+    "mult": 1.06,
+    "note": "key_player_returns: Steve Sidwell and Mick McCarthy set to return for Bolton"
+  },
+  "Blackburn": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Bristol City": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Swansea": {
+    "mult": 0.94,
+    "note": "staff_change: Freyr Alexandersson appointed head coach of Swansea City"
+  },
+  "Middlesbrough": {
+    "mult": 0.91,
+    "note": "off_pitch_distraction: Chairman grabbed fan by throat in altercation"
+  },
+  "Derby": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Watford": {
+    "mult": 1.06,
+    "note": "key_player_returns: Baah on injuries, new gaffer & Millwall"
+  },
+  "Millwall": {
+    "mult": 0.91,
+    "note": "staff_change: Gaffer leaves, new manager arrives"
+  },
+  "Cardiff": {
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Racist abuse affects Barry-Murphy, Cardiff City"
+  },
+  "Lincoln": {
+    "mult": 0.94,
+    "note": "staff_change: Shaun Pearson stays in charge against Cardiff"
+  },
+  "Charlton": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Birmingham": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Norwich": {
+    "mult": 1.06,
+    "note": "key_player_returns: Hugh Jackman will be an owner of Norwich City"
+  },
+  "Wrexham": {
+    "mult": 0.94,
+    "note": "staff_change: Steve Parkin leaves Wrexham, ending 45-year career"
+  },
+  "Portsmouth": {
+    "mult": 1.06,
+    "note": "key_player_returns: Mousinho confident of January backing as Pompey target striker and midfielder"
+  },
+  "West Brom": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Stoke": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "QPR": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Wolves": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Southampton": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Peterboro": {
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Players fighting for careers, missile thrown on pitch"
+  },
+  "Oxford": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Tranmere": {
+    "mult": 1.06,
+    "note": "key_player_returns: Ince scores twice, key player returns"
+  },
+  "Salford": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Walsall": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Crawley Town": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Gateshead": {
+    "mult": 0.94,
+    "note": "staff_change: Flacks Group buys 99.6% stake in Gateshead FC"
+  },
+  "Hornchurch": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Aldershot": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Forest Green": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Solihull": {
+    "mult": 0.94,
+    "note": "staff_change: V Installations as new main stand sponsor"
+  },
+  "Eastleigh": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Southend": {
+    "mult": 0.94,
+    "note": "staff_change: Taha Brown added to board of directors"
+  },
+  "Harrogate": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Tamworth": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Altrincham": {
+    "mult": 0.94,
+    "note": "staff_change: Neil Gibson and Lee Jones sign contract extension"
+  },
+  "Worthing": {
+    "mult": 1.06,
+    "note": "key_player_returns: Emmerson Sutton Returns to Queens Park Rangers"
+  },
+  "Boston Utd": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Yeovil": {
+    "mult": 0.94,
+    "note": "staff_change: Bradley Slade Joins Yeovil Town on Loan from Fulham"
+  },
+  "Hartlepool": {
+    "mult": 0.91,
+    "note": "injury: Significant injury setback for Hartlepool United"
+  },
+  "Lille": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Auxerre": {
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Will Still tells players they are 'champions of excuses'"
+  },
+  "Lens": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Le Havre": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Monaco": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Angers": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Paris FC": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Le Mans": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Strasbourg": {
+    "mult": 0.94,
+    "note": "injury: Essugo and Antwi out for 2026"
+  },
+  "Lorient": {
+    "mult": 1.06,
+    "note": "key_player_returns: Dembele back for PSG vs Lorient"
+  },
+  "Dunkerque": {
+    "mult": 1.06,
+    "note": "key_player_returns: Khalil Ayari named USL Dunkerque Player of the Month"
+  },
+  "Red Star": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "St Etienne": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Nancy": {
+    "mult": 0.94,
+    "note": "staff_change: Wilfried Nancy to lead LAFC"
+  },
+  "Monza": {
+    "mult": 1.06,
+    "note": "key_player_returns: Zi\u00f3\u0142kowski returns on loan for Monza"
+  },
+  "Como": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Frosinone": {
+    "mult": 0.94,
+    "note": "staff_change: Castagnini discusses team choices and player situations"
+  },
+  "Inter": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Napoli": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Lecce": {
+    "mult": 0.94,
+    "note": "injury: Raspadori joins Atalanta injury list for trip to Lecce"
+  },
+  "Cesena": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Carrarese": {
+    "mult": 1.06,
+    "note": "key_player_returns: Pagliuca demands possession, intensity and humility"
+  },
+  "Mantova": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Ascoli": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Modena": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Arezzo": {
+    "mult": 0.91,
+    "note": "staff_change: Cristian Bucchi sacked, Fabio Caserta appointed"
+  },
+  "Padova": {
+    "mult": 0.91,
+    "note": "staff_change: Antonio Calabro sacked, Moreno Longo appointed"
+  },
+  "Vicenza": {
+    "mult": 1.06,
+    "note": "key_player_returns: Dionigi eyes aggressive pressing; key player returns"
+  },
+  "Juve Stabia": {
+    "mult": 0.91,
+    "note": "staff_change: De Giorgio sacked, Fabrizio Castori appointed as coach"
+  },
+  "Benevento": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Willem II": {
+    "mult": 1.06,
+    "note": "key_player_returns: Chido Obi returns from suspension"
+  },
+  "Feyenoord": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sparta Rotterdam": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Nijmegen": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "AZ Alkmaar": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "PSV Eindhoven": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "For Sittard": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Zwolle": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Nacional": {
+    "mult": 1.06,
+    "note": "key_player_returns: Pavlidis leads Benfica at Nacional"
+  },
+  "Benfica": {
+    "mult": 1.06,
+    "note": "key_player_returns: Pavlidis leads Benfica at Nacional"
+  },
+  "Santa Clara": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Porto": {
+    "mult": 1.06,
+    "note": "key_player_returns: William Gomes returns from injury to start"
+  },
+  "Sp Braga": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Arouca": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Aberdeen": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Dundee United": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Celtic": {
+    "mult": 0.94,
+    "note": "staff_change: Martin O'Neill explains stance on director of football role"
+  },
+  "St Johnstone": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Dundee": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Falkirk": {
+    "mult": 1.06,
+    "note": "key_player_returns: Sterling set to return at right-back for Rangers vs Falkirk"
+  },
+  "Motherwell": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Kilmarnock": {
+    "mult": 0.91,
+    "note": "staff_change: Neil McCann sacked as Kilmarnock manager"
+  },
+  "St Mirren": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Hearts": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Morton": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Inverness C": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Partick": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Dunfermline": {
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Neil Lennon explains Dunfermline 'do my head in'"
+  },
+  "Queens Park": {
+    "mult": 1.06,
+    "note": "key_player_returns: Rumarn Burrell returns, boosts Spiders recovery"
+  },
+  "Arbroath": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Stenhousemuir": {
+    "mult": 0.94,
+    "note": "staff_change: Scott Gallacher joins as Communications and Marketing Manager"
+  },
+  "Ayr": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Airdrie Utd": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Peterhead": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Alloa": {
+    "mult": 0.94,
+    "note": "staff_change: Jason Wilcox leaves Manchester United role"
+  },
+  "Cove Rangers": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Hamilton": {
+    "mult": 1.06,
+    "note": "key_player_returns: Cameron Elliott returns with 13 goals for Hamilton Academical FC"
+  },
+  "East Kilbride": {
+    "mult": 0.91,
+    "note": "staff_change: Jason Wilcox leaves Manchester United role"
+  },
+  "Queen of Sth": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Montrose": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Ross County": {
+    "mult": 1.06,
+    "note": "key_player_returns: Stuart Kettlewell hoping for extra options"
+  },
+  "East Fife": {
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Staggies cannot afford to make it \u2018personal\u2019 against East Fife"
+  },
+  "Elgin": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Annan Athletic": {
+    "mult": 0.94,
+    "note": "staff_change: Paul Paton returns to Annan Athletic"
+  },
+  "Forfar": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Clyde": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Kelty Hearts": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Spartans": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Stirling": {
+    "mult": 0.94,
+    "note": "staff_change: Jason Wilcox leaves Man Utd director of football role"
+  },
+  "Edinburgh City": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Santander": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "La Coruna": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Vallecano": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Levante": {
+    "mult": 0.94,
+    "note": "staff_change: Pablo Mart\u00ednez leaves after 7 years as captain"
+  },
+  "Villarreal": {
+    "mult": 1.06,
+    "note": "key_player_returns: Gir\u00e1ldez backs \u00cd\u00f1igo P\u00e9rez"
+  },
+  "Sociedad": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Barcelona": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Celta": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sociedad B": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Leganes": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sabadell": {
+    "mult": 0.94,
+    "note": "staff_change: Ramon Amich appointed as new CEO"
+  },
+  "Eibar": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Andorra": {
+    "mult": 0.94,
+    "note": "off_pitch_distraction: De Miguel death, Jesus Owono training alone"
+  },
+  "Oviedo": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Tenerife": {
+    "mult": 0.94,
+    "note": "staff_change: Cervera looks ahead to match, indicating possible changes."
+  },
+  "Eldense": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Konyaspor": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Gaziantep": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Amedspor": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Alanyaspor": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Buyuksehyr": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Fenerbahce": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Schalke 04": {
+    "mult": 0.91,
+    "note": "staff_change: Miron Muslic leaves Schalke 04"
+  },
+  "Dortmund": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Elversberg": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Stuttgart": {
+    "mult": 0.91,
+    "note": "off_pitch_distraction: Ultras declare solidarity with alleged hooligans"
+  },
+  "Darmstadt": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Braunschweig": {
+    "mult": 0.91,
+    "note": "injury: Frenkert and Hoti injured"
+  },
+  "St Pauli": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Heidenheim": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Wolfsburg": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Magdeburg": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Everton": {
     "mult": 1.0,
     "note": ""
   },
   "Fulham": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Newcastle": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sunderland": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Tottenham": {
+    "mult": 1.06,
+    "note": "key_player_returns: James Maddison returns for Tottenham"
+  },
+  "Arsenal": {
     "mult": 0.94,
-    "note": "staff_change: Jes\u00fas Rueda appointed as Fulham's new Assistant Manager"
+    "note": "injury: Injury update: Who will be fit to face Spurs?"
+  },
+  "Burnley": {
+    "mult": 0.94,
+    "note": "staff_change: Sam O\u2019Leary appointed as Chief Executive Officer"
+  },
+  "Preston": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Troyes": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Lyon": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Rennes": {
+    "mult": 0.91,
+    "note": "staff_change: Rennes sack Franck Haise, Bruno Genesio reacts"
+  },
+  "Brest": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Marseille": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Nice": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Kalamata": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Levadeiakos": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Asteras Tripolis": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Kifisia": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Panathinaikos": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Aris": {
+    "mult": 0.91,
+    "note": "staff_change: Ricardo S\u00e1 Pinto sacked after Aris defeat"
+  },
+  "OFI Crete": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Iraklis": {
+    "mult": 1.06,
+    "note": "key_player_returns: Iraklis train for OFI match, key players return"
+  },
+  "PAOK": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Volos NFC": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Genoa": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Torino": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Lazio": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Atalanta": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Juventus": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Udinese": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Milan": {
+    "mult": 0.91,
+    "note": "staff_change: Markus Kr\u00f6sche appointed as CEO of AC Milan"
+  },
+  "Parma": {
+    "mult": 1.06,
+    "note": "key_player_returns: Raimondo returns for Parma vs Frosinone"
+  },
+  "Avellino": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sudtirol": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Cremonese": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Catanzaro": {
+    "mult": 0.94,
+    "note": "suspension: Ruggero Frosinini suspended for Cremonese clash"
+  },
+  "Verona": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Palermo": {
+    "mult": 0.94,
+    "note": "injury: Strefezza ruled out due to gastroenteritis"
+  },
+  "Virtus Entella": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Empoli": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Heerenveen": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Cambuur": {
+    "mult": 1.06,
+    "note": "key_player_returns: Decisive figure drives Cambuur with goal-and-assist display"
+  },
+  "Ajax": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Utrecht": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Go Ahead Eagles": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Twente": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Den Haag": {
+    "mult": 0.94,
+    "note": "staff_change: Mark Otten takes charge for first time"
+  },
+  "Excelsior": {
+    "mult": 0.94,
+    "note": "staff_change: Glenn Bijl signed as right-back"
+  },
+  "Estrela": {
+    "mult": 1.06,
+    "note": "key_player_returns: Pepa returns to Estrela da Amadora"
+  },
+  "Gil Vicente": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Rio Ave": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Casa Pia": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Estoril": {
+    "mult": 0.91,
+    "note": "staff_change: Jo\u00e3o Gi\u00e3o unveiled as Estoril Praia coach"
+  },
+  "Guimaraes": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Famalicao": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Academico Viseu": {
+    "mult": 0.94,
+    "note": "staff_change: Ivonei linked to Acad\u00e9mico de Viseu and Nacional"
+  },
+  "Osasuna": {
+    "mult": 0.94,
+    "note": "staff_change: Arrasate to make changes at Valencia"
+  },
+  "Elche": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Ath Bilbao": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Real Madrid": {
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Endrick wants to leave in January"
+  },
+  "Getafe": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Valencia": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Ath Madrid": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Betis": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Celta B": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Mallorca": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Castellon": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Almeria": {
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Tribute to Manuel S\u00e1nchez Exp\u00f3sito"
+  },
+  "Ceuta": {
+    "mult": 1.06,
+    "note": "key_player_returns: Toni Abad and Adri\u00e1n Lape\u00f1a return to Ceuta squad"
+  },
+  "Albacete": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sp Gijon": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Granada": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Girona": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Valladolid": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Erzurumspor": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Kocaelispor": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Besiktas": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Samsunspor": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Genclerbirligi": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Eyupspor": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Trabzonspor": {
+    "mult": 0.98,
+    "note": "Onuachu's Trabzonspor future in doubt after six league games without a goal - \u61c2\u7403\u5e1d"
+  },
+  "Corum": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Rodez": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Reims": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Panetolikos": {
+    "mult": 0.98,
+    "note": "Line-ups Panetolikos Agrinio vs Atromitos: team news and injuries | Greek Super League - \u61c2\u7403\u5e1d"
+  },
+  "Atromitos": {
+    "mult": 0.98,
+    "note": "Atromitos vs Panathinaikos in doubt as strong winds hit Peristeri - \u61c2\u7403\u5e1d"
+  },
+  "Venezia": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sassuolo": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Fiorentina": {
+    "mult": 0.96,
+    "note": "Antognoni says Fiorentina crisis is everyone's responsibility - \u61c2\u7403\u5e1d"
+  },
+  "Cagliari": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Alverca": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Moreirense": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Hibernian": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Rangers": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sevilla": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Malaga": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Burgos": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Cadiz": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Cordoba": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Las Palmas": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Kasimpasa": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Goztep": {
+    "mult": 1.0,
+    "note": ""
   }
 }
