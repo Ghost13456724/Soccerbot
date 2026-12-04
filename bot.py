@@ -77,7 +77,13 @@ BANDS = [(0.5, 0.6), (0.6, 0.7), (0.7, 0.8), (0.8, 1.01)]
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    return urllib.request.urlopen(req, timeout=30).read().decode("utf-8-sig", "replace")
+    for wait in (2, 10, None):  # one network hiccup used to kill a whole cloud run
+        try:
+            return urllib.request.urlopen(req, timeout=30).read().decode("utf-8-sig", "replace")
+        except OSError:
+            if wait is None:
+                raise
+            time.sleep(wait)
 
 
 def rows(url):
