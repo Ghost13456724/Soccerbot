@@ -756,6 +756,7 @@ addEventListener("touchend", () => { const fire = pullY != null && !$("ptr").hid
   pullY = null; $("ptr").hidden = !fire; if (fire) { $("ptr").textContent = "Refreshing…"; location.reload(); } });
 const loadedAt = Date.now();   // and by itself when the app is reopened after 10 minutes, unless a slip is being built
 document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() - loadedAt > 6e5 && !slip.size) location.reload(); });
+setInterval(() => { if (!document.hidden && !slip.size && !$("q").value && document.activeElement.tagName != "INPUT") location.reload(); }, 6e5);  // a tab left open on a PC
 $("clear").onclick = () => setSlip([]);
 $("saveslip").onclick = saveSlip;
 $("legsbtn").onclick = () => { $("legs").hidden = !$("legs").hidden; };
