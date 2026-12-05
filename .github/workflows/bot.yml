@@ -24,6 +24,8 @@ jobs:
       QUICK: ${{ github.event.schedule == '*/30 * * * *' && 'quick' || '' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main              # a run that waited in the queue must start from the newest copy, not the one it was queued on
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
