@@ -776,12 +776,12 @@ $("btnote").textContent = bt.matches + " finished matches, each predicted using 
   const tile = el("div", "stat tile"); tile.append(el("b", "num " + (r.roi >= 0 ? "pos" : "neg"), r.n ? sign(r.roi) : "-"), el("small", "", t + " (" + r.n + " bets)")); $("tiles").append(tile); });
 $("bands").append(table(bt.bands, "Confidence"));
 $("groups").append(table(bt.groups, "Market"));
-const won = bt.graded.filter(g => g.won).length;
-if (bt.graded.length) $("graded").append(el("div", "dim", "Last " + bt.graded.length + " shown: " + won + " won, " + (bt.graded.length - won) + " lost."));
-bt.graded.forEach(g => { const r = el("div", "grow"), d = el("div", "g1");
+const gr = fw.graded && fw.graded.length ? fw.graded : bt.graded, won = gr.filter(g => g.won).length;  // live record first: the 30-day feed posts results days late
+if (gr.length) $("graded").append(el("div", "dim", "Last " + gr.length + " shown: " + won + " won, " + (gr.length - won) + " lost."));
+gr.forEach(g => { const r = el("div", "grow"), d = el("div", "g1");
   d.append(el("div", "", g.t), el("div", "sub2", g.day + " · " + g.l + " · " + pct(g.p)));
   r.append(el("span", "mark " + (g.won ? "y" : "n"), g.won ? "✓" : "✗"), d, el("b", "num", g.o ? g.o.toFixed(2) : "")); $("graded").append(r); });
-if (!bt.graded.length) $("graded").append(el("div", "empty", "No graded matches in the feed yet."));
+if (!gr.length) $("graded").append(el("div", "empty", "No graded matches in the feed yet."));
 
 renderAll(); renderSlip(); renderMySlips();
 </script></body></html>

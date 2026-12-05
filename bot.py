@@ -501,31 +501,61 @@ def record_update(entries):
     for k, e in entries.items():
         if e["ko"] > now.isoformat() and not rec.get(k, {}).get("res"):
             rec[k] = e
+    # A main-feed match also shows up in the ESPN list once the feed drops it on matchday: keep the main-feed copy only,
+    # or it would be counted twice. ponytail: compares every ESPN entry with every feed entry; fine for a few hundred.
+    main = [(e["ko"][:10], *e["t"].split(" v ")) for e in rec.values() if "div" in e]
+    twin = lambda e: "eid" in e and any(d == e["ko"][:10] and same_team(h, e["t"].split(" v ")[0]) and same_team(a, e["t"].split(" v ")[1])
+                                        for d, h, a in main)
+    rec = {k: e for k, e in rec.items() if not twin(e)}
     cur = next(iter(seasons(date.today())))
-    due = [e for e in rec.values() if e.get("res") is None and e["ko"] < (now - timedelta(hours=3)).isoformat()]
+    due = [e for e in rec.values() if (e.get("res") is None or e.get("prov")) and e["ko"] < (now - timedelta(hours=3)).isoformat()]
     boards = {}
+
+    def board(e):
+        day = e["ko"][:10].replace("-", "")
+        if day not in boards:
+            try:
+                boards[day] = {x["id"]: x["competitions"][0] for x in json.loads(get(f"{ESPN}?dates={day}")).get("events", [])}
+            except Exception:
+                boards[day] = {}
+        return boards[day]
+
+    def final(e, c):  # grade from an ESPN final score
+        if c and c["status"]["type"]["state"] == "post":
+            sc = {x["homeAway"]: x.get("score") for x in c["competitors"]}
+            e["res"] = actual({"FTHG": sc.get("home"), "FTAG": sc.get("away")})
+            if e["res"]:
+                e["sc"] = f'{sc["home"]}-{sc["away"]}'
+        return e.get("res")
+
     for e in due:
         if "div" in e:  # main feed: full result row, so corners and cards get graded too
             row = next((r for r in season_rows(e["div"], cur) if r.get("Date") == e["d"] and r.get("HomeTeam") == e["h"]), None)
-            e["res"] = actual(row) if row else None
+            if row and actual(row):
+                e["res"], e["sc"] = actual(row), f'{row["FTHG"]}-{row["FTAG"]}'
+                e.pop("prov", None)
+            elif not e.get("prov"):  # the feed posts results days late: take the score from ESPN now, corners and cards follow
+                h, a = e["t"].split(" v ")
+                name = lambda c, side: next(x["team"]["displayName"] for x in c["competitors"] if x["homeAway"] == side)
+                c = next((c for c in board(e).values() if same_team(h, name(c, "home")) and same_team(a, name(c, "away"))), None)
+                if final(e, c):
+                    e["prov"] = 1
         else:           # ESPN: final score only
-            day = e["ko"][:10].replace("-", "")
-            if day not in boards:
-                try:
-                    boards[day] = {x["id"]: x["competitions"][0] for x in json.loads(get(f"{ESPN}?dates={day}")).get("events", [])}
-                except Exception:
-                    boards[day] = {}
-            c = boards[day].get(e["eid"])
-            if c and c["status"]["type"]["state"] == "post":
-                s = {x["homeAway"]: x.get("score") for x in c["competitors"]}
-                e["res"] = actual({"FTHG": s.get("home"), "FTAG": s.get("away")})
+            final(e, board(e).get(e["eid"]))
     old = (now - timedelta(days=120)).isoformat()
     stale = (now - timedelta(days=10)).isoformat()   # never graded (postponed, dropped from the feed): forget it
     rec = {k: e for k, e in rec.items() if e["ko"] > old and (e.get("res") or e["ko"] > stale)}
     RECORD.write_text(json.dumps(rec), encoding="utf-8")
     done = [e for e in rec.values() if e.get("res")]
     rows = [(k, p, e["res"][k], e["o"].get(k)) for e in done for k, p in e["p"].items() if k in e["res"]]
-    return {"matches": len(done), "pending": len(rec) - len(done), "since": min((e["ko"][:10] for e in rec.values()), default=""),
+    graded = []  # newest results first, the top bettable pick of each (same shape as backtest()'s list)
+    for e in sorted(done, key=lambda e: e["ko"], reverse=True):
+        top = max(((e["p"][k], k) for k in COL if e["o"].get(k) and k in e["p"] and k in e["res"]), default=None)
+        if top and top[0] >= 0.5 and len(graded) < 40:
+            h, a = e["t"].split(" v ")
+            graded.append({"day": f'{datetime.fromisoformat(e["ko"]):%a %d %b}', "t": f'{h} {e["sc"]} {a}' if e.get("sc") else e["t"],
+                           "l": NAME[top[1]], "p": round(top[0], 3), "o": e["o"][top[1]], "won": e["res"][top[1]]})
+    return {"graded": graded, "matches": len(done), "pending": len(rec) - len(done), "since": min((e["ko"][:10] for e in rec.values()), default=""),
             **summarise(rows)}
 
 
@@ -647,7 +677,8 @@ def research(fx=None):
         opp.setdefault(r["HomeTeam"], r["AwayTeam"]); opp.setdefault(r["AwayTeam"], r["HomeTeam"])
     try:
         models = json.loads(get(OLLAMA + "tags"))["models"]
-        model = models[0]["name"] if models else None
+        names = [m["name"] for m in models]  # other projects install models too: never just take the newest one
+        model = next((n for n in names if n.startswith("qwen2.5")), names[0] if names else None)
     except Exception:
         model = None
     print(f"Researching news for {len(opp)} teams ({'AI model ' + model if model else 'keyword mode - no Ollama model installed'})...", file=sys.stderr)
