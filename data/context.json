@@ -1,69 +1,11 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-07T00:20",
+  "_updated": "2026-12-07T22:57",
   "_world": "",
   "_refs": {
-    "M MacDermid": [],
-    "M Oliver": [
-      "Tottenham vs Arsenal referee: Michael Oliver's history with both clubs - Squawka",
-      "Michael Oliver may have been swayed into wrong Tottenham call vs Arsenal: 'Did someone whisper in his ear?' - Yahoo"
-    ],
-    "P Tierney": [
-      "Paul Tierney appointed referee for Newcastle United v Sunderland Tyne-Wear derby - \u61c2\u7403\u5e1d"
-    ],
-    "R Madley": [],
-    "S Barrott": [
-      "Leny Yoro red card: Key Match Incidents Panel supports referee Sam Barrott's decision to send Yoro off at Liverpool despite FA overturning red card - Sky Sports",
-      "Ref Watch: William Saliba controversy among three Sam Barrott blunders in Brentford vs Arsenal - Yahoo Sports"
-    ]
+    "M MacDermid": []
   },
   "_matches": {
-    "Schalke 04 v Dortmund": "",
-    "Elversberg v Stuttgart": "",
-    "Darmstadt v Braunschweig": "",
-    "St Pauli v Heidenheim": "",
-    "Wolfsburg v Magdeburg": "",
-    "Everton v Fulham": "crowd or protest: Boos ring out at Everton",
-    "Newcastle v Sunderland": "",
-    "Tottenham v Arsenal": "",
-    "Burnley v Preston": "",
-    "Troyes v Lyon": "",
-    "Rennes v Brest": "",
-    "Marseille v Nice": "",
-    "Kalamata v Levadeiakos": "",
-    "Asteras Tripolis v Kifisia": "",
-    "Panathinaikos v Aris": "",
-    "OFI Crete v Iraklis": "",
-    "PAOK v Volos NFC": "",
-    "Genoa v Torino": "",
-    "Lazio v Atalanta": "",
-    "Juventus v Udinese": "",
-    "Milan v Parma": "",
-    "Avellino v Sudtirol": "postponement risk: S\u00fcdtirol missing four players",
-    "Cremonese v Catanzaro": "",
-    "Verona v Palermo": "",
-    "Virtus Entella v Empoli": "",
-    "Heerenveen v Cambuur": "",
-    "Ajax v Utrecht": "",
-    "Go Ahead Eagles v Twente": "postponement risk: Bizarre fireworks incident risks match delay",
-    "Den Haag v Excelsior": "postponement risk: Virus outbreak forces match cancellation",
-    "Estrela v Gil Vicente": "",
-    "Rio Ave v Casa Pia": "",
-    "Estoril v Guimaraes": "",
-    "Famalicao v Academico Viseu": "",
-    "Osasuna v Elche": "",
-    "Ath Bilbao v Real Madrid": "",
-    "Getafe v Valencia": "",
-    "Ath Madrid v Betis": "",
-    "Celta B v Mallorca": "",
-    "Castellon v Almeria": "",
-    "Ceuta v Albacete": "postponement risk: 4-0 Tenerife win raises postponement risk",
-    "Sp Gijon v Granada": "",
-    "Girona v Valladolid": "",
-    "Erzurumspor v Kocaelispor": "",
-    "Besiktas v Samsunspor": "",
-    "Genclerbirligi v Eyupspor": "",
-    "Trabzonspor v Corum": "",
     "Rodez v Reims": "",
     "Panetolikos v Atromitos": "",
     "Venezia v Sassuolo": "",
@@ -75,385 +17,17 @@
     "Cordoba v Las Palmas": "",
     "Kasimpasa v Goztep": ""
   },
-  "Schalke 04": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Dortmund": {
-    "mult": 1.06,
-    "note": "key_player_returns: Revierderby victory; Revierderby most important day of the season"
-  },
-  "Elversberg": {
-    "mult": 1.06,
-    "note": "key_player_returns: Noel Futkeu returns, leads Elversberg to win"
-  },
-  "Stuttgart": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Darmstadt": {
-    "mult": 1.06,
-    "note": "key_player_returns: Kornetka: Max Marie back in Braunschweig training before Darmstadt trip"
-  },
-  "Braunschweig": {
-    "mult": 1.06,
-    "note": "key_player_returns: Glatzel returns after hitting 100th goal"
-  },
-  "St Pauli": {
-    "mult": 1.06,
-    "note": "key_player_returns: Rapp: 'We'll leave everything on the pitch'"
-  },
-  "Heidenheim": {
-    "mult": 0.94,
-    "note": "staff_change: Gerrit Floru\u00df appointed to new Bundesliga monitoring committee"
-  },
-  "Wolfsburg": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Magdeburg": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Everton": {
-    "mult": 1.06,
-    "note": "key_player_returns: Larsson returns for Fulham, impacting Everton"
-  },
-  "Fulham": {
-    "mult": 1.06,
-    "note": "key_player_returns: Larsson returns for Fulham"
-  },
-  "Newcastle": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Sunderland": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Tottenham": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Arsenal": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Burnley": {
-    "mult": 0.94,
-    "note": "staff_change: Sam O\u2019Leary appointed as CEO of Burnley FC"
-  },
-  "Preston": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Troyes": {
-    "mult": 0.91,
-    "note": "injury: Titi, Gozzi and Kon\u00e9 injured for Troyes"
-  },
-  "Lyon": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Rennes": {
-    "mult": 0.91,
-    "note": "staff_change: Bruno Lage to succeed Franck Haise as coach"
-  },
-  "Brest": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Marseille": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Nice": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Kalamata": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Levadeiakos": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Asteras Tripolis": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Kifisia": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Panathinaikos": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Aris": {
-    "mult": 0.94,
-    "note": "staff_change: Ricardo S\u00e1 Pinto sacked after Aris defeat"
-  },
-  "OFI Crete": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Iraklis": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "PAOK": {
-    "mult": 0.94,
-    "note": "injury: Mikel Santamar\u00eda injured, J.Kenny for MRI"
-  },
-  "Volos NFC": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Genoa": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Torino": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Lazio": {
-    "mult": 1.06,
-    "note": "key_player_returns: Candela: Roma derby 'a marvel' as Lazio and Roma meet high for first time in 25 years"
-  },
-  "Atalanta": {
-    "mult": 1.06,
-    "note": "key_player_returns: Taylor, Tavares near return"
-  },
-  "Juventus": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Udinese": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Milan": {
-    "mult": 0.94,
-    "note": "staff_change: Markus Kr\u00f6sche appointed as new CEO of AC Milan"
-  },
-  "Parma": {
-    "mult": 0.94,
-    "note": "off_pitch_distraction: Gilardino furious over criticism before Milan trip"
-  },
-  "Avellino": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Sudtirol": {
-    "mult": 0.94,
-    "note": "injury: Fabian Tait out with knee strain"
-  },
-  "Cremonese": {
-    "mult": 1.06,
-    "note": "key_player_returns: Fabio Gerli returns for Cremonese"
-  },
-  "Catanzaro": {
-    "mult": 0.94,
-    "note": "suspension: Ruggero Frosinini suspended for Cremonese clash"
-  },
-  "Verona": {
-    "mult": 0.94,
-    "note": "staff_change: Marco Baroni close to Verona sacking"
-  },
-  "Palermo": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Virtus Entella": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Empoli": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Heerenveen": {
-    "mult": 1.06,
-    "note": "key_player_returns: Klaverboer returns as Heerenveen favourites"
-  },
-  "Cambuur": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Ajax": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Utrecht": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Go Ahead Eagles": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Twente": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Den Haag": {
-    "mult": 0.94,
-    "note": "off_pitch_distraction: Virus outbreak cancels Den Haag vs Excelsior match"
-  },
-  "Excelsior": {
-    "mult": 0.94,
-    "note": "staff_change: Glenn Bijl joins Excelsior on free transfer"
-  },
-  "Estrela": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Gil Vicente": {
-    "mult": 0.91,
-    "note": "suspension: Lu\u00eds Pinto banned 11 days"
-  },
-  "Rio Ave": {
-    "mult": 0.94,
-    "note": "staff_change: Andr\u00e9 Mazzuco named Rio Ave football director"
-  },
-  "Casa Pia": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Estoril": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Guimaraes": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Famalicao": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Academico Viseu": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Osasuna": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Elche": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Ath Bilbao": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Real Madrid": {
-    "mult": 0.91,
-    "note": "suspension: Tchouam\u00e9ni sees red, held at Athletic Club"
-  },
-  "Getafe": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Valencia": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Ath Madrid": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Betis": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Celta B": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Mallorca": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Castellon": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Almeria": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Ceuta": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Albacete": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Sp Gijon": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Granada": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Girona": {
-    "mult": 1.06,
-    "note": "key_player_returns: Mauro returns from knee surgery"
-  },
-  "Valladolid": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Erzurumspor": {
-    "mult": 0.94,
-    "note": "injury: Festy Ebosele ruled out injured"
-  },
-  "Kocaelispor": {
-    "mult": 0.94,
-    "note": "injury: Festy Ebosele ruled out injured for Kocaelispor"
-  },
-  "Besiktas": {
-    "mult": 0.97,
-    "note": "off_pitch_distraction: Players honored on London restaurant\u2019s Palestine 'Solidarity Wall'"
-  },
-  "Samsunspor": {
-    "mult": 0.94,
-    "note": "staff_change: Batista Mendy talks with Trabzonspor"
-  },
-  "Genclerbirligi": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Eyupspor": {
-    "mult": 0.94,
-    "note": "staff_change: Hora\u021biu Moldovan leaves Eyupspor"
-  },
-  "Trabzonspor": {
-    "mult": 1.06,
-    "note": "key_player_returns: Mohamed Salah leads Trabzonspor to the summit"
-  },
-  "Corum": {
-    "mult": 1.0,
-    "note": ""
-  },
   "Rodez": {
-    "mult": 1.06,
-    "note": "key_player_returns: Cartillier and Darbelet return for Rodez"
+    "mult": 1.0,
+    "note": ""
   },
   "Reims": {
     "mult": 1.0,
     "note": ""
   },
   "Panetolikos": {
-    "mult": 0.94,
-    "note": "injury: Line-ups Panetolikos Agrinio vs Atromitos: team news and injuries"
+    "mult": 1.0,
+    "note": ""
   },
   "Atromitos": {
     "mult": 1.0,
@@ -464,20 +38,20 @@
     "note": ""
   },
   "Sassuolo": {
-    "mult": 1.06,
-    "note": "key_player_returns: Dominguez: Sassuolo key player for Coppa Italia match"
+    "mult": 1.0,
+    "note": ""
   },
   "Fiorentina": {
-    "mult": 0.91,
-    "note": "staff_change: De Gea exit, Caprile top June shortlist"
+    "mult": 1.0,
+    "note": ""
   },
   "Cagliari": {
-    "mult": 1.06,
-    "note": "key_player_returns: Ramos back fit for Cagliari"
+    "mult": 1.0,
+    "note": ""
   },
   "Alverca": {
-    "mult": 0.94,
-    "note": "injury: Z\u00e9 Rafael unlikely to play again in 2026"
+    "mult": 1.06,
+    "note": "key_player_returns: Matheus Fran\u00e7a returns from bench"
   },
   "Moreirense": {
     "mult": 1.0,
@@ -496,8 +70,8 @@
     "note": ""
   },
   "Malaga": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.91,
+    "note": "off_pitch_distraction: Ultras brawl injures several, affects Malaga"
   },
   "Burgos": {
     "mult": 1.0,
