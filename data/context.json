@@ -1,99 +1,375 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-07T22:57",
+  "_updated": "2026-12-08T22:09",
   "_world": "",
   "_refs": {
-    "M MacDermid": []
+    "A Ajibola": [],
+    "A Backhouse": [],
+    "A Bannister": [],
+    "A Herczeg": [],
+    "A Jackson": [],
+    "A Kitchen": [],
+    "A Miller": [],
+    "B Toner": [],
+    "D Baines": [],
+    "D Webb": [],
+    "E Duckworth": [],
+    "F Hallam": [],
+    "G Rhodes": [],
+    "G Ward": [],
+    "J Durkin": [],
+    "L Smith": [],
+    "M Corlett": [],
+    "M Donohue": [],
+    "M Norton": [],
+    "M Russell": [],
+    "N Smith": [],
+    "O Langford": [],
+    "R Massey-Ellis": [],
+    "T Kirk": [],
+    "W Davis": []
   },
   "_matches": {
-    "Rodez v Reims": "",
-    "Panetolikos v Atromitos": "",
-    "Venezia v Sassuolo": "",
-    "Fiorentina v Cagliari": "",
-    "Alverca v Moreirense": "",
-    "Hibernian v Rangers": "",
-    "Sevilla v Malaga": "",
-    "Burgos v Cadiz": "",
-    "Cordoba v Las Palmas": "",
-    "Kasimpasa v Goztep": ""
+    "Blackburn v Norwich": "",
+    "Millwall v Sheffield United": "",
+    "QPR v Wolves": "",
+    "Swansea v Bolton": "",
+    "West Brom v Cardiff": "",
+    "Wrexham v Charlton": "",
+    "Birmingham v Watford": "",
+    "West Ham v Middlesbrough": "",
+    "Boreham Wood v Sutton": "",
+    "Aldershot v Altrincham": "",
+    "Eastleigh v Hornchurch": "",
+    "Harrogate v Woking": "",
+    "Hartlepool v Forest Green": "",
+    "Kidderminster v Carlisle": "",
+    "Solihull v Worthing": "postponement risk: Weather could affect the match.",
+    "Southend v Boston Utd": "",
+    "Benevento v Padova": "",
+    "Carrarese v Pisa": "",
+    "Vicenza v Mantova": "",
+    "Ascoli v Juve Stabia": "",
+    "Sampdoria v Modena": "",
+    "Derby v Bristol City": "",
+    "Lincoln v Stoke": "",
+    "Preston v Portsmouth": "",
+    "Southampton v Burnley": "",
+    "Barrow v Tamworth": "",
+    "Gateshead v Halifax": "",
+    "Scunthorpe v Fylde": "",
+    "Yeovil v Wealdstone": "",
+    "Verona v Avellino": "",
+    "Arezzo v Cesena": "postponement risk: Chierico and Ferrari out for Arezzo",
+    "Catanzaro v Virtus Entella": "postponement risk: Protests, vehicle swaps delayed kick-off",
+    "Empoli v Sudtirol": "",
+    "Palermo v Cremonese": "",
+    "Andorra v Mallorca": "",
+    "Castellon v Eibar": "",
+    "Granada v Tenerife": "",
+    "Leicester v Sheffield Weds": ""
   },
-  "Rodez": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Reims": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Panetolikos": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Atromitos": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Venezia": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Sassuolo": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Fiorentina": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Cagliari": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Alverca": {
+  "Blackburn": {
     "mult": 1.06,
-    "note": "key_player_returns: Matheus Fran\u00e7a returns from bench"
+    "note": "key_player_returns: McLoughlin returns from red card"
   },
-  "Moreirense": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Hibernian": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Rangers": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Sevilla": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Malaga": {
+  "Norwich": {
     "mult": 0.91,
-    "note": "off_pitch_distraction: Ultras brawl injures several, affects Malaga"
+    "note": "staff_change: Clement to take medical leave"
   },
-  "Burgos": {
+  "Millwall": {
     "mult": 1.0,
     "note": ""
   },
-  "Cadiz": {
+  "Sheffield United": {
+    "mult": 1.06,
+    "note": "key_player_returns: Four changes for Sheffield United"
+  },
+  "QPR": {
+    "mult": 0.91,
+    "note": "injury: Jake Clarke-Salter, Dennis Cirkin, Kwarme Poku out until January"
+  },
+  "Wolves": {
     "mult": 1.0,
     "note": ""
   },
-  "Cordoba": {
+  "Swansea": {
+    "mult": 0.94,
+    "note": "staff_change: Freyr Alexandersson hired as new boss"
+  },
+  "Bolton": {
+    "mult": 1.06,
+    "note": "key_player_returns: Steve Sidwell and Mick McCarthy set to return for Bolton"
+  },
+  "West Brom": {
     "mult": 1.0,
     "note": ""
   },
-  "Las Palmas": {
+  "Cardiff": {
+    "mult": 0.94,
+    "note": "injury: Fish injury compounds Cardiff's defensive crisis"
+  },
+  "Wrexham": {
+    "mult": 1.06,
+    "note": "key_player_returns: Broadhead close to return for Wrexham"
+  },
+  "Charlton": {
     "mult": 1.0,
     "note": ""
   },
-  "Kasimpasa": {
+  "Birmingham": {
     "mult": 1.0,
     "note": ""
   },
-  "Goztep": {
+  "Watford": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "West Ham": {
+    "mult": 1.06,
+    "note": "key_player_returns: Parker updates on Bowen\u2019s injury"
+  },
+  "Middlesbrough": {
+    "mult": 0.94,
+    "note": "staff_change: Dan Cole signs scholarship with Middlesbrough FC"
+  },
+  "Boreham Wood": {
+    "mult": 1.06,
+    "note": "key_player_returns: Dinanga joins on short-term loan"
+  },
+  "Sutton": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Aldershot": {
+    "mult": 0.94,
+    "note": "staff_change: Jack Matton joins Aldershot Town FC"
+  },
+  "Altrincham": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Eastleigh": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Hornchurch": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Harrogate": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Woking": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Hartlepool": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Forest Green": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Kidderminster": {
+    "mult": 1.06,
+    "note": "key_player_returns: Reece Devine extends Harriers contract"
+  },
+  "Carlisle": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Solihull": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Worthing": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Southend": {
+    "mult": 0.94,
+    "note": "staff_change: Taha Brown added to board of directors"
+  },
+  "Boston Utd": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Benevento": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Padova": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Carrarese": {
+    "mult": 1.06,
+    "note": "key_player_returns: Shpendi returns for Carrarese"
+  },
+  "Pisa": {
+    "mult": 1.06,
+    "note": "key_player_returns: Luca D'Angelo returns to Pisa"
+  },
+  "Vicenza": {
+    "mult": 0.94,
+    "note": "staff_change: Dionigi eyes aggressive pressing for Vicenza"
+  },
+  "Mantova": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Ascoli": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Juve Stabia": {
+    "mult": 0.91,
+    "note": "staff_change: Fabrizio Castori named Juve Stabia coach"
+  },
+  "Sampdoria": {
+    "mult": 1.06,
+    "note": "key_player_returns: D'Angelo returns to Pisa with Sampdoria"
+  },
+  "Modena": {
+    "mult": 1.06,
+    "note": "key_player_returns: Daniele Montevago returns, pressure on Andrea Belotti"
+  },
+  "Derby": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Bristol City": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Lincoln": {
+    "mult": 0.94,
+    "note": "staff_change: Alan Sheehan appointed as head coach"
+  },
+  "Stoke": {
+    "mult": 1.06,
+    "note": "key_player_returns: Manhoef returns for Stoke City"
+  },
+  "Preston": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Portsmouth": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Southampton": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Burnley": {
+    "mult": 0.94,
+    "note": "staff_change: Sam O\u2019Leary appointed as CEO of Burnley FC"
+  },
+  "Barrow": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Tamworth": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Gateshead": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Halifax": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Scunthorpe": {
+    "mult": 0.94,
+    "note": "staff_change: Craig Hewitt signed on loan as Scunthorpe winger"
+  },
+  "Fylde": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Yeovil": {
+    "mult": 1.06,
+    "note": "key_player_returns: Bradley Slade Joins Yeovil Town on Loan from Fulham"
+  },
+  "Wealdstone": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Verona": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Avellino": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Arezzo": {
+    "mult": 0.94,
+    "note": "staff_change: Fabio Caserta takes over Arezzo"
+  },
+  "Cesena": {
+    "mult": 1.06,
+    "note": "key_player_returns: Shpendi returns for Cesena vs Carrarese"
+  },
+  "Catanzaro": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Virtus Entella": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Empoli": {
+    "mult": 0.94,
+    "note": "staff_change: Tonelli set to keep 4-2-3-1"
+  },
+  "Sudtirol": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Palermo": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Cremonese": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Andorra": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Mallorca": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Castellon": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Eibar": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Granada": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Tenerife": {
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Jes\u00fas de Miguel's death affects Tenerife"
+  },
+  "Leicester": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sheffield Weds": {
     "mult": 1.0,
     "note": ""
   }
