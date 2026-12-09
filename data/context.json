@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-09T00:12",
+  "_updated": "2026-12-09T02:46",
   "_world": "",
   "_refs": {
     "A Ajibola": [],
@@ -24,7 +24,7 @@
     "Yeovil v Wealdstone": "",
     "Verona v Avellino": "",
     "Arezzo v Cesena": "postponement risk: Mangraviti out, Chierico and Ferrari also unavailable",
-    "Catanzaro v Virtus Entella": "postponement risk: Protests, vehicle swaps delayed kick-off",
+    "Catanzaro v Virtus Entella": "",
     "Empoli v Sudtirol": "",
     "Palermo v Cremonese": "",
     "Andorra v Mallorca": "postponement risk: Andorra Airlines insolvent, shutting down all operations",
@@ -62,7 +62,7 @@
   },
   "Burnley": {
     "mult": 0.94,
-    "note": "staff_change: Sam O\u2019Leary appointed as Chief Executive Officer"
+    "note": "staff_change: Sam O\u2019Leary appointed as CEO of Burnley FC"
   },
   "Barrow": {
     "mult": 1.0,
@@ -77,12 +77,12 @@
     "note": ""
   },
   "Halifax": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Owen Peacock returns as lead analyst for FC Halifax Town"
   },
   "Scunthorpe": {
     "mult": 0.94,
-    "note": "staff_change: Craig Hewitt signed on loan as Scunthorpe winger"
+    "note": "staff_change: Craig Hewitt signs York City winger on loan"
   },
   "Fylde": {
     "mult": 1.0,
@@ -105,8 +105,8 @@
     "note": ""
   },
   "Arezzo": {
-    "mult": 0.94,
-    "note": "staff_change: Cutolo says defence needs overhaul"
+    "mult": 0.91,
+    "note": "staff_change: Fabio Caserta takes over Arezzo"
   },
   "Cesena": {
     "mult": 1.06,
@@ -121,8 +121,8 @@
     "note": ""
   },
   "Empoli": {
-    "mult": 0.94,
-    "note": "staff_change: Tonelli set to keep 4-2-3-1"
+    "mult": 1.0,
+    "note": ""
   },
   "Sudtirol": {
     "mult": 0.94,
@@ -133,8 +133,8 @@
     "note": ""
   },
   "Cremonese": {
-    "mult": 1.06,
-    "note": "key_player_returns: Gabriel Herzuah returns for Cremonese"
+    "mult": 1.0,
+    "note": ""
   },
   "Andorra": {
     "mult": 1.0,
@@ -149,8 +149,8 @@
     "note": ""
   },
   "Eibar": {
-    "mult": 1.06,
-    "note": "key_player_returns: Urri and Quadri return for Eibar"
+    "mult": 1.0,
+    "note": ""
   },
   "Granada": {
     "mult": 1.0,
