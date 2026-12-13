@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-13T01:50",
+  "_updated": "2026-12-13T05:45",
   "_world": "",
   "_refs": {
     "A Madley": [],
@@ -26,8 +26,8 @@
     "Hoffenheim v Bayern Munich": "",
     "Werder Bremen v Leverkusen": "",
     "Bochum v Heidenheim": "",
-    "Greuther Furth v Wolfsburg": "",
-    "Osnabruck v St Pauli": "",
+    "Greuther Furth v Wolfsburg": "postponement risk: Wolfsburg duo injured, risk postponement",
+    "Osnabruck v St Pauli": "postponement risk: St. Pauli visiting Osnabr\u00fcck with travel concerns",
     "Arsenal v Bournemouth": "",
     "Brighton v Everton": "",
     "Sunderland v Nott'm Forest": "",
@@ -41,7 +41,7 @@
     "AEK v Volos NFC": "",
     "PAOK v Panathinaikos": "",
     "Lazio v Roma": "",
-    "Inter v Torino": "postponement risk: Inter star injured in car crash, doubt for match",
+    "Inter v Torino": "travel or congestion: Inter star injured in car crash, doubt for match",
     "Parma v Fiorentina": "",
     "Napoli v Milan": "",
     "Cremonese v Carrarese": "",
@@ -63,20 +63,20 @@
     "La Coruna v Ath Bilbao": "",
     "Sociedad v Getafe": "",
     "Real Madrid v Osasuna": "",
-    "Eibar v Sp Gijon": "postponement risk: Ferrari and Casas back, Corredera out",
+    "Eibar v Sp Gijon": "",
     "Granada v Girona": "",
     "Cordoba v Castellon": "",
     "Mallorca v Burgos": "",
-    "Valladolid v Tenerife": "postponement risk: Tenerife's away ticket deadline raises postponement risk",
+    "Valladolid v Tenerife": "",
     "Kocaelispor v Genclerbirligi": "",
-    "Goztep v Konyaspor": "",
+    "Goztep v Konyaspor": "travel or congestion: G\u00f6ztepe with three absentees",
     "Rizespor v Buyuksehyr": "",
     "Fenerbahce v Trabzonspor": "",
     "Hull v Tottenham": "",
     "Sochaux v Montpellier": "",
     "Kifisia v OFI Crete": "",
     "Atalanta v Genoa": "",
-    "Juventus v Monza": "postponement risk: Varela forced out, match in doubt",
+    "Juventus v Monza": "postponement risk: Varela forced out, risk of Monza absence",
     "Benfica v Sp Braga": "",
     "Espanol v Celta": "",
     "Eldense v Andorra": "",
@@ -95,12 +95,12 @@
     "note": ""
   },
   "Westerlo": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Interim boss refuses to abandon Westerlo's identity"
   },
   "Mechelen": {
     "mult": 0.91,
-    "note": "staff_change: Fred Vanderbiest sacked after Mechelen's Belgian Cup exit"
+    "note": "staff_change: Fred Vanderbiest sacked after Mechelen's loss"
   },
   "St. Gilloise": {
     "mult": 1.0,
@@ -127,16 +127,16 @@
     "note": "key_player_returns: Jonas Urbig set to return for Hoffenheim"
   },
   "Bayern Munich": {
-    "mult": 1.06,
-    "note": "key_player_returns: Robben and Rib\u00e9ry inducted into Hall of Fame"
+    "mult": 1.0,
+    "note": ""
   },
   "Werder Bremen": {
-    "mult": 0.91,
-    "note": "injury: Muscle injury rules out Werder Bremen star"
+    "mult": 1.0,
+    "note": ""
   },
   "Leverkusen": {
-    "mult": 0.94,
-    "note": "injury: Vlahovi\u0107 out, Diaby doubtful"
+    "mult": 1.06,
+    "note": "key_player_returns: Vlahovi\u0107 out, Schick in form"
   },
   "Bochum": {
     "mult": 1.0,
@@ -175,8 +175,8 @@
     "note": ""
   },
   "Everton": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "injury: N\u00f8rgaard undergoes surgery"
   },
   "Sunderland": {
     "mult": 1.0,
@@ -184,7 +184,7 @@
   },
   "Nott'm Forest": {
     "mult": 0.94,
-    "note": "injury: Nottingham Forest transfer news: 'Concrete enquiry' made for 18-year-old Simone Lontani"
+    "note": "injury: Nottingham Forest player ready to bid \u00a320m for Liverpool player"
   },
   "Coventry": {
     "mult": 1.0,
@@ -195,8 +195,8 @@
     "note": "staff_change: Unai Emery signs new long-term contract"
   },
   "Crystal Palace": {
-    "mult": 1.06,
-    "note": "key_player_returns: Thomas Frank's side showing signs of life"
+    "mult": 1.0,
+    "note": ""
   },
   "Man United": {
     "mult": 1.0,
@@ -204,7 +204,7 @@
   },
   "Lincoln": {
     "mult": 0.94,
-    "note": "staff_change: Sheehan appointed head coach for Lincoln City"
+    "note": "staff_change: Alan Sheehan appointed as head coach"
   },
   "Norwich": {
     "mult": 0.91,
@@ -227,8 +227,8 @@
     "note": ""
   },
   "Lyon": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "injury: Alejandro Gomes Rodriguez suffers setback"
   },
   "Marseille": {
     "mult": 1.0,
@@ -243,7 +243,7 @@
     "note": ""
   },
   "AEK": {
-    "mult": 0.91,
+    "mult": 0.94,
     "note": "off_pitch_distraction: Marko Nikolic accusses Okan Buruk of dive"
   },
   "Volos NFC": {
@@ -251,8 +251,8 @@
     "note": ""
   },
   "PAOK": {
-    "mult": 1.06,
-    "note": "key_player_returns: Cyriel Dessers returns for PAOK"
+    "mult": 1.0,
+    "note": ""
   },
   "Panathinaikos": {
     "mult": 1.0,
@@ -271,12 +271,12 @@
     "note": ""
   },
   "Torino": {
-    "mult": 0.94,
-    "note": "off_pitch_distraction: Joe Hart fans invaded training ground"
+    "mult": 0.91,
+    "note": "off_pitch_distraction: Joe Hart's fans invaded training ground"
   },
   "Parma": {
-    "mult": 1.06,
-    "note": "key_player_returns: Gilardino returns to Parma for Fiorentina match"
+    "mult": 1.0,
+    "note": ""
   },
   "Fiorentina": {
     "mult": 1.0,
@@ -308,7 +308,7 @@
   },
   "Virtus Entella": {
     "mult": 0.91,
-    "note": "staff_change: Andrea Chiappella sacked after poor form"
+    "note": "staff_change: Andrea Chiappella sacked after poor results"
   },
   "Arezzo": {
     "mult": 1.0,
@@ -351,8 +351,8 @@
     "note": ""
   },
   "Den Haag": {
-    "mult": 0.94,
-    "note": "off_pitch_distraction: Devin Haen: Willem II eye six points from ADO Den Haag"
+    "mult": 1.0,
+    "note": ""
   },
   "AZ Alkmaar": {
     "mult": 1.0,
@@ -376,7 +376,7 @@
   },
   "Nacional": {
     "mult": 0.91,
-    "note": "staff_change: Coates retires from Nacional"
+    "note": "staff_change: Coates retires, impacting squad"
   },
   "Moreirense": {
     "mult": 1.0,
@@ -391,8 +391,8 @@
     "note": ""
   },
   "Alverca": {
-    "mult": 0.94,
-    "note": "staff_change: S\u00e9rgio Ferreira demands Alverca consistency"
+    "mult": 1.06,
+    "note": "key_player_returns: S\u00e9rgio Ferreira demands Alverca consistency"
   },
   "Porto": {
     "mult": 1.0,
@@ -404,7 +404,7 @@
   },
   "Hearts": {
     "mult": 1.06,
-    "note": "key_player_returns: Josh McPake scores late goal"
+    "note": "key_player_returns: Josh McPake scores stoppage-time goal"
   },
   "Motherwell": {
     "mult": 1.0,
@@ -427,8 +427,8 @@
     "note": ""
   },
   "Sociedad": {
-    "mult": 1.06,
-    "note": "key_player_returns: Ochieng renews with Real Sociedad until 2030"
+    "mult": 1.0,
+    "note": ""
   },
   "Getafe": {
     "mult": 1.0,
@@ -468,7 +468,7 @@
   },
   "Mallorca": {
     "mult": 0.94,
-    "note": "staff_change: Marques leaves Liverpool, joins Mallorca as Sporting Director"
+    "note": "staff_change: Marques leaves Liverpool to join Mallorca as sporting director"
   },
   "Burgos": {
     "mult": 1.0,
@@ -484,7 +484,7 @@
   },
   "Kocaelispor": {
     "mult": 1.06,
-    "note": "key_player_returns: Kocaelispor favoured, 2-0 vs Genclerbirligi"
+    "note": "key_player_returns: Kocaelispor favoured, 2-0 in vs Genclerbirligi SK prediction"
   },
   "Genclerbirligi": {
     "mult": 1.0,
@@ -515,8 +515,8 @@
     "note": ""
   },
   "Hull": {
-    "mult": 1.06,
-    "note": "key_player_returns: Acun Ilicali returns in January"
+    "mult": 1.0,
+    "note": ""
   },
   "Tottenham": {
     "mult": 1.0,
@@ -544,7 +544,7 @@
   },
   "Genoa": {
     "mult": 1.06,
-    "note": "key_player_returns: Osmaji\u0107 leads Genoa against Torino"
+    "note": "key_player_returns: Osmaji\u0107 leads Genoa; Simeone and Adams start"
   },
   "Juventus": {
     "mult": 1.0,
@@ -552,11 +552,11 @@
   },
   "Monza": {
     "mult": 0.94,
-    "note": "suspension: Kolo Muani suspended for Juventus match"
+    "note": "injury: Varela doubt for Monza vs Juventus"
   },
   "Benfica": {
-    "mult": 1.06,
-    "note": "key_player_returns: Pavlidis as Forward of the Month returns"
+    "mult": 1.0,
+    "note": ""
   },
   "Sp Braga": {
     "mult": 1.0,
@@ -567,16 +567,16 @@
     "note": ""
   },
   "Celta": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.91,
+    "note": "injury: Aspas out for a month"
   },
   "Eldense": {
-    "mult": 0.94,
-    "note": "off_pitch_distraction: Messi and Piqu\u00e9 to meet as rivals"
-  },
-  "Andorra": {
     "mult": 1.0,
     "note": ""
+  },
+  "Andorra": {
+    "mult": 1.06,
+    "note": "key_player_returns: Hugo L\u00f3pez returns for Andorra"
   },
   "Gaziantep": {
     "mult": 1.0,
