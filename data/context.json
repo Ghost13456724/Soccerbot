@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-14T04:27",
+  "_updated": "2026-12-14T07:14",
   "_world": "",
   "_refs": {
     "T Harrington": [
@@ -51,12 +51,12 @@
     "note": "key_player_returns: Baldanzi and Otoa continue recovery"
   },
   "Juventus": {
-    "mult": 0.94,
-    "note": "staff_change: Cabal undergoes surgery"
+    "mult": 1.0,
+    "note": ""
   },
   "Monza": {
     "mult": 0.94,
-    "note": "suspension: Kolo Muani suspended for Monza vs Juventus"
+    "note": "suspension: Kolo Muani suspended for Monza match"
   },
   "Benfica": {
     "mult": 1.0,
@@ -75,12 +75,12 @@
     "note": "injury: Aspas out for a month"
   },
   "Eldense": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Messi returns after not playing for Eldense"
   },
   "Andorra": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Hugo L\u00f3pez seals Andorra's 1-0 home win"
   },
   "Gaziantep": {
     "mult": 1.0,
@@ -88,6 +88,6 @@
   },
   "Besiktas": {
     "mult": 1.06,
-    "note": "key_player_returns: Vlahovic and Murillo fit for Besiktas"
+    "note": "key_player_returns: Vlahovic and Murillo fit for Besiktas vs Gaziantep"
   }
 }
