@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-14T00:59",
+  "_updated": "2026-12-14T04:27",
   "_world": "",
   "_refs": {
     "T Harrington": [
@@ -12,7 +12,7 @@
     "Sochaux v Montpellier": "",
     "Kifisia v OFI Crete": "",
     "Atalanta v Genoa": "",
-    "Juventus v Monza": "postponement risk: Varela forced out, clash in doubt",
+    "Juventus v Monza": "",
     "Benfica v Sp Braga": "",
     "Espanol v Celta": "",
     "Eldense v Andorra": "",
@@ -23,8 +23,8 @@
     "note": "key_player_returns: Key stats and talking points for Hull vs Tottenham"
   },
   "Tottenham": {
-    "mult": 1.06,
-    "note": "key_player_returns: Christian Eriksen announces retirement from Tottenham Hotspur"
+    "mult": 1.0,
+    "note": ""
   },
   "Sochaux": {
     "mult": 1.06,
@@ -48,19 +48,19 @@
   },
   "Genoa": {
     "mult": 1.06,
-    "note": "key_player_returns: Baldanzi and Otoa recover for Atalanta trip"
+    "note": "key_player_returns: Baldanzi and Otoa continue recovery"
   },
   "Juventus": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Cabal undergoes surgery"
   },
   "Monza": {
-    "mult": 1.06,
-    "note": "key_player_returns: Spalletti warns Juventus, Monza key players will test Juventus"
+    "mult": 0.94,
+    "note": "suspension: Kolo Muani suspended for Monza vs Juventus"
   },
   "Benfica": {
-    "mult": 1.06,
-    "note": "key_player_returns: Pavlidis returns as Forward of the Month"
+    "mult": 1.0,
+    "note": ""
   },
   "Sp Braga": {
     "mult": 1.0,
@@ -87,7 +87,7 @@
     "note": ""
   },
   "Besiktas": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Vlahovic and Murillo fit for Besiktas"
   }
 }
