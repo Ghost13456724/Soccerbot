@@ -2,6 +2,7 @@
 
   python bot.py serve                          phone/PC web page on port 8000 (refreshes itself every 10 min)
   python bot.py [--bank 1000]                  text report: probabilities, value bets, best pick of day/week
+  python bot.py news                           has the news research helped? (needs a few hundred matches)
   python bot.py backtest [days]                how the bot's predictions did on the last N days of results (default 7)
   python bot.py acca Chelsea:H Hull:A Leeds:O  accumulator check (Team:CODE, codes: H D A 1X X2 O15 O U O35 BTTS NBTTS C95 Y35 ...)
   python bot.py live                           live scores right now
@@ -561,6 +562,27 @@ def record_update(entries):
             **summarise(rows)}
 
 
+def news_check(entries):
+    """Does the news research help? Looks only at graded matches where news moved the prediction. Two answers:
+    brier (lower = better) with and without news, and z: did results land on the side the news pointed to, beyond what the
+    no-news prediction already expected? z above +2 = the news carries something extra; near 0 = it adds nothing.
+    z matters most: news reaches the final number through BLEND (10%), so the two briers will always be nearly equal."""
+    es = [e for e in entries if e.get("res") and e.get("p0") and e["m"][0] != e["m"][1]]
+    brier = lambda key: sum((e[key][k] - e["res"][k]) ** 2 for e in es for k in "HDA") / len(es) if es else 0
+    got = var = 0
+    for e in es:
+        p, side = e["p0"], 1 if e["m"][0] > e["m"][1] else -1
+        got += side * (e["res"]["H"] - e["res"]["A"] - (p["H"] - p["A"]))
+        var += p["H"] + p["A"] - (p["H"] - p["A"]) ** 2
+    return {"matches": len(es), "with": brier("p"), "without": brier("p0"), "z": got / math.sqrt(var) if var else 0}
+
+
+def print_news():
+    n = news_check(json.loads(RECORD.read_text(encoding="utf-8")).values())
+    print(f"{n['matches']} finished matches where news moved the prediction\nerror with news {n['with']:.4f}, without {n['without']:.4f}"
+          f"\nresults leaning the way the news pointed: z = {n['z']:+.1f} (above +2 = news helps, near 0 = it doesn't)")
+
+
 def print_backtest(days):
     b = backtest(days)
     print(f"\n=== BACKTEST: last {b['days']} days, {b['matches']} finished matches ===")
@@ -717,7 +739,9 @@ def load():
     divs = sorted({r["Div"] for _, r in fx})
     with ThreadPoolExecutor(8) as ex:
         rts = dict(zip(divs, ex.map(ratings, divs)))
-    out = [{"d": d, "r": r, **dict(zip("px", project(r, rts[r["Div"]], ctx))),
+    nudge = lambda t: float(ctx.get(t, {}).get("mult", 1))
+    out = [{"d": d, "r": r, **dict(zip("px", project(r, rts[r["Div"]], ctx))), "p0": predict(r, rts[r["Div"]], {}),  # p0: no news
+            "m": [nudge(r["HomeTeam"]), nudge(r["AwayTeam"])],
             "note": " | ".join(ctx[t]["note"] for t in (r["HomeTeam"], r["AwayTeam"]) if ctx.get(t, {}).get("note"))}
            for d, r in fx if rts[r["Div"]]]
     return sorted(out, key=lambda m: (m["d"], m["r"].get("Time", "")))
@@ -838,7 +862,8 @@ def page():
         ko = uk_to_utc(ko)
         entries[f'fd|{r["Div"]}|{r["Date"]}|{h}'] = {
             "ko": ko.isoformat(), "t": f"{h} v {a}", "div": r["Div"], "d": r["Date"], "h": h,
-            "p": {k: round(v, 4) for k, v in m["p"].items()}, "o": {k: o for k in COL if (o := odds(r, "Max", k))}}
+            "p": {k: round(v, 4) for k, v in m["p"].items()}, "o": {k: o for k in COL if (o := odds(r, "Max", k))},
+            "m": m["m"], "p0": {k: round(v, 4) for k, v in m["p0"].items()}}  # for `news`: same prediction without the news
         matches.append({"id": f'fd|{r["Div"]}|{r["Date"]}|{h}', "h": h, "a": a, "lg": LEAGUES.get(r["Div"], r["Div"]), "when": f'{day} {r.get("Time", "")}'.strip(),
                         "n": m["note"], "days": days, "ko": ko.isoformat() + "Z", "top": r["Div"] in TOP_DIVS, "x": [round(v, 2) for v in m["x"]],
                         "fh": forms(r["Div"]).get(h, ""), "fa": forms(r["Div"]).get(a, ""),
@@ -931,6 +956,9 @@ HTML = Path(__file__).with_name("page.html")  # read on every rebuild, so design
 
 
 def test():
+    e = {"m": [1.06, 1], "p0": {"H": .5, "D": .2, "A": .3}, "p": {"H": .6, "D": .2, "A": .2}, "res": {"H": True, "D": False, "A": False}}
+    n = news_check([e, {**e, "m": [1, 1]}, {**e, "res": None}, {"p": e["p"], "res": e["res"]}])
+    assert n["matches"] == 1 and n["with"] < n["without"] and n["z"] > 0 and news_check([{**e, "m": [1, 1.06]}])["z"] < 0 and news_check([])["z"] == 0
     assert same_team("Espanol", "Espanyol") and same_team("Sp Lisbon", "Sporting CP") and not same_team("Sp Lisbon", "Sporting Gijon")
     p = markets(1.6, 1.1, 10.2, 3.9)
     assert abs(p["H"] + p["D"] + p["A"] - 1) < 1e-9 and abs(p["O"] + p["U"] - 1) < 1e-9
@@ -977,6 +1005,6 @@ if __name__ == "__main__":
         del a[i:i + 2]
     cmd = a[0] if a else "report"
     {"report": lambda: report(bank), "acca": lambda: acca(a[1:], bank), "live": lambda: print("\n".join(live_rows())),
-     "test": test, "serve": serve, "build": lambda: build("quick" in a), "backtest": lambda: print_backtest(int(a[1]) if len(a) > 1 else 7),
+     "news": print_news, "test": test, "serve": serve, "build": lambda: build("quick" in a), "backtest": lambda: print_backtest(int(a[1]) if len(a) > 1 else 7),
      "research": lambda: print(f"context.json updated: {sum(1 for v in research().values() if isinstance(v, dict) and 'mult' in v)} teams")}.get(
         cmd, lambda: print(__doc__))()
