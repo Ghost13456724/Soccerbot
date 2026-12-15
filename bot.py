@@ -434,6 +434,8 @@ def american(s):
 def stems(name):
     import unicodedata
     plain = unicodedata.normalize("NFD", name.lower()).encode("ascii", "ignore").decode().replace("'", " ")
+    for odd, same in (("espanol", "espanyol"), ("sp lisbon", "lisbonscp"), ("sporting cp", "lisbonscp")):  # no shared prefix
+        plain = plain.replace(odd, same)
     return [t for t in plain.split() if len(t) >= 4]
 
 
@@ -929,6 +931,7 @@ HTML = Path(__file__).with_name("page.html")  # read on every rebuild, so design
 
 
 def test():
+    assert same_team("Espanol", "Espanyol") and same_team("Sp Lisbon", "Sporting CP") and not same_team("Sp Lisbon", "Sporting Gijon")
     p = markets(1.6, 1.1, 10.2, 3.9)
     assert abs(p["H"] + p["D"] + p["A"] - 1) < 1e-9 and abs(p["O"] + p["U"] - 1) < 1e-9
     assert p["H"] > p["A"] and markets(3, 3)["O"] > markets(0.5, 0.5)["O"]
