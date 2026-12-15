@@ -576,10 +576,10 @@ def print_backtest(days):
 
 def fixtures():
     today = date.today()
-    fx = [(d, r) for r in rows(BASE + "fixtures.csv") if (d := parse_date(r.get("Date"))) and d >= today]
-    if not fx:
-        sys.exit("No upcoming fixtures in the feed right now (or no internet).")
-    return fx
+    feed = rows(BASE + "fixtures.csv")
+    if not feed:
+        sys.exit("Could not read the fixtures feed (no internet?).")
+    return [(d, r) for r in feed if (d := parse_date(r.get("Date"))) and d >= today]  # empty between rounds (most Tuesdays): ESPN's matches still show
 
 
 def headlines(q, n=8):
@@ -671,7 +671,7 @@ def match_note(home, away, news, model):
 
 
 def research(fx=None):
-    fx = sorted(fx or fixtures(), key=lambda x: x[0])  # soonest first, so a time budget cuts the far-off matches
+    fx = sorted(fixtures() if fx is None else fx, key=lambda x: x[0])  # soonest first, so a time budget cuts the far-off matches
     opp = {}
     for _, r in fx:
         opp.setdefault(r["HomeTeam"], r["AwayTeam"]); opp.setdefault(r["AwayTeam"], r["HomeTeam"])
@@ -708,7 +708,7 @@ def research(fx=None):
 
 def load():
     fx = fixtures()
-    if not CTX.exists() or time.time() - CTX.stat().st_mtime > RESEARCH_HOURS * 3600:
+    if not CTX.exists() or (fx and time.time() - CTX.stat().st_mtime > RESEARCH_HOURS * 3600):  # nothing to research between rounds
         ctx = research(fx)
     else:
         ctx = json.loads(CTX.read_text(encoding="utf-8"))
