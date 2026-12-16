@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-16T19:29",
+  "_updated": "2026-12-16T21:45",
   "_world": "",
   "_refs": {
     "S Parkinson": []
@@ -14,8 +14,8 @@
     "note": ""
   },
   "AEK": {
-    "mult": 1.06,
-    "note": "key_player_returns: Key players return for AEK Athens vs Atromitos"
+    "mult": 1.0,
+    "note": ""
   },
   "Crewe": {
     "mult": 1.0,
