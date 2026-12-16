@@ -1,95 +1,25 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-15T13:30",
+  "_updated": "2026-12-16T04:19",
   "_world": "",
   "_refs": {
-    "A Chilowicz": [],
-    "A Grieve": [],
-    "A Hendry": [],
-    "L Doughty": [],
-    "L Hogarth": [],
-    "M Russell": [],
-    "O Mackey": [],
     "S Parkinson": []
   },
   "_matches": {
-    "Barnsley v Milton Keynes Dons": "",
-    "Doncaster v Oxford": "",
-    "Peterboro v Notts County": "",
-    "Colchester v Port Vale": "",
-    "Dunfermline v Morton": "",
-    "Cove Rangers v East Kilbride": "",
-    "Spartans v Dumbarton": "",
     "Atromitos v AEK": "",
     "Crewe v Salford": ""
-  },
-  "Barnsley": {
-    "mult": 1.06,
-    "note": "key_player_returns: Harban returns to boost Barnsley squad"
-  },
-  "Milton Keynes Dons": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Doncaster": {
-    "mult": 1.06,
-    "note": "key_player_returns: Aaron Ramsey relishing match after lay-off"
-  },
-  "Oxford": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Peterboro": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Notts County": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Colchester": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Port Vale": {
-    "mult": 1.06,
-    "note": "key_player_returns: Keyrol Figueroa scores dramatic winner"
-  },
-  "Dunfermline": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Morton": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Cove Rangers": {
-    "mult": 0.94,
-    "note": "injury: Team news and injuries for Cove Rangers vs East Kilbride"
-  },
-  "East Kilbride": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Spartans": {
-    "mult": 1.06,
-    "note": "key_player_returns: Davide Marsura on trial at \u0126amrun Spartans"
-  },
-  "Dumbarton": {
-    "mult": 1.06,
-    "note": "key_player_returns: Josiah wins second Player of the Month prize"
   },
   "Atromitos": {
     "mult": 1.0,
     "note": ""
   },
   "AEK": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.91,
+    "note": "off_pitch_distraction: Marko Nikolic accusses Okan Buruk, mass brawl"
   },
   "Crewe": {
-    "mult": 1.06,
-    "note": "key_player_returns: Calum Agius signs new deal until 2029"
+    "mult": 1.0,
+    "note": ""
   },
   "Salford": {
     "mult": 1.0,
