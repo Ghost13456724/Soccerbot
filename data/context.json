@@ -1,25 +1,16 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-16T23:29",
+  "_updated": "2026-12-17T15:47",
   "_world": "",
   "_refs": {
     "S Parkinson": []
   },
   "_matches": {
-    "Atromitos v AEK": "",
     "Crewe v Salford": ""
   },
-  "Atromitos": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "AEK": {
-    "mult": 1.0,
-    "note": ""
-  },
   "Crewe": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Demetriou & Thomas return to Crewe Alexandra"
   },
   "Salford": {
     "mult": 1.0,
