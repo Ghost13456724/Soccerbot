@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-17T18:25",
+  "_updated": "2026-12-17T21:10",
   "_world": "",
   "_refs": {
     "S Parkinson": []
@@ -9,8 +9,8 @@
     "Crewe v Salford": ""
   },
   "Crewe": {
-    "mult": 1.06,
-    "note": "key_player_returns: Demetriou & Thomas return to Crewe Alexandra"
+    "mult": 1.0,
+    "note": ""
   },
   "Salford": {
     "mult": 1.0,
