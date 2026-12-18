@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-18T20:06",
+  "_updated": "2026-12-18T23:06",
   "_world": "",
   "_refs": {
     "A Bannister": [],
@@ -36,8 +36,7 @@
     "G Rhodes": [],
     "G Soutar": [],
     "G Ward": [
-      "Wrexham: Phil Parkinson criticises referee Gavin Ward after penalty appeal controversially turned down in defeat to Bolton - Sky Sports",
-      "\u2018His performance was below the level, I\u2019m not sure how he gets games!\u2019 | Phil Parkinson critical of referee Gavin Ward after Wrexham defeat - Sky Sports"
+      "Wrexham: Phil Parkinson criticises referee Gavin Ward after penalty appeal controversially turned down in defeat to Bolton - Sky Sports"
     ],
     "H Blair": [],
     "H Wager": [],
@@ -285,8 +284,8 @@
     "Trabzonspor v Kocaelispor": ""
   },
   "Antwerp": {
-    "mult": 0.94,
-    "note": "staff_change: new coach for Antwerp"
+    "mult": 1.06,
+    "note": "key_player_returns: Vermeeren included in Antwerp's starting XI"
   },
   "Oud-Heverlee Leuven": {
     "mult": 1.0,
@@ -306,7 +305,7 @@
   },
   "Holstein Kiel": {
     "mult": 0.94,
-    "note": "off_pitch_distraction: Energie Cottbus vs Holstein Kiel live today: who is showing the game on TV and live stream?"
+    "note": "staff_change: Squad details for Holstein Kiel 2026/27"
   },
   "Nurnberg": {
     "mult": 1.0,
@@ -329,8 +328,8 @@
     "note": "key_player_returns: Cathal Heffernan returns after comical own goal"
   },
   "Stevenage": {
-    "mult": 0.94,
-    "note": "off_pitch_distraction: Matchday Guide: Boro vs Stockport County"
+    "mult": 1.0,
+    "note": ""
   },
   "Fylde": {
     "mult": 1.0,
@@ -350,7 +349,7 @@
   },
   "Lecce": {
     "mult": 0.94,
-    "note": "injury: Diouf injured for Lecce vs Inter"
+    "note": "injury: Diouf injury ahead of Inter match"
   },
   "Inter": {
     "mult": 1.0,
@@ -362,11 +361,11 @@
   },
   "Cremonese": {
     "mult": 0.94,
-    "note": "injury: Barbieri injured, misses match vs Carrarese"
+    "note": "injury: Barbieri injured, misses match vs Verona"
   },
   "Telstar": {
     "mult": 1.06,
-    "note": "key_player_returns: Pepi returns after scoring hat-trick against Telstar"
+    "note": "key_player_returns: Pepi returns from injury to lead Telstar"
   },
   "Willem II": {
     "mult": 0.94,
@@ -382,7 +381,7 @@
   },
   "Amedspor": {
     "mult": 1.06,
-    "note": "key_player_returns: Gift Orban returns to top Turkish scoring charts"
+    "note": "key_player_returns: Gift Orban scores twice, key player returns"
   },
   "Goztep": {
     "mult": 1.0,
@@ -449,8 +448,8 @@
     "note": ""
   },
   "Ein Frankfurt": {
-    "mult": 1.06,
-    "note": "key_player_returns: Prediction: Ebnoutalib to fire visitors to victory"
+    "mult": 1.0,
+    "note": ""
   },
   "Mainz": {
     "mult": 1.0,
@@ -465,8 +464,8 @@
     "note": ""
   },
   "Dortmund": {
-    "mult": 1.06,
-    "note": "key_player_returns: Waldemar Anton set to sign new deal with Dortmund"
+    "mult": 1.0,
+    "note": ""
   },
   "Karlsruhe": {
     "mult": 1.0,
@@ -489,8 +488,8 @@
     "note": ""
   },
   "Bielefeld": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Captain Marlon Ritter returns for Bielefeld"
   },
   "Bochum": {
     "mult": 1.0,
@@ -549,8 +548,8 @@
     "note": ""
   },
   "Bristol City": {
-    "mult": 1.06,
-    "note": "key_player_returns: Divine Mukasa and Pablo return as West Ham secure victory"
+    "mult": 1.0,
+    "note": ""
   },
   "Cardiff": {
     "mult": 1.0,
@@ -566,7 +565,7 @@
   },
   "Swansea": {
     "mult": 0.94,
-    "note": "staff_change: Vitor Matos exits, Tom Gorringe reports"
+    "note": "staff_change: Matos exit affects Swansea City"
   },
   "Preston": {
     "mult": 1.0,
@@ -578,7 +577,7 @@
   },
   "Bolton": {
     "mult": 1.06,
-    "note": "key_player_returns: Iord\u0103nescu previews key players for Bolton vs Watford"
+    "note": "key_player_returns: Pick of the stats: Watford v Bolton Wanderers - Key players return"
   },
   "Burnley": {
     "mult": 1.0,
@@ -589,8 +588,8 @@
     "note": ""
   },
   "Derby": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: John Eustace calls for openness and honesty around latest Rams takeover attempt"
   },
   "Lincoln": {
     "mult": 1.0,
@@ -605,8 +604,8 @@
     "note": ""
   },
   "Norwich": {
-    "mult": 0.91,
-    "note": "off_pitch_distraction: Philippe Clement cancer diagnosis, affects team"
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Philippe Clement cancer diagnosis"
   },
   "Wolves": {
     "mult": 1.06,
@@ -630,7 +629,7 @@
   },
   "Barnsley": {
     "mult": 1.06,
-    "note": "key_player_returns: Hudson returns from loan"
+    "note": "key_player_returns: Hudson returns from loan to Barnsley"
   },
   "Huddersfield": {
     "mult": 1.0,
@@ -642,7 +641,7 @@
   },
   "Luton": {
     "mult": 0.94,
-    "note": "injury: Keeley to miss most of season"
+    "note": "injury: Keeley misses season with knee injury"
   },
   "AFC Wimbledon": {
     "mult": 1.0,
@@ -669,16 +668,16 @@
     "note": ""
   },
   "Leyton Orient": {
-    "mult": 1.06,
-    "note": "key_player_returns: Prediction: Key players return for Leyton Orient vs Notts County"
+    "mult": 1.0,
+    "note": ""
   },
   "Notts County": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.91,
+    "note": "injury: Roberts season ended by knee injury"
   },
   "Plymouth": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Freddie Issaka recalled by Plymouth Argyle"
   },
   "Mansfield": {
     "mult": 1.0,
@@ -725,8 +724,8 @@
     "note": ""
   },
   "Accrington": {
-    "mult": 0.94,
-    "note": "injury: Chesterfield pick up a rare injury before Accrington Stanley away test"
+    "mult": 1.0,
+    "note": ""
   },
   "Chesterfield": {
     "mult": 1.0,
@@ -741,16 +740,16 @@
     "note": ""
   },
   "Grimsby": {
-    "mult": 0.94,
-    "note": "staff_change: Barnet sign Khouri after Grimsby release"
+    "mult": 1.0,
+    "note": ""
   },
   "Barnet": {
     "mult": 1.0,
     "note": ""
   },
   "Newport County": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "injury: Cole Jarvis Injury Update"
   },
   "Oldham": {
     "mult": 1.0,
@@ -781,16 +780,16 @@
     "note": "staff_change: Tom Conlon signs 18-month contract extension"
   },
   "Walsall": {
-    "mult": 1.06,
-    "note": "key_player_returns: Kanu returns for Walsall"
+    "mult": 1.0,
+    "note": ""
   },
   "Shrewsbury": {
     "mult": 1.0,
     "note": ""
   },
   "York": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Scott Lindsey won't let complacency set in"
   },
   "Crawley Town": {
     "mult": 1.0,
@@ -806,15 +805,15 @@
   },
   "Hornchurch": {
     "mult": 0.94,
-    "note": "off_pitch_distraction: Harrogate Advertiser: Harrogate Town receive bad news on injury and transfer fronts"
+    "note": "injury: Harrogate Advertiser: Harrogate receive bad news on injury front"
   },
   "Harrogate": {
     "mult": 0.91,
     "note": "injury: Bad news on injury front for Harrogate Town"
   },
   "Sutton": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Mu\u00e7a extends loan at Sutton United"
   },
   "Kidderminster": {
     "mult": 1.0,
@@ -833,8 +832,8 @@
     "note": ""
   },
   "Boreham Wood": {
-    "mult": 1.06,
-    "note": "key_player_returns: Jeff King Returns to the Wood"
+    "mult": 1.0,
+    "note": ""
   },
   "Forest Green": {
     "mult": 1.0,
@@ -842,11 +841,11 @@
   },
   "Scunthorpe": {
     "mult": 0.94,
-    "note": "staff_change: Ross Fitzsimons loaned back as goalkeeper"
+    "note": "staff_change: Ross Fitzsimons re-signed as Scunthorpe United goalkeeper on loan"
   },
   "Worthing": {
-    "mult": 1.06,
-    "note": "key_player_returns: Jesus Cordon returns to Worthing FC"
+    "mult": 1.0,
+    "note": ""
   },
   "Gateshead": {
     "mult": 1.0,
@@ -854,7 +853,7 @@
   },
   "Tamworth": {
     "mult": 0.91,
-    "note": "staff_change: Peaks sacked after nearly five years, Tommy Widdrington appointed"
+    "note": "staff_change: Andy Peaks sacked after nearly five years"
   },
   "Hartlepool": {
     "mult": 0.94,
@@ -873,8 +872,8 @@
     "note": ""
   },
   "PAOK": {
-    "mult": 0.94,
-    "note": "staff_change: Papamimikos criticizes EPO's Gkagkatsis, Lannoy"
+    "mult": 1.0,
+    "note": ""
   },
   "Kifisia": {
     "mult": 1.0,
@@ -885,8 +884,8 @@
     "note": ""
   },
   "Sassuolo": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Torstvedt returns for Sassuolo"
   },
   "Parma": {
     "mult": 1.0,
@@ -914,11 +913,11 @@
   },
   "Pisa": {
     "mult": 0.94,
-    "note": "staff_change: Paolo Bianco to be replaced"
+    "note": "off_pitch_distraction: Andrea Sottil watches Pisa vs Ascoli, coach vacancy"
   },
   "Carrarese": {
-    "mult": 0.94,
-    "note": "injury: Barbieri injured, Pecchia turns to Bonazzoli"
+    "mult": 1.0,
+    "note": ""
   },
   "Avellino": {
     "mult": 1.0,
@@ -933,16 +932,16 @@
     "note": ""
   },
   "Padova": {
-    "mult": 0.91,
-    "note": "injury: Padova injury crisis forces coach Longo to field emergency line-ups"
+    "mult": 1.0,
+    "note": ""
   },
   "Cesena": {
     "mult": 1.0,
     "note": ""
   },
   "Vicenza": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Davide Dionigi says survival push is still possible"
   },
   "Sudtirol": {
     "mult": 1.0,
@@ -966,7 +965,7 @@
   },
   "Excelsior": {
     "mult": 0.94,
-    "note": "staff_change: Ruben den Uil out with norovirus"
+    "note": "staff_change: Excelsior boss Ruben den Uil out with norovirus"
   },
   "AZ Alkmaar": {
     "mult": 1.0,
@@ -985,12 +984,12 @@
     "note": ""
   },
   "Heerenveen": {
-    "mult": 1.06,
-    "note": "key_player_returns: Sibon mentions coach Veldman return"
-  },
-  "Alverca": {
     "mult": 1.0,
     "note": ""
+  },
+  "Alverca": {
+    "mult": 1.06,
+    "note": "key_player_returns: S\u00e9rgio Ferreira: Alverca must be bold and 'close the goal until death'"
   },
   "Gil Vicente": {
     "mult": 1.0,
@@ -1006,7 +1005,7 @@
   },
   "Dundee United": {
     "mult": 0.94,
-    "note": "injury: Lyall Cameron injured, timeline uncertain"
+    "note": "injury: Lyall Cameron injured, impact on squad"
   },
   "Kilmarnock": {
     "mult": 1.0,
@@ -1077,8 +1076,8 @@
     "note": ""
   },
   "East Fife": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Key player returns for East Fife vs Cove Rangers"
   },
   "Cove Rangers": {
     "mult": 1.06,
@@ -1122,7 +1121,7 @@
   },
   "Spartans": {
     "mult": 0.91,
-    "note": "off_pitch_distraction: Former manager Dougie Samuel charged with sexual offences."
+    "note": "off_pitch_distraction: Former manager charged, impacts squad morale"
   },
   "Forfar": {
     "mult": 1.0,
@@ -1149,8 +1148,8 @@
     "note": ""
   },
   "Sevilla": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Prediction: Key player returns for Sevilla vs Racing de Santander"
   },
   "Santander": {
     "mult": 1.0,
@@ -1221,8 +1220,8 @@
     "note": ""
   },
   "Konyaspor": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Juan returns for Konyaspor"
   },
   "Eyupspor": {
     "mult": 1.0,
@@ -1238,7 +1237,7 @@
   },
   "Galatasaray": {
     "mult": 1.06,
-    "note": "key_player_returns: Victor Osimhen returns vs Alanyaspor"
+    "note": "key_player_returns: Victor Osimhen returns after transfer talk"
   },
   "Alanyaspor": {
     "mult": 1.0,
@@ -1257,7 +1256,7 @@
     "note": ""
   },
   "Kortrijk": {
-    "mult": 0.91,
+    "mult": 0.94,
     "note": "staff_change: Lars Veldwijk signs for KV Kortrijk"
   },
   "St. Gilloise": {
@@ -1282,7 +1281,7 @@
   },
   "Stuttgart": {
     "mult": 0.94,
-    "note": "off_pitch_distraction: Deniz Undav captaincy debate, Lothar Matth\u00e4us controversy"
+    "note": "off_pitch_distraction: Captaincy debate amid car controversy"
   },
   "Union Berlin": {
     "mult": 1.0,
@@ -1321,28 +1320,28 @@
     "note": ""
   },
   "Braunschweig": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.91,
+    "note": "staff_change: Kessel leaves as sporting director"
   },
   "Brighton": {
     "mult": 1.0,
     "note": ""
   },
   "Ipswich": {
-    "mult": 0.94,
-    "note": "staff_change: Gary O'Neil's future uncertain ahead of Brighton clash"
-  },
-  "Nott'm Forest": {
-    "mult": 0.94,
-    "note": "injury: Liam Delap offered to Turkish giants"
-  },
-  "Everton": {
     "mult": 1.0,
     "note": ""
   },
+  "Nott'm Forest": {
+    "mult": 0.94,
+    "note": "suspension: Man United miss out on early boost for Nottingham Forest clash as suspension confirmed"
+  },
+  "Everton": {
+    "mult": 1.02,
+    "note": "Dibling's Goal Boost & Cup Dream For Everton - Everton FC"
+  },
   "Sunderland": {
-    "mult": 1.06,
-    "note": "key_player_returns: Phil Smith's two 7/10s in cup exit"
+    "mult": 1.0,
+    "note": ""
   },
   "Crystal Palace": {
     "mult": 1.0,
