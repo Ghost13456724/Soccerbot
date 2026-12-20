@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-20T18:31",
+  "_updated": "2026-12-20T21:21",
   "_world": "",
   "_refs": {
     "A Herczeg": [
@@ -19,8 +19,8 @@
     ],
     "J Durkin": [],
     "J Gillett": [
-      "Arsenal vs Man Utd referee: Jarred Gillett\u2019s history with both clubs - Squawka",
-      "Man Utd have a Jarred Gillett warning ahead of crucial Arsenal clash - United In Focus"
+      "Man Utd have a Jarred Gillett warning ahead of crucial Arsenal clash - United In Focus",
+      "Arsenal vs Man Utd referee: Jarred Gillett\u2019s history with both clubs - Squawka"
     ],
     "M Mcquillan": [],
     "R Lee": [
@@ -47,7 +47,7 @@
     "Arsenal v Man United": "",
     "Colchester v Fleetwood Town": "",
     "Halifax v Solihull": "",
-    "Wealdstone v Barrow": "postponement risk: Weather could affect the match.",
+    "Wealdstone v Barrow": "postponement risk: Weather could affect how the match is played.",
     "Carlisle v Aldershot": "",
     "Olympiakos v Panetolikos": "",
     "Panathinaikos v Iraklis": "",
@@ -112,7 +112,7 @@
   },
   "Club Brugge": {
     "mult": 1.06,
-    "note": "key_player_returns: Ivan Leko returns, ends Club Brugge's losing run"
+    "note": "key_player_returns: Clement returns, impacts team morale"
   },
   "Westerlo": {
     "mult": 1.0,
@@ -127,8 +127,8 @@
     "note": ""
   },
   "Stuttgart": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Alexander Wehrle talks winter transfers, financial resources"
   },
   "Union Berlin": {
     "mult": 0.94,
@@ -195,16 +195,16 @@
     "note": ""
   },
   "Arsenal": {
-    "mult": 0.94,
-    "note": "staff_change: Nick Cushing appointed Arsenal Women head coach"
+    "mult": 1.06,
+    "note": "key_player_returns: Nick Cushing appointed Arsenal Women head coach"
   },
   "Man United": {
     "mult": 1.0,
     "note": ""
   },
   "Colchester": {
-    "mult": 1.06,
-    "note": "key_player_returns: Max Jolliffe recalled from loan"
+    "mult": 1.0,
+    "note": ""
   },
   "Fleetwood Town": {
     "mult": 1.0,
@@ -219,8 +219,8 @@
     "note": ""
   },
   "Wealdstone": {
-    "mult": 0.94,
-    "note": "staff_change: Wealdstone bring in trio on short-term loans"
+    "mult": 1.0,
+    "note": ""
   },
   "Barrow": {
     "mult": 0.94,
@@ -228,11 +228,11 @@
   },
   "Carlisle": {
     "mult": 1.06,
-    "note": "key_player_returns: Atkinson and Lowes return on loan"
+    "note": "key_player_returns: Bevis Mugabi returns, grateful for support."
   },
   "Aldershot": {
-    "mult": 1.06,
-    "note": "key_player_returns: Team News: Aldershot Town (H) - Carlisle United Football Club"
+    "mult": 1.0,
+    "note": ""
   },
   "Olympiakos": {
     "mult": 1.06,
@@ -260,7 +260,7 @@
   },
   "Aris": {
     "mult": 1.06,
-    "note": "key_player_returns: Aris vs AEK pre-match: Key player returns"
+    "note": "key_player_returns: Key player returns for Aris vs AEK Athens"
   },
   "AEK": {
     "mult": 1.0,
@@ -275,8 +275,8 @@
     "note": "injury: Ferguson out for 6-8 weeks after Bologna injury"
   },
   "Torino": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "injury: Andy Diouf suffers muscle problem"
   },
   "Cagliari": {
     "mult": 0.91,
@@ -295,8 +295,8 @@
     "note": ""
   },
   "Udinese": {
-    "mult": 1.06,
-    "note": "key_player_returns: Zanetti hails Zaniolo, Alaba helps"
+    "mult": 1.0,
+    "note": ""
   },
   "Atalanta": {
     "mult": 1.0,
@@ -311,8 +311,8 @@
     "note": "staff_change: AI used for squad fitness monitoring"
   },
   "Arezzo": {
-    "mult": 1.06,
-    "note": "key_player_returns: Mignani and Caserta return for Catanzaro-Arezzo match"
+    "mult": 1.0,
+    "note": ""
   },
   "Palermo": {
     "mult": 1.0,
@@ -347,16 +347,16 @@
     "note": ""
   },
   "Go Ahead Eagles": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Levi Smans returns after transfer talk"
   },
   "Ajax": {
     "mult": 1.0,
     "note": ""
   },
   "PSV Eindhoven": {
-    "mult": 1.06,
-    "note": "key_player_returns: Kevin De Bruyne close to returning"
+    "mult": 1.0,
+    "note": ""
   },
   "Zwolle": {
     "mult": 0.94,
@@ -364,7 +364,7 @@
   },
   "Nacional": {
     "mult": 1.06,
-    "note": "key_player_returns: Daniel Carre\u00f1o signs new deal after 15 wins"
+    "note": "key_player_returns: Daniel Carre\u00f1o returns after 15 wins"
   },
   "Moreirense": {
     "mult": 1.0,
@@ -375,20 +375,20 @@
     "note": ""
   },
   "Maritimo": {
-    "mult": 1.06,
-    "note": "key_player_returns: No specific key player mentioned, but return could impact form."
+    "mult": 1.0,
+    "note": ""
   },
   "Santa Clara": {
     "mult": 1.0,
     "note": ""
   },
   "Guimaraes": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Carragher criticism affects Bruno Guimaraes and team morale"
   },
   "Aberdeen": {
-    "mult": 1.06,
-    "note": "key_player_returns: Jack Milne returns to Aberdeen squad"
+    "mult": 1.0,
+    "note": ""
   },
   "Celtic": {
     "mult": 1.06,
@@ -396,7 +396,7 @@
   },
   "Rangers": {
     "mult": 1.06,
-    "note": "key_player_returns: Findlay Curtis signs contract extension"
+    "note": "key_player_returns: Curtis signs contract extension"
   },
   "Hearts": {
     "mult": 1.0,
@@ -411,12 +411,12 @@
     "note": ""
   },
   "Celta": {
-    "mult": 1.06,
-    "note": "key_player_returns: Prediction: Key player returns for Celta vs Atletico Madrid"
+    "mult": 1.0,
+    "note": ""
   },
   "Ath Madrid": {
-    "mult": 1.06,
-    "note": "key_player_returns: Key player returns for Atletico Madrid vs Celta Vigo"
+    "mult": 1.0,
+    "note": ""
   },
   "Alaves": {
     "mult": 1.0,
@@ -440,7 +440,7 @@
   },
   "Real Madrid": {
     "mult": 0.94,
-    "note": "off_pitch_distraction: Dominik Szoboszlai doubts for Real Madrid"
+    "note": "off_pitch_distraction: Dominik Szoboszlai doubts emerge"
   },
   "Albacete": {
     "mult": 1.0,
@@ -495,8 +495,8 @@
     "note": ""
   },
   "Gaziantep": {
-    "mult": 0.94,
-    "note": "suspension: Trossard suspended for Gaziantep FK"
+    "mult": 1.0,
+    "note": ""
   },
   "Besiktas": {
     "mult": 1.0,
@@ -527,8 +527,8 @@
     "note": ""
   },
   "Porto": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Iraola\u2019s side crumbled"
   },
   "Ath Bilbao": {
     "mult": 1.06,
@@ -539,12 +539,12 @@
     "note": "key_player_returns: No key player returns mentioned"
   },
   "Celta B": {
-    "mult": 1.06,
-    "note": "key_player_returns: Radu returns from robbery incident"
+    "mult": 1.0,
+    "note": ""
   },
   "Eldense": {
-    "mult": 0.91,
-    "note": "staff_change: Messi and Piqu\u00e9 as owners"
+    "mult": 1.0,
+    "note": ""
   },
   "Trabzonspor": {
     "mult": 1.0,
