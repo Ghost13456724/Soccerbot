@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-21T21:48",
+  "_updated": "2026-12-21T23:38",
   "_world": "",
   "_refs": {
     "J Brooks": [
@@ -17,7 +17,7 @@
   },
   "Chelsea": {
     "mult": 1.06,
-    "note": "key_player_returns: Xabi Alonso confirms team news for Aston Villa"
+    "note": "key_player_returns: Xabi Alonso confirms squad news for Aston Villa"
   },
   "Aston Villa": {
     "mult": 1.0,
@@ -28,8 +28,8 @@
     "note": "key_player_returns: Prediction, team news, lineups - key player returns"
   },
   "Benfica": {
-    "mult": 1.06,
-    "note": "key_player_returns: Nogaye P\u00e8ne returns for Sport Lisboa e Benfica"
+    "mult": 1.0,
+    "note": ""
   },
   "Famalicao": {
     "mult": 1.0,
@@ -41,7 +41,7 @@
   },
   "Ath Bilbao": {
     "mult": 1.06,
-    "note": "key_player_returns: Prediction, team news suggest key players return"
+    "note": "key_player_returns: Key players to return for Athletic Bilbao vs Real Betis"
   },
   "Betis": {
     "mult": 1.06,
