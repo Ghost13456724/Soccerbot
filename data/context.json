@@ -1,7 +1,7 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-22T16:48",
-  "_world": "",
+  "_updated": "2026-12-22T20:03",
+  "_world": "Bees swarm pitch, affecting players' performance at Port Vale and Carlisle United games.",
   "_refs": {
     "A Grieve": [],
     "B Toner": [],
@@ -25,15 +25,15 @@
   },
   "Mansfield": {
     "mult": 0.94,
-    "note": "injury: Idris El Mizouni doubtful for game due to illness"
+    "note": "injury: Idris El Mizouni doubtful for Mansfield game"
   },
   "Leyton Orient": {
     "mult": 1.0,
     "note": ""
   },
   "Sp Braga": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Prediction: Key player returns vs Academico de Viseu"
   },
   "Academico Viseu": {
     "mult": 0.94,
@@ -53,7 +53,7 @@
   },
   "AEK": {
     "mult": 1.06,
-    "note": "key_player_returns: Haaland returns for AEK Athens"
+    "note": "key_player_returns: Haaland returns for AEK Athens match vs Man City"
   },
   "Arbroath": {
     "mult": 1.0,
@@ -69,7 +69,7 @@
   },
   "Morton": {
     "mult": 1.06,
-    "note": "key_player_returns: Cupps returns, hails 'special' backing from Ton fans"
+    "note": "key_player_returns: Borso positive about key players for Arbroath clash"
   },
   "Alloa": {
     "mult": 0.94,
@@ -88,8 +88,8 @@
     "note": "suspension: Blair Lyons banned for 10 matches due to language"
   },
   "Elgin": {
-    "mult": 0.94,
-    "note": "injury: Russell Dingwall to train as analyst due to knee injury"
+    "mult": 1.06,
+    "note": "key_player_returns: Russell Dingwall to train as analyst after injury"
   },
   "Forfar": {
     "mult": 1.0,
