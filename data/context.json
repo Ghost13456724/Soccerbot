@@ -1,7 +1,7 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-22T20:03",
-  "_world": "Bees swarm pitch, affecting players' performance at Port Vale and Carlisle United games.",
+  "_updated": "2026-12-22T22:03",
+  "_world": "Bees swarm football pitch, affecting players' performance.",
   "_refs": {
     "A Grieve": [],
     "B Toner": [],
@@ -24,8 +24,8 @@
     "Stranraer v Annan Athletic": ""
   },
   "Mansfield": {
-    "mult": 0.94,
-    "note": "injury: Idris El Mizouni doubtful for Mansfield game"
+    "mult": 1.0,
+    "note": ""
   },
   "Leyton Orient": {
     "mult": 1.0,
@@ -36,8 +36,8 @@
     "note": "key_player_returns: Prediction: Key player returns vs Academico de Viseu"
   },
   "Academico Viseu": {
-    "mult": 0.94,
-    "note": "injury: Key player returns for Academico Viseu"
+    "mult": 1.0,
+    "note": ""
   },
   "Sp Lisbon": {
     "mult": 1.0,
@@ -53,7 +53,7 @@
   },
   "AEK": {
     "mult": 1.06,
-    "note": "key_player_returns: Haaland returns for AEK Athens match vs Man City"
+    "note": "key_player_returns: Haaland returns for AEK Athens"
   },
   "Arbroath": {
     "mult": 1.0,
@@ -81,7 +81,7 @@
   },
   "Ross County": {
     "mult": 1.06,
-    "note": "key_player_returns: Stuart Kettlewell returns, impacts team form"
+    "note": "key_player_returns: Stuart Kettlewell returns, won't get caught up in hype"
   },
   "Montrose": {
     "mult": 0.94,
@@ -97,7 +97,7 @@
   },
   "Stranraer": {
     "mult": 1.06,
-    "note": "key_player_returns: Prediction: Key player returns for Stranraer vs Annan Athletic"
+    "note": "key_player_returns: Prediction mentions key player returns for Stranraer"
   },
   "Annan Athletic": {
     "mult": 1.0,
