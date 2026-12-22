@@ -1,65 +1,105 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-21T23:38",
+  "_updated": "2026-12-22T16:48",
   "_world": "",
   "_refs": {
-    "J Brooks": [
-      "John Brooks to referee Chelsea v Aston Villa, who have won seven of nine games under him - LiveScore"
-    ]
+    "A Grieve": [],
+    "B Toner": [],
+    "C Ashwood": [],
+    "C Scott": [],
+    "D McFarlane": [],
+    "G Hanvidge": [],
+    "G Soutar": []
   },
   "_matches": {
-    "Chelsea v Aston Villa": "",
-    "Rio Ave v Benfica": "",
-    "Famalicao v Porto": "",
-    "Ath Bilbao v Betis": "",
-    "Celta B v Eldense": "",
-    "Trabzonspor v Kocaelispor": ""
+    "Mansfield v Leyton Orient": "",
+    "Sp Braga v Academico Viseu": "",
+    "Sp Lisbon v Estoril": "",
+    "Olympiakos v AEK": "",
+    "Arbroath v Inverness C": "",
+    "Ayr v Morton": "",
+    "Alloa v East Fife": "",
+    "Ross County v Montrose": "",
+    "Elgin v Forfar": "",
+    "Stranraer v Annan Athletic": ""
   },
-  "Chelsea": {
+  "Mansfield": {
+    "mult": 0.94,
+    "note": "injury: Idris El Mizouni doubtful for game due to illness"
+  },
+  "Leyton Orient": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Sp Braga": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Academico Viseu": {
+    "mult": 0.94,
+    "note": "injury: Key player returns for Academico Viseu"
+  },
+  "Sp Lisbon": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Estoril": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Olympiakos": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "AEK": {
     "mult": 1.06,
-    "note": "key_player_returns: Xabi Alonso confirms squad news for Aston Villa"
+    "note": "key_player_returns: Haaland returns for AEK Athens"
   },
-  "Aston Villa": {
+  "Arbroath": {
     "mult": 1.0,
     "note": ""
   },
-  "Rio Ave": {
+  "Inverness C": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Ayr": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Morton": {
     "mult": 1.06,
-    "note": "key_player_returns: Prediction, team news, lineups - key player returns"
+    "note": "key_player_returns: Cupps returns, hails 'special' backing from Ton fans"
   },
-  "Benfica": {
+  "Alloa": {
+    "mult": 0.94,
+    "note": "staff_change: Dr Robert McElroy appointed Vice Chairman"
+  },
+  "East Fife": {
     "mult": 1.0,
     "note": ""
   },
-  "Famalicao": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Porto": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Ath Bilbao": {
+  "Ross County": {
     "mult": 1.06,
-    "note": "key_player_returns: Key players to return for Athletic Bilbao vs Real Betis"
+    "note": "key_player_returns: Stuart Kettlewell returns, impacts team form"
   },
-  "Betis": {
+  "Montrose": {
+    "mult": 0.94,
+    "note": "suspension: Blair Lyons banned for 10 matches due to language"
+  },
+  "Elgin": {
+    "mult": 0.94,
+    "note": "injury: Russell Dingwall to train as analyst due to knee injury"
+  },
+  "Forfar": {
+    "mult": 1.0,
+    "note": ""
+  },
+  "Stranraer": {
     "mult": 1.06,
-    "note": "key_player_returns: Key players return for Betis vs Athletic Bilbao"
+    "note": "key_player_returns: Prediction: Key player returns for Stranraer vs Annan Athletic"
   },
-  "Celta B": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Eldense": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Trabzonspor": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Kocaelispor": {
+  "Annan Athletic": {
     "mult": 1.0,
     "note": ""
   }
