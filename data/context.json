@@ -1,7 +1,7 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-23T16:39",
-  "_world": "Bees swarm football pitch, affecting players' performance.",
+  "_updated": "2026-12-23T19:40",
+  "_world": "Bees swarm football pitch, players forced to lie down.",
   "_refs": {
     "A Grieve": [],
     "B Toner": [],
@@ -66,11 +66,11 @@
   },
   "Forfar": {
     "mult": 1.06,
-    "note": "key_player_returns: Preview: Elgin City vs Forfar Athletic - key player returns"
+    "note": "key_player_returns: Key player returns for Forfar Athletic vs Elgin City"
   },
   "Stranraer": {
     "mult": 1.06,
-    "note": "key_player_returns: Prediction mentions key player returns for Stranraer"
+    "note": "key_player_returns: Prediction mentions team news, lineups"
   },
   "Annan Athletic": {
     "mult": 1.0,
