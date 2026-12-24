@@ -1,7 +1,7 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-24T20:44",
-  "_world": "Bees swarmed a football pitch, forcing players to lie down.",
+  "_updated": "2026-12-24T22:55",
+  "_world": "Bees swarmed a football pitch, potentially affecting players' performance.",
   "_refs": {
     "A Bannister": [],
     "A Byrne": [],
@@ -101,11 +101,11 @@
     "RAAL La Louviere v Beveren": "",
     "Standard v St. Gilloise": "",
     "Aston Villa v Leeds": "",
-    "Everton v Sunderland": "postponement risk: Brian Brobbey injury could affect match",
+    "Everton v Sunderland": "",
     "Fulham v Brighton": "",
     "Ipswich v Brentford": "",
     "Tottenham v Bournemouth": "",
-    "Hull v Liverpool": "postponement risk: 14 players injured, risk of postponement",
+    "Hull v Liverpool": "",
     "Newcastle v Man City": "",
     "Bolton v Burnley": "",
     "Sheffield United v Middlesbrough": "",
@@ -113,7 +113,7 @@
     "Cardiff v Millwall": "",
     "Charlton v Southampton": "",
     "Lincoln v West Brom": "",
-    "Portsmouth v Watford": "postponement risk: Boxing Day clash streamed due to sold-out venue",
+    "Portsmouth v Watford": "",
     "Preston v Derby": "",
     "QPR v Bristol City": "",
     "Stoke v Wrexham": "",
@@ -193,8 +193,8 @@
     "Porto v Nacional": ""
   },
   "Club Brugge": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "injury: Forbs emerges as Milan\u2019s alternative to Endrick"
   },
   "Charleroi": {
     "mult": 1.0,
@@ -242,19 +242,19 @@
   },
   "Everton": {
     "mult": 1.06,
-    "note": "key_player_returns: Armstrong returns for Everton's key goal & trait revival"
+    "note": "key_player_returns: George returns as Superhero for Everton vs Sunderland"
   },
   "Sunderland": {
     "mult": 1.06,
-    "note": "key_player_returns: Thomas S\u00f8rensen to be inducted into Sunderland AFC Hall of Fame"
+    "note": "key_player_returns: Nordi Mukiele returns for Sunderland vs Crystal Palace"
   },
   "Fulham": {
     "mult": 1.0,
     "note": ""
   },
   "Brighton": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Arturo Ruiz leaves after 4 months as Brighton manager"
   },
   "Ipswich": {
     "mult": 1.06,
@@ -374,7 +374,7 @@
   },
   "Norwich": {
     "mult": 0.91,
-    "note": "staff_change: Jon Dahl Tomasson appointed as Norwich City Head Coach"
+    "note": "staff_change: Jon Dahl Tomasson appointed Norwich City Head Coach"
   },
   "Wolves": {
     "mult": 1.0,
@@ -382,7 +382,7 @@
   },
   "Swansea": {
     "mult": 1.06,
-    "note": "key_player_returns: Stephen Eustaquio returns to squad, boosting morale"
+    "note": "key_player_returns: Freyr Alexandersson returns after Preston draw"
   },
   "Bradford": {
     "mult": 1.0,
@@ -401,8 +401,8 @@
     "note": ""
   },
   "Doncaster": {
-    "mult": 0.94,
-    "note": "staff_change: Doncaster Rovers boss demands new \u2018norm\u2019 after League One upset"
+    "mult": 1.0,
+    "note": ""
   },
   "Wigan": {
     "mult": 0.94,
@@ -421,12 +421,12 @@
     "note": ""
   },
   "AFC Wimbledon": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "injury: Matty Stevens and Marcus Browne out until January"
   },
   "Luton": {
     "mult": 1.06,
-    "note": "key_player_returns: Luton youngster scores first Football League goal"
+    "note": "key_player_returns: Nathan Bishop returns on loan from Wimbledon"
   },
   "Bromley": {
     "mult": 1.0,
@@ -466,7 +466,7 @@
   },
   "Peterboro": {
     "mult": 1.06,
-    "note": "key_player_returns: Robbie Savage discusses January transfer window plans"
+    "note": "key_player_returns: Youngsters leave for relegation battle"
   },
   "Wycombe": {
     "mult": 0.94,
@@ -514,7 +514,7 @@
   },
   "Crawley Town": {
     "mult": 0.94,
-    "note": "staff_change: Chris Kinnear appointed as new CEO"
+    "note": "staff_change: TOM ALLMAN DEPARTS AS CEO - Crawley Town Football Club"
   },
   "Gillingham": {
     "mult": 1.0,
@@ -533,8 +533,8 @@
     "note": ""
   },
   "Crewe": {
-    "mult": 1.06,
-    "note": "key_player_returns: Etuhu and Laws-Randall return on loan"
+    "mult": 1.0,
+    "note": ""
   },
   "Oldham": {
     "mult": 1.0,
@@ -545,12 +545,12 @@
     "note": ""
   },
   "Rotherham": {
-    "mult": 0.91,
+    "mult": 0.94,
     "note": "staff_change: Nick Colgan joins as Goalkeeping Coach"
   },
   "Rochdale": {
     "mult": 0.94,
-    "note": "off_pitch_distraction: Jack Northover, beloved kitman, dies after 26 years at Rochdale"
+    "note": "staff_change: Jack Northover, kitman for 26 years, passed away"
   },
   "Salford": {
     "mult": 1.0,
@@ -573,16 +573,16 @@
     "note": "key_player_returns: Courtney returns to Tranmere Rovers"
   },
   "Accrington": {
+    "mult": 0.94,
+    "note": "staff_change: WARD JOINS ACCRINGTON STANLEY - Burnley FC"
+  },
+  "Aldershot": {
     "mult": 1.0,
     "note": ""
   },
-  "Aldershot": {
-    "mult": 0.94,
-    "note": "off_pitch_distraction: Supporter Information | Aldershot (A) - Woking FC"
-  },
   "Woking": {
     "mult": 0.94,
-    "note": "staff_change: Rhone signed as Reading keeper on loan"
+    "note": "staff_change: Rhone joins on short-term loan"
   },
   "Eastleigh": {
     "mult": 1.0,
@@ -602,7 +602,7 @@
   },
   "Boreham Wood": {
     "mult": 1.06,
-    "note": "key_player_returns: Ben returns, strengthening squad"
+    "note": "key_player_returns: Ben returns, and he\u2019s here to stay!"
   },
   "Wealdstone": {
     "mult": 1.0,
@@ -614,7 +614,7 @@
   },
   "Carlisle": {
     "mult": 0.94,
-    "note": "staff_change: Atkinson and Lowes join Carlisle United on loan"
+    "note": "staff_change: Atkinson and Lowes join loan moves"
   },
   "Harrogate": {
     "mult": 1.0,
@@ -697,20 +697,20 @@
     "note": ""
   },
   "Falkirk": {
-    "mult": 0.94,
-    "note": "staff_change: John McGlynn read the riot act to Falkirk players"
+    "mult": 1.06,
+    "note": "key_player_returns: Prediction: Key player returns for Falkirk vs Dundee United"
   },
   "Dundee United": {
     "mult": 1.0,
     "note": ""
   },
   "St Johnstone": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Prediction: Key players return for St Johnstone vs Aberdeen"
   },
   "Aberdeen": {
     "mult": 1.06,
-    "note": "key_player_returns: Camilo Duran returns from injury against Celtic"
+    "note": "key_player_returns: Mario Frick embracing Celtic challenge, key player returns"
   },
   "Kilmarnock": {
     "mult": 1.0,
@@ -753,8 +753,8 @@
     "note": ""
   },
   "East Kilbride": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Jack Davey returns after first senior goal"
   },
   "Queen of Sth": {
     "mult": 1.0,
@@ -781,12 +781,12 @@
     "note": ""
   },
   "Stirling": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Jack Davey returns after scoring first senior goal"
   },
   "Spartans": {
     "mult": 0.91,
-    "note": "off_pitch_distraction: Former manager charged, affects club morale"
+    "note": "off_pitch_distraction: Former boss charged, affects club"
   },
   "Edinburgh City": {
     "mult": 1.0,
@@ -801,8 +801,8 @@
     "note": ""
   },
   "Genk": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.91,
+    "note": "staff_change: Marco Bizot signs for KRC Genk"
   },
   "Lommel SK": {
     "mult": 1.0,
@@ -909,12 +909,12 @@
     "note": ""
   },
   "Pisa": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: No key player returns mentioned"
   },
   "Sampdoria": {
-    "mult": 1.06,
-    "note": "key_player_returns: Lorenzo Insigne signs contract extension with Sampdoria"
+    "mult": 1.0,
+    "note": ""
   },
   "Verona": {
     "mult": 1.0,
@@ -941,8 +941,8 @@
     "note": "staff_change: Maritimo members approve financial report"
   },
   "Sp Braga": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Pau V\u00edctor returns for SC Braga vs FC Porto"
   },
   "Gil Vicente": {
     "mult": 1.0,
