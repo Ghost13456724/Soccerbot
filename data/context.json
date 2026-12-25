@@ -1,7 +1,7 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-24T22:55",
-  "_world": "Bees swarmed a football pitch, potentially affecting players' performance.",
+  "_updated": "2026-12-25T17:15",
+  "_world": "Bees swarmed a football pitch, affecting players' performance.",
   "_refs": {
     "A Bannister": [],
     "A Byrne": [],
@@ -33,7 +33,9 @@
     "D Whitestone": [],
     "E Bell": [],
     "E Heaslip": [],
-    "F Hallam": [],
+    "F Hallam": [
+      "Farai Hallam Inspires Essex\u2019s Next Generation of Referees - Your Thurrock"
+    ],
     "G Grainger": [],
     "G Hanvidge": [],
     "G Rhodes": [],
@@ -72,9 +74,7 @@
       "Ref Watch: Celtic star avoids blatant punishment among three Ryan Lee blunders in Aberdeen clash - Football Insider"
     ],
     "R Massey-Ellis": [],
-    "R Ricardo": [
-      "Ref Watch: Jack Grealish incident among three Ruebyn Ricardo stinkers in Everton vs Fleetwood - Football Insider"
-    ],
+    "R Ricardo": [],
     "S Attwell": [
       "Match Officials: Stuart Attwell to referee Newcastle vs Manchester City (Premier League) - Yahoo Sports"
     ],
@@ -88,7 +88,9 @@
     "S Oldham": [],
     "S Parkinson": [],
     "S Stockbridge": [],
-    "T Harrington": [],
+    "T Harrington": [
+      "Tony Harrington appointed referee for Everton vs Sunderland after James Tarkowski criticism - Everton News"
+    ],
     "T Kirk": [],
     "T Parsons": [],
     "T Sangowawa": [],
@@ -101,7 +103,7 @@
     "RAAL La Louviere v Beveren": "",
     "Standard v St. Gilloise": "",
     "Aston Villa v Leeds": "",
-    "Everton v Sunderland": "",
+    "Everton v Sunderland": "postponement risk: Injury to Brian Brobbey",
     "Fulham v Brighton": "",
     "Ipswich v Brentford": "",
     "Tottenham v Bournemouth": "",
@@ -150,7 +152,7 @@
     "Gateshead v Carlisle": "",
     "Harrogate v Halifax": "",
     "Hartlepool v Boston Utd": "",
-    "Kidderminster v Forest Green": "crowd or protest: Gould appeals for Forest Green fans\u2019 backing",
+    "Kidderminster v Forest Green": "",
     "Scunthorpe v Altrincham": "",
     "Solihull v Tamworth": "",
     "Southend v Hornchurch": "",
@@ -172,7 +174,7 @@
     "Spartans v Edinburgh City": "",
     "Anderlecht v St Truiden": "",
     "Genk v Lommel SK": "",
-    "Gent v Antwerp": "",
+    "Gent v Antwerp": "postponement risk: Travel issues may affect the match.",
     "Mechelen v Waregem": "",
     "Coventry v Chelsea": "",
     "Man United v Nott'm Forest": "",
@@ -193,12 +195,12 @@
     "Porto v Nacional": ""
   },
   "Club Brugge": {
-    "mult": 0.94,
-    "note": "injury: Forbs emerges as Milan\u2019s alternative to Endrick"
+    "mult": 1.06,
+    "note": "key_player_returns: Diakhon stays, Vermant rejects deal"
   },
   "Charleroi": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.91,
+    "note": "fatigue_travel: Defensive slump, fatigue warn pundits of Charleroi"
   },
   "Kortrijk": {
     "mult": 1.0,
@@ -237,32 +239,32 @@
     "note": ""
   },
   "Leeds": {
+    "mult": 1.06,
+    "note": "key_player_returns: Daniel Farke hints at line-up changes"
+  },
+  "Everton": {
     "mult": 1.0,
     "note": ""
   },
-  "Everton": {
-    "mult": 1.06,
-    "note": "key_player_returns: George returns as Superhero for Everton vs Sunderland"
-  },
   "Sunderland": {
-    "mult": 1.06,
-    "note": "key_player_returns: Nordi Mukiele returns for Sunderland vs Crystal Palace"
+    "mult": 1.0,
+    "note": ""
   },
   "Fulham": {
     "mult": 1.0,
     "note": ""
   },
   "Brighton": {
-    "mult": 0.94,
-    "note": "staff_change: Arturo Ruiz leaves after 4 months as Brighton manager"
+    "mult": 1.0,
+    "note": ""
   },
   "Ipswich": {
-    "mult": 1.06,
-    "note": "key_player_returns: Keith Andrews on H\u00e1kon Valdimarsson and Caoimh\u00edn Kelleher's suspension"
+    "mult": 0.91,
+    "note": "staff_change: Gary O\u2019Neil sacked by Ipswich Town"
   },
   "Brentford": {
-    "mult": 1.06,
-    "note": "key_player_returns: Ajer returns to starting XI"
+    "mult": 1.0,
+    "note": ""
   },
   "Tottenham": {
     "mult": 0.94,
@@ -281,20 +283,20 @@
     "note": "staff_change: Manu Fajardo appointed as technical director"
   },
   "Newcastle": {
-    "mult": 1.06,
-    "note": "key_player_returns: Ajer returns to starting XI"
+    "mult": 1.0,
+    "note": ""
   },
   "Man City": {
     "mult": 1.0,
     "note": ""
   },
   "Bolton": {
-    "mult": 0.91,
-    "note": "off_pitch_distraction: Richard Taylor charged with rape"
+    "mult": 1.06,
+    "note": "key_player_returns: Richard Taylor charged with rape"
   },
   "Burnley": {
     "mult": 0.94,
-    "note": "staff_change: JIAMING ZHANG JOINS BURNLEY U21S"
+    "note": "staff_change: JIAMING ZHANG joins Burnley U21s"
   },
   "Sheffield United": {
     "mult": 1.06,
@@ -329,8 +331,8 @@
     "note": "injury: Welington misses 4 weeks"
   },
   "Lincoln": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Key stats for Imps vs West Brom"
   },
   "West Brom": {
     "mult": 1.0,
@@ -349,8 +351,8 @@
     "note": ""
   },
   "Derby": {
-    "mult": 0.94,
-    "note": "staff_change: John Eustace calls for openness around Rams takeover"
+    "mult": 1.0,
+    "note": ""
   },
   "QPR": {
     "mult": 0.94,
@@ -361,8 +363,8 @@
     "note": ""
   },
   "Stoke": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Bosun Lawal returns for Stoke"
   },
   "Wrexham": {
     "mult": 1.0,
@@ -382,7 +384,7 @@
   },
   "Swansea": {
     "mult": 1.06,
-    "note": "key_player_returns: Freyr Alexandersson returns after Preston draw"
+    "note": "key_player_returns: Freyr Alexandersson returns for Swansea City"
   },
   "Bradford": {
     "mult": 1.0,
@@ -406,7 +408,7 @@
   },
   "Wigan": {
     "mult": 0.94,
-    "note": "staff_change: Boss welcomes new CEO on board"
+    "note": "staff_change: Boyce takes Widnes job: Implementing philosophy"
   },
   "Huddersfield": {
     "mult": 1.0,
@@ -422,11 +424,11 @@
   },
   "AFC Wimbledon": {
     "mult": 0.94,
-    "note": "injury: Matty Stevens and Marcus Browne out until January"
+    "note": "injury: Matty Stevens and Marcus Browne remain out until January"
   },
   "Luton": {
-    "mult": 1.06,
-    "note": "key_player_returns: Nathan Bishop returns on loan from Wimbledon"
+    "mult": 1.0,
+    "note": ""
   },
   "Bromley": {
     "mult": 1.0,
@@ -449,12 +451,12 @@
     "note": ""
   },
   "Notts County": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Conor Grant scores third goal in two games"
   },
   "Cambridge": {
     "mult": 1.06,
-    "note": "key_player_returns: Shayne Lavery returns after winner vs Stevenage"
+    "note": "key_player_returns: Centre-back returns to give U\u2019s boss a full deck"
   },
   "Oxford": {
     "mult": 1.0,
@@ -465,28 +467,28 @@
     "note": "staff_change: Tom Cleverley leaves Plymouth for Rosenborg"
   },
   "Peterboro": {
-    "mult": 1.06,
-    "note": "key_player_returns: Youngsters leave for relegation battle"
+    "mult": 1.0,
+    "note": ""
   },
   "Wycombe": {
-    "mult": 0.94,
-    "note": "staff_change: Tom Shaw joins as First-Team Assistant Coach"
+    "mult": 1.0,
+    "note": ""
   },
   "Stevenage": {
     "mult": 1.0,
     "note": ""
   },
   "Reading": {
+    "mult": 0.94,
+    "note": "staff_change: Leam Richardson demands ownership after impressing."
+  },
+  "Barnet": {
     "mult": 1.0,
     "note": ""
   },
-  "Barnet": {
-    "mult": 0.94,
-    "note": "staff_change: Academy players signed by Barnet FC"
-  },
   "Colchester": {
     "mult": 1.06,
-    "note": "key_player_returns: Max Jolliffe recalled from loan"
+    "note": "key_player_returns: Max Jolliffe returns from loan"
   },
   "Bristol Rvs": {
     "mult": 1.0,
@@ -501,20 +503,20 @@
     "note": ""
   },
   "Port Vale": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Alex Bruce says don't moan about injury, implying key player returns"
   },
   "Chesterfield": {
     "mult": 1.0,
     "note": ""
   },
   "Northampton": {
-    "mult": 1.06,
-    "note": "key_player_returns: Stuart Maynard takes charge as Cobblers earn first point"
+    "mult": 1.0,
+    "note": ""
   },
   "Crawley Town": {
     "mult": 0.94,
-    "note": "staff_change: TOM ALLMAN DEPARTS AS CEO - Crawley Town Football Club"
+    "note": "staff_change: Chris Kinneary appointed as CEO"
   },
   "Gillingham": {
     "mult": 1.0,
@@ -545,8 +547,8 @@
     "note": ""
   },
   "Rotherham": {
-    "mult": 0.94,
-    "note": "staff_change: Nick Colgan joins as Goalkeeping Coach"
+    "mult": 0.91,
+    "note": "staff_change: Steve McClaren appointed as interim manager"
   },
   "Rochdale": {
     "mult": 0.94,
@@ -558,7 +560,7 @@
   },
   "Grimsby": {
     "mult": 1.06,
-    "note": "key_player_returns: Sam Lavelle: Grimsby recall defender from Hartlepool loan"
+    "note": "key_player_returns: Sam Lavelle recalled from loan"
   },
   "Shrewsbury": {
     "mult": 1.0,
@@ -582,7 +584,7 @@
   },
   "Woking": {
     "mult": 0.94,
-    "note": "staff_change: Rhone joins on short-term loan"
+    "note": "staff_change: Rhone signed as Reading keeper on loan"
   },
   "Eastleigh": {
     "mult": 1.0,
@@ -613,8 +615,8 @@
     "note": "key_player_returns: Cedwyn Scott returns to Gateshead FC"
   },
   "Carlisle": {
-    "mult": 0.94,
-    "note": "staff_change: Atkinson and Lowes join loan moves"
+    "mult": 1.06,
+    "note": "key_player_returns: Rob Elliot still demanding more as Blues climb to third"
   },
   "Harrogate": {
     "mult": 1.0,
@@ -641,8 +643,8 @@
     "note": ""
   },
   "Scunthorpe": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Scunthorpe re-sign Northampton Town goalkeeper on loan"
   },
   "Altrincham": {
     "mult": 1.06,
@@ -661,8 +663,8 @@
     "note": ""
   },
   "Hornchurch": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Josh Hmami in contention to return for Hornchurch"
   },
   "Yeovil": {
     "mult": 1.0,
@@ -673,8 +675,8 @@
     "note": ""
   },
   "Avellino": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Marco Migliorini signs for US Avellino 1912"
   },
   "Juve Stabia": {
     "mult": 1.0,
@@ -685,11 +687,11 @@
     "note": ""
   },
   "Motherwell": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Tobi Oluwayemi joins until end of season"
   },
   "Dundee": {
-    "mult": 0.94,
+    "mult": 0.91,
     "note": "off_pitch_distraction: Seven players ruled out for Dundee vs Motherwell"
   },
   "St Mirren": {
@@ -698,27 +700,27 @@
   },
   "Falkirk": {
     "mult": 1.06,
-    "note": "key_player_returns: Prediction: Key player returns for Falkirk vs Dundee United"
+    "note": "key_player_returns: Prediction: Key players return for Falkirk vs Dundee United"
   },
   "Dundee United": {
     "mult": 1.0,
     "note": ""
   },
   "St Johnstone": {
-    "mult": 1.06,
-    "note": "key_player_returns: Prediction: Key players return for St Johnstone vs Aberdeen"
+    "mult": 1.0,
+    "note": ""
   },
   "Aberdeen": {
     "mult": 1.06,
-    "note": "key_player_returns: Mario Frick embracing Celtic challenge, key player returns"
+    "note": "key_player_returns: Mario Frick updates on Dylan Lobban"
   },
   "Kilmarnock": {
     "mult": 1.0,
     "note": ""
   },
   "Rangers": {
-    "mult": 1.06,
-    "note": "key_player_returns: Curtis: It Means Everything"
+    "mult": 0.94,
+    "note": "staff_change: Gassama and Findlay Curtis sign contract extensions"
   },
   "Dunfermline": {
     "mult": 1.0,
@@ -749,8 +751,8 @@
     "note": ""
   },
   "Peterhead": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Jack Robertson gets Peterhead career started"
   },
   "East Kilbride": {
     "mult": 1.06,
@@ -770,7 +772,7 @@
   },
   "Dumbarton": {
     "mult": 1.06,
-    "note": "key_player_returns: Owen returns to squad after absence"
+    "note": "key_player_returns: Robbie returns, boosts Dumbarton squad"
   },
   "Clyde": {
     "mult": 1.0,
@@ -782,11 +784,11 @@
   },
   "Stirling": {
     "mult": 1.06,
-    "note": "key_player_returns: Jack Davey returns after scoring first senior goal"
+    "note": "key_player_returns: Jack Davey returns after first senior goal"
   },
   "Spartans": {
-    "mult": 0.91,
-    "note": "off_pitch_distraction: Former boss charged, affects club"
+    "mult": 1.0,
+    "note": ""
   },
   "Edinburgh City": {
     "mult": 1.0,
@@ -801,8 +803,8 @@
     "note": ""
   },
   "Genk": {
-    "mult": 0.91,
-    "note": "staff_change: Marco Bizot signs for KRC Genk"
+    "mult": 1.0,
+    "note": ""
   },
   "Lommel SK": {
     "mult": 1.0,
@@ -813,8 +815,8 @@
     "note": ""
   },
   "Antwerp": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.91,
+    "note": "staff_change: Zinchenko joins Antwerp: free transfer boost"
   },
   "Mechelen": {
     "mult": 1.0,
@@ -829,40 +831,40 @@
     "note": ""
   },
   "Chelsea": {
-    "mult": 1.06,
-    "note": "key_player_returns: Sam Kerr returns to Chelsea!"
+    "mult": 0.94,
+    "note": "staff_change: Mike Penders signs new Chelsea contract"
   },
   "Man United": {
     "mult": 1.0,
     "note": ""
   },
   "Nott'm Forest": {
-    "mult": 0.94,
-    "note": "injury: Injury, suspension lists updated for Nottingham Forest vs Everton"
-  },
-  "Crystal Palace": {
-    "mult": 0.94,
-    "note": "injury: Crystal Palace major injury ahead of Arsenal match"
-  },
-  "Arsenal": {
     "mult": 1.0,
     "note": ""
+  },
+  "Crystal Palace": {
+    "mult": 1.06,
+    "note": "key_player_returns: New signing agreed for Crystal Palace"
+  },
+  "Arsenal": {
+    "mult": 1.06,
+    "note": "key_player_returns: Ethan Nwaneri set to return from loan"
   },
   "Modena": {
     "mult": 1.0,
     "note": ""
   },
   "Palermo": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.91,
+    "note": "staff_change: Mattia Perin signs for Palermo FC"
   },
   "Arezzo": {
     "mult": 1.0,
     "note": ""
   },
   "Vicenza": {
-    "mult": 0.91,
-    "note": "staff_change: De Sanctis to be Vicenza sporting director"
+    "mult": 1.0,
+    "note": ""
   },
   "Catanzaro": {
     "mult": 1.0,
@@ -881,8 +883,8 @@
     "note": ""
   },
   "Mantova": {
-    "mult": 0.94,
-    "note": "staff_change: Federico Cassa loaned to Mantova from Bologna"
+    "mult": 1.0,
+    "note": ""
   },
   "Padova": {
     "mult": 1.0,
@@ -910,19 +912,19 @@
   },
   "Pisa": {
     "mult": 1.06,
-    "note": "key_player_returns: No key player returns mentioned"
+    "note": "key_player_returns: Andr\u00e9 ready for Napoli, Rao recalled from Pisa loan"
   },
   "Sampdoria": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.91,
+    "note": "staff_change: Ronaldo Vieira signs for Sampdoria"
   },
   "Verona": {
     "mult": 1.0,
     "note": ""
   },
   "Santa Clara": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Dje Tavares returns to squad"
   },
   "Estrela": {
     "mult": 1.0,
@@ -937,12 +939,12 @@
     "note": ""
   },
   "Maritimo": {
-    "mult": 0.94,
-    "note": "staff_change: Maritimo members approve financial report"
+    "mult": 1.0,
+    "note": ""
   },
   "Sp Braga": {
-    "mult": 1.06,
-    "note": "key_player_returns: Pau V\u00edctor returns for SC Braga vs FC Porto"
+    "mult": 1.0,
+    "note": ""
   },
   "Gil Vicente": {
     "mult": 1.0,
@@ -957,7 +959,7 @@
     "note": ""
   },
   "Nacional": {
-    "mult": 0.94,
-    "note": "staff_change: Daniel Carre\u00f1o takes charge of 2027 squad"
+    "mult": 1.06,
+    "note": "key_player_returns: Daniel Carre\u00f1o takes charge of 2027 squad"
   }
 }
