@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-27T18:54",
+  "_updated": "2026-12-27T21:50",
   "_world": "",
   "_refs": {
     "A Farmer": [],
@@ -21,7 +21,9 @@
     "K Hurn": [],
     "M Scholes": [],
     "P Johnson": [],
-    "P Tierney": [],
+    "P Tierney": [
+      "Ref Watch: Max Dowman wrongly booked among three Paul Tierney shockers in Crystal Palace vs Arsenal - Football Insider"
+    ],
     "R Lee": [
       "Ref Watch: Missed penalty among three Ryan Lee stinkers in Hearts vs Hibernian - Football Insider"
     ],
@@ -51,14 +53,14 @@
     "Fylde v Gateshead": "",
     "Halifax v Scunthorpe": "",
     "Hornchurch v Boreham Wood": "",
-    "Sutton v Southend": "",
+    "Sutton v Southend": "travel or congestion: More than 1,200 Southend fans set for Sutton trip",
     "Tamworth v Kidderminster": "",
     "Woking v Yeovil": "",
     "Worthing v Aldershot": "",
     "Maritimo v Sp Braga": "",
     "Gil Vicente v Arouca": "",
     "Porto v Nacional": "",
-    "Forest Green v Solihull": "",
+    "Forest Green v Solihull": "travel or congestion: Old Trafford protest could affect Forest Green travel",
     "Boston Utd v Harrogate": "",
     "Wealdstone v Eastleigh": ""
   },
@@ -75,8 +77,8 @@
     "note": "injury: Simons says Durosinmi not fully fit for Genk's derby"
   },
   "Lommel SK": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "injury: Simons says Durosinmi not fully fit for Genk's derby"
   },
   "Gent": {
     "mult": 1.0,
@@ -100,11 +102,11 @@
   },
   "Chelsea": {
     "mult": 1.06,
-    "note": "key_player_returns: Sam Kerr returns to Chelsea"
+    "note": "key_player_returns: Sam Kerr returns to Chelsea!"
   },
   "Man United": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Marcus Rashford returns to aid United"
   },
   "Nott'm Forest": {
     "mult": 1.06,
@@ -115,8 +117,8 @@
     "note": ""
   },
   "Arsenal": {
-    "mult": 1.06,
-    "note": "key_player_returns: Arteta's pre-Crystal Palace press conference"
+    "mult": 1.0,
+    "note": ""
   },
   "Modena": {
     "mult": 1.0,
@@ -127,8 +129,8 @@
     "note": ""
   },
   "Arezzo": {
-    "mult": 0.94,
-    "note": "suspension: Tchaouna suspended for Arezzo vs. Vicenza"
+    "mult": 1.0,
+    "note": ""
   },
   "Vicenza": {
     "mult": 1.06,
@@ -184,11 +186,11 @@
   },
   "Sampdoria": {
     "mult": 0.94,
-    "note": "staff_change: Gartenmann suspended, Meijer replaces"
+    "note": "staff_change: Gartenmann replaces by Meijer"
   },
   "Verona": {
     "mult": 0.94,
-    "note": "staff_change: Gartenmann suspended, Meijer replaces"
+    "note": "staff_change: Meijer replaces suspended Gartenmann"
   },
   "Santa Clara": {
     "mult": 1.0,
@@ -215,12 +217,12 @@
     "note": ""
   },
   "Carlisle": {
-    "mult": 1.06,
-    "note": "key_player_returns: Elliot confirms Christmas Day training, key player returns"
+    "mult": 1.0,
+    "note": ""
   },
   "Hartlepool": {
     "mult": 1.06,
-    "note": "key_player_returns: Sam Lavelle recalled from loan"
+    "note": "key_player_returns: Hartlepool United striker keen to extend loan"
   },
   "Fylde": {
     "mult": 0.94,
@@ -247,8 +249,8 @@
     "note": "key_player_returns: Ben returns, and he\u2019s here to stay!"
   },
   "Sutton": {
-    "mult": 1.06,
-    "note": "key_player_returns: Byron returns from loan"
+    "mult": 0.94,
+    "note": "staff_change: Chris Sutton leaves as manager after 14 months"
   },
   "Southend": {
     "mult": 1.06,
@@ -275,16 +277,16 @@
     "note": ""
   },
   "Aldershot": {
-    "mult": 0.94,
-    "note": "injury: Scott Davies bemoans bad luck due to growing injury list"
+    "mult": 1.0,
+    "note": ""
   },
   "Maritimo": {
     "mult": 1.0,
     "note": ""
   },
   "Sp Braga": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Pau V\u00edctor at risk of missing match"
   },
   "Gil Vicente": {
     "mult": 1.0,
@@ -296,11 +298,11 @@
   },
   "Porto": {
     "mult": 1.06,
-    "note": "key_player_returns: Prediction: Porto favored, key player returns"
+    "note": "key_player_returns: Ronaldo returns for Porto vs Nacional"
   },
   "Nacional": {
-    "mult": 0.94,
-    "note": "staff_change: Daniel Carre\u00f1o takes charge of 2027 squad"
+    "mult": 1.06,
+    "note": "key_player_returns: Daniel Carre\u00f1o takes charge of 2027 squad"
   },
   "Forest Green": {
     "mult": 1.0,
