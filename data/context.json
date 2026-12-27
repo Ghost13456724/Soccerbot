@@ -1,16 +1,19 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-27T16:27",
+  "_updated": "2026-12-27T18:54",
   "_world": "",
   "_refs": {
     "A Farmer": [],
-    "A Madley": [],
+    "A Madley": [
+      "Ref Watch: Red card missed among three Andy Madley howlers in Man United vs Nottingham Forest - Football Insider"
+    ],
     "A Young": [],
     "D Baines": [],
     "D Blades": [],
     "D Watson": [],
     "F Hallam": [
-      "Farai Hallam Inspires Essex\u2019s Next Generation of Referees - Your Thurrock"
+      "Farai Hallam Inspires Essex\u2019s Next Generation of Referees - Your Thurrock",
+      "Ref Watch: VAR snub among four Farai Hallam blunders in Coventry vs Chelsea - Football Insider"
     ],
     "G Lowe": [],
     "G Thomas": [],
@@ -40,7 +43,7 @@
     "Sudtirol v Carrarese": "",
     "Virtus Entella v Benevento": "",
     "Cesena v Pisa": "",
-    "Sampdoria v Verona": "postponement risk: Gartenmann suspended, risk of postponement",
+    "Sampdoria v Verona": "",
     "Santa Clara v Estrela": "",
     "Hearts v Hibernian": "",
     "Altrincham v Barrow": "",
@@ -72,8 +75,8 @@
     "note": "injury: Simons says Durosinmi not fully fit for Genk's derby"
   },
   "Lommel SK": {
-    "mult": 0.94,
-    "note": "injury: Simons says Durosinmi not fully fit for Genk's derby"
+    "mult": 1.0,
+    "note": ""
   },
   "Gent": {
     "mult": 1.0,
@@ -112,8 +115,8 @@
     "note": ""
   },
   "Arsenal": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Arteta's pre-Crystal Palace press conference"
   },
   "Modena": {
     "mult": 1.0,
@@ -125,7 +128,7 @@
   },
   "Arezzo": {
     "mult": 0.94,
-    "note": "suspension: Tchaouna suspended for Arezzo"
+    "note": "suspension: Tchaouna suspended for Arezzo vs. Vicenza"
   },
   "Vicenza": {
     "mult": 1.06,
@@ -160,8 +163,8 @@
     "note": ""
   },
   "Carrarese": {
-    "mult": 0.94,
-    "note": "suspension: Cragno suspended for Carrarese"
+    "mult": 1.0,
+    "note": ""
   },
   "Virtus Entella": {
     "mult": 1.0,
@@ -208,12 +211,12 @@
     "note": ""
   },
   "Barrow": {
-    "mult": 1.06,
-    "note": "key_player_returns: Adam Murray returns from draw vs Wealdstone"
+    "mult": 1.0,
+    "note": ""
   },
   "Carlisle": {
     "mult": 1.06,
-    "note": "key_player_returns: Prediction: Key players return for Carlisle vs Hartlepool"
+    "note": "key_player_returns: Elliot confirms Christmas Day training, key player returns"
   },
   "Hartlepool": {
     "mult": 1.06,
@@ -236,8 +239,8 @@
     "note": ""
   },
   "Hornchurch": {
-    "mult": 1.06,
-    "note": "key_player_returns: Prediction: Key players return for Hornchurch vs Boreham Wood"
+    "mult": 1.0,
+    "note": ""
   },
   "Boreham Wood": {
     "mult": 1.06,
@@ -248,8 +251,8 @@
     "note": "key_player_returns: Byron returns from loan"
   },
   "Southend": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Kieron Dyer targets three missing pieces"
   },
   "Tamworth": {
     "mult": 1.0,
@@ -280,8 +283,8 @@
     "note": ""
   },
   "Sp Braga": {
-    "mult": 1.06,
-    "note": "key_player_returns: Pau V\u00edctor at risk of missing match"
+    "mult": 1.0,
+    "note": ""
   },
   "Gil Vicente": {
     "mult": 1.0,
@@ -293,11 +296,11 @@
   },
   "Porto": {
     "mult": 1.06,
-    "note": "key_player_returns: Prediction: Key players return for Porto vs Nacional"
+    "note": "key_player_returns: Prediction: Porto favored, key player returns"
   },
   "Nacional": {
-    "mult": 1.06,
-    "note": "key_player_returns: Daniel Carre\u00f1o takes charge of 2027 squad"
+    "mult": 0.94,
+    "note": "staff_change: Daniel Carre\u00f1o takes charge of 2027 squad"
   },
   "Forest Green": {
     "mult": 1.0,
@@ -321,6 +324,6 @@
   },
   "Eastleigh": {
     "mult": 0.94,
-    "note": "staff_change: Managerial change for Eastleigh"
+    "note": "injury: Injury crisis hits Eastleigh squad"
   }
 }
