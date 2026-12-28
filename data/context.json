@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-28T20:18",
+  "_updated": "2026-12-28T23:31",
   "_world": "",
   "_refs": {
     "A Farmer": [],
@@ -35,7 +35,7 @@
   },
   "Altrincham": {
     "mult": 1.06,
-    "note": "key_player_returns: Prediction, team news, lineups: Key player returns"
+    "note": "key_player_returns: Prediction: Key players return for Altrincham vs Barrow"
   },
   "Barrow": {
     "mult": 1.06,
@@ -46,8 +46,8 @@
     "note": ""
   },
   "Hartlepool": {
-    "mult": 1.06,
-    "note": "key_player_returns: Sam Lavelle recalled from loan"
+    "mult": 1.0,
+    "note": ""
   },
   "Fylde": {
     "mult": 0.94,
@@ -75,7 +75,7 @@
   },
   "Sutton": {
     "mult": 0.91,
-    "note": "staff_change: Christ Agutter leaves Sutton United after 14 months"
+    "note": "staff_change: Chris Agutter leaves Sutton United after 14 months"
   },
   "Southend": {
     "mult": 1.0,
@@ -95,7 +95,7 @@
   },
   "Yeovil": {
     "mult": 1.06,
-    "note": "key_player_returns: Luke McCormick recalled from AFC Fylde"
+    "note": "key_player_returns: Luke McCormick Recalled from AFC Fylde"
   },
   "Worthing": {
     "mult": 1.0,
@@ -126,8 +126,8 @@
     "note": ""
   },
   "Nacional": {
-    "mult": 1.06,
-    "note": "key_player_returns: Daniel Carre\u00f1o takes charge of 2027 squad"
+    "mult": 0.94,
+    "note": "staff_change: Daniel Carre\u00f1o takes charge of 2027 squad"
   },
   "Forest Green": {
     "mult": 1.0,
@@ -151,6 +151,6 @@
   },
   "Eastleigh": {
     "mult": 0.94,
-    "note": "injury: Injury crisis, managerial change"
+    "note": "staff_change: Managerial change for Eastleigh"
   }
 }
