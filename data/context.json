@@ -1,220 +1,45 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-27T21:50",
+  "_updated": "2026-12-28T20:18",
   "_world": "",
   "_refs": {
     "A Farmer": [],
-    "A Madley": [
-      "Ref Watch: Red card missed among three Andy Madley howlers in Man United vs Nottingham Forest - Football Insider"
-    ],
     "A Young": [],
     "D Baines": [],
     "D Blades": [],
     "D Watson": [],
-    "F Hallam": [
-      "Farai Hallam Inspires Essex\u2019s Next Generation of Referees - Your Thurrock",
-      "Ref Watch: VAR snub among four Farai Hallam blunders in Coventry vs Chelsea - Football Insider"
-    ],
     "G Lowe": [],
     "G Thomas": [],
     "J Richardson": [],
     "K Hurn": [],
     "M Scholes": [],
     "P Johnson": [],
-    "P Tierney": [
-      "Ref Watch: Max Dowman wrongly booked among three Paul Tierney shockers in Crystal Palace vs Arsenal - Football Insider"
-    ],
-    "R Lee": [
-      "Ref Watch: Missed penalty among three Ryan Lee stinkers in Hearts vs Hibernian - Football Insider"
-    ],
     "S Morland": []
   },
   "_matches": {
-    "Anderlecht v St Truiden": "",
-    "Genk v Lommel SK": "",
-    "Gent v Antwerp": "",
-    "Mechelen v Waregem": "",
-    "Coventry v Chelsea": "",
-    "Man United v Nott'm Forest": "",
-    "Crystal Palace v Arsenal": "",
-    "Modena v Palermo": "",
-    "Arezzo v Vicenza": "",
-    "Catanzaro v Empoli": "",
-    "Cremonese v Ascoli": "",
-    "Mantova v Padova": "",
-    "Sudtirol v Carrarese": "",
-    "Virtus Entella v Benevento": "",
-    "Cesena v Pisa": "",
-    "Sampdoria v Verona": "",
-    "Santa Clara v Estrela": "",
-    "Hearts v Hibernian": "",
     "Altrincham v Barrow": "",
     "Carlisle v Hartlepool": "",
     "Fylde v Gateshead": "",
     "Halifax v Scunthorpe": "",
     "Hornchurch v Boreham Wood": "",
-    "Sutton v Southend": "travel or congestion: More than 1,200 Southend fans set for Sutton trip",
-    "Tamworth v Kidderminster": "",
+    "Sutton v Southend": "",
+    "Tamworth v Kidderminster": "postponement risk: Dispersal order warning suggests potential for crowd issues",
     "Woking v Yeovil": "",
     "Worthing v Aldershot": "",
     "Maritimo v Sp Braga": "",
     "Gil Vicente v Arouca": "",
     "Porto v Nacional": "",
-    "Forest Green v Solihull": "travel or congestion: Old Trafford protest could affect Forest Green travel",
+    "Forest Green v Solihull": "",
     "Boston Utd v Harrogate": "",
     "Wealdstone v Eastleigh": ""
   },
-  "Anderlecht": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "St Truiden": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Genk": {
-    "mult": 0.94,
-    "note": "injury: Simons says Durosinmi not fully fit for Genk's derby"
-  },
-  "Lommel SK": {
-    "mult": 0.94,
-    "note": "injury: Simons says Durosinmi not fully fit for Genk's derby"
-  },
-  "Gent": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Antwerp": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Mechelen": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Waregem": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Coventry": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Chelsea": {
-    "mult": 1.06,
-    "note": "key_player_returns: Sam Kerr returns to Chelsea!"
-  },
-  "Man United": {
-    "mult": 1.06,
-    "note": "key_player_returns: Marcus Rashford returns to aid United"
-  },
-  "Nott'm Forest": {
-    "mult": 1.06,
-    "note": "key_player_returns: Cunha returns for Old Trafford Clash"
-  },
-  "Crystal Palace": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Arsenal": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Modena": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Palermo": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Arezzo": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Vicenza": {
-    "mult": 1.06,
-    "note": "key_player_returns: Tsadjout back for Vicenza after five games"
-  },
-  "Catanzaro": {
-    "mult": 0.94,
-    "note": "suspension: Tchaouna suspended for Catanzaro"
-  },
-  "Empoli": {
-    "mult": 0.94,
-    "note": "staff_change: Antonino La Gumina signs for FC Empoli"
-  },
-  "Cremonese": {
-    "mult": 0.94,
-    "note": "staff_change: Samuel Gustafson signs for US Cremonese"
-  },
-  "Ascoli": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Mantova": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Padova": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Sudtirol": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Carrarese": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Virtus Entella": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Benevento": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Cesena": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Pisa": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Sampdoria": {
-    "mult": 0.94,
-    "note": "staff_change: Gartenmann replaces by Meijer"
-  },
-  "Verona": {
-    "mult": 0.94,
-    "note": "staff_change: Meijer replaces suspended Gartenmann"
-  },
-  "Santa Clara": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Estrela": {
-    "mult": 1.06,
-    "note": "key_player_returns: Mats Hummels and Thomas M\u00fcller plan for Estrela Amadora"
-  },
-  "Hearts": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Hibernian": {
-    "mult": 1.0,
-    "note": ""
-  },
   "Altrincham": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Prediction, team news, lineups: Key player returns"
   },
   "Barrow": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Seb Thompson is Here to Stay - Barrow AFC"
   },
   "Carlisle": {
     "mult": 1.0,
@@ -222,11 +47,11 @@
   },
   "Hartlepool": {
     "mult": 1.06,
-    "note": "key_player_returns: Hartlepool United striker keen to extend loan"
+    "note": "key_player_returns: Sam Lavelle recalled from loan"
   },
   "Fylde": {
     "mult": 0.94,
-    "note": "staff_change: Sean McGurk joins AFC Fylde"
+    "note": "staff_change: Sean McGurk joins AFC Fylde - South Shields Football Club"
   },
   "Gateshead": {
     "mult": 1.06,
@@ -249,12 +74,12 @@
     "note": "key_player_returns: Ben returns, and he\u2019s here to stay!"
   },
   "Sutton": {
-    "mult": 0.94,
-    "note": "staff_change: Chris Sutton leaves as manager after 14 months"
+    "mult": 0.91,
+    "note": "staff_change: Christ Agutter leaves Sutton United after 14 months"
   },
   "Southend": {
-    "mult": 1.06,
-    "note": "key_player_returns: Kieron Dyer targets three missing pieces"
+    "mult": 1.0,
+    "note": ""
   },
   "Tamworth": {
     "mult": 1.0,
@@ -269,8 +94,8 @@
     "note": ""
   },
   "Yeovil": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Luke McCormick recalled from AFC Fylde"
   },
   "Worthing": {
     "mult": 1.0,
@@ -286,7 +111,7 @@
   },
   "Sp Braga": {
     "mult": 1.06,
-    "note": "key_player_returns: Pau V\u00edctor at risk of missing match"
+    "note": "key_player_returns: Ricardo Horta returns after scoring penalty"
   },
   "Gil Vicente": {
     "mult": 1.0,
@@ -297,8 +122,8 @@
     "note": ""
   },
   "Porto": {
-    "mult": 1.06,
-    "note": "key_player_returns: Ronaldo returns for Porto vs Nacional"
+    "mult": 1.0,
+    "note": ""
   },
   "Nacional": {
     "mult": 1.06,
@@ -326,6 +151,6 @@
   },
   "Eastleigh": {
     "mult": 0.94,
-    "note": "injury: Injury crisis hits Eastleigh squad"
+    "note": "injury: Injury crisis, managerial change"
   }
 }
