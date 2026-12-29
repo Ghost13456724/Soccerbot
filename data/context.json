@@ -1,133 +1,16 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-28T23:31",
+  "_updated": "2026-12-29T01:01",
   "_world": "",
   "_refs": {
     "A Farmer": [],
-    "A Young": [],
-    "D Baines": [],
-    "D Blades": [],
-    "D Watson": [],
     "G Lowe": [],
-    "G Thomas": [],
-    "J Richardson": [],
-    "K Hurn": [],
-    "M Scholes": [],
-    "P Johnson": [],
-    "S Morland": []
+    "M Scholes": []
   },
   "_matches": {
-    "Altrincham v Barrow": "",
-    "Carlisle v Hartlepool": "",
-    "Fylde v Gateshead": "",
-    "Halifax v Scunthorpe": "",
-    "Hornchurch v Boreham Wood": "",
-    "Sutton v Southend": "",
-    "Tamworth v Kidderminster": "postponement risk: Dispersal order warning suggests potential for crowd issues",
-    "Woking v Yeovil": "",
-    "Worthing v Aldershot": "",
-    "Maritimo v Sp Braga": "",
-    "Gil Vicente v Arouca": "",
-    "Porto v Nacional": "",
     "Forest Green v Solihull": "",
     "Boston Utd v Harrogate": "",
     "Wealdstone v Eastleigh": ""
-  },
-  "Altrincham": {
-    "mult": 1.06,
-    "note": "key_player_returns: Prediction: Key players return for Altrincham vs Barrow"
-  },
-  "Barrow": {
-    "mult": 1.06,
-    "note": "key_player_returns: Seb Thompson is Here to Stay - Barrow AFC"
-  },
-  "Carlisle": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Hartlepool": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Fylde": {
-    "mult": 0.94,
-    "note": "staff_change: Sean McGurk joins AFC Fylde - South Shields Football Club"
-  },
-  "Gateshead": {
-    "mult": 1.06,
-    "note": "key_player_returns: Cedwyn Scott returns to Gateshead FC"
-  },
-  "Halifax": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Scunthorpe": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Hornchurch": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Boreham Wood": {
-    "mult": 1.06,
-    "note": "key_player_returns: Ben returns, and he\u2019s here to stay!"
-  },
-  "Sutton": {
-    "mult": 0.91,
-    "note": "staff_change: Chris Agutter leaves Sutton United after 14 months"
-  },
-  "Southend": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Tamworth": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Kidderminster": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Woking": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Yeovil": {
-    "mult": 1.06,
-    "note": "key_player_returns: Luke McCormick Recalled from AFC Fylde"
-  },
-  "Worthing": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Aldershot": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Maritimo": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Sp Braga": {
-    "mult": 1.06,
-    "note": "key_player_returns: Ricardo Horta returns after scoring penalty"
-  },
-  "Gil Vicente": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Arouca": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Porto": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Nacional": {
-    "mult": 0.94,
-    "note": "staff_change: Daniel Carre\u00f1o takes charge of 2027 squad"
   },
   "Forest Green": {
     "mult": 1.0,
