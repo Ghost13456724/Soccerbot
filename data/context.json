@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-30T17:16",
+  "_updated": "2026-12-30T20:30",
   "_world": "",
   "_refs": {
     "A Kitchen": [],
@@ -41,7 +41,7 @@
     "Aston Villa v Liverpool": "",
     "Ipswich v Chelsea": "",
     "Estoril v Alverca": "",
-    "Aberdeen v Motherwell": "postponement risk: Celtic away end left Motherwell 'shaking'",
+    "Aberdeen v Motherwell": "",
     "Dundee United v Celtic": "",
     "Hibernian v St Mirren": "",
     "Kilmarnock v Falkirk": "",
@@ -49,24 +49,24 @@
     "St Johnstone v Hearts": ""
   },
   "Coventry": {
-    "mult": 0.94,
-    "note": "injury: Jensen injury, Andrews confirms"
+    "mult": 1.06,
+    "note": "key_player_returns: Caoimh\u00edn Kelleher and Kevin Schade start"
   },
   "Brentford": {
     "mult": 1.06,
-    "note": "key_player_returns: Balcombe makes Premier League debut"
+    "note": "key_player_returns: Jensen returns from injury for Brentford"
   },
   "Crystal Palace": {
     "mult": 1.0,
     "note": ""
   },
   "Bournemouth": {
-    "mult": 0.94,
-    "note": "staff_change: De Zerbi names four 'unbelievable' Tottenham stars vs Bournemouth"
+    "mult": 1.0,
+    "note": ""
   },
   "Fulham": {
-    "mult": 0.91,
-    "note": "staff_change: Fulham consider sacking Alvaro Arbeloa"
+    "mult": 1.0,
+    "note": ""
   },
   "Arsenal": {
     "mult": 1.0,
@@ -77,8 +77,8 @@
     "note": ""
   },
   "Sunderland": {
-    "mult": 1.06,
-    "note": "key_player_returns: Everybody stepped up - key players return"
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Bobby Kerr's death affects squad morale"
   },
   "Newcastle": {
     "mult": 1.0,
@@ -98,15 +98,15 @@
   },
   "Ipswich": {
     "mult": 0.94,
-    "note": "staff_change: Carlos Corber\u00e1n likely new manager"
+    "note": "staff_change: Carlos Corber\u00e1n links for Ipswich Town"
   },
   "Chelsea": {
     "mult": 1.0,
     "note": ""
   },
   "Estoril": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Estoril coach confident key players return"
   },
   "Alverca": {
     "mult": 1.0,
@@ -125,20 +125,20 @@
     "note": ""
   },
   "Celtic": {
-    "mult": 1.06,
-    "note": "key_player_returns: James Forrest returns for Celtic vs Dundee United"
+    "mult": 1.0,
+    "note": ""
   },
   "Hibernian": {
-    "mult": 0.94,
-    "note": "staff_change: Malky Mackay leaves Hibernian as sporting director"
+    "mult": 0.91,
+    "note": "staff_change: Malky Mackay leaves Hibernian amid restructure"
   },
   "St Mirren": {
     "mult": 1.0,
     "note": ""
   },
   "Kilmarnock": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Derek McInnes names side for match vs Falkirk"
   },
   "Falkirk": {
     "mult": 0.94,
@@ -150,11 +150,11 @@
   },
   "Dundee": {
     "mult": 0.94,
-    "note": "staff_change: Dundee have new manager shortlist"
+    "note": "staff_change: New manager shortlist for Dundee"
   },
   "St Johnstone": {
-    "mult": 0.94,
-    "note": "staff_change: St Johnstone boss isn't making a fuss"
+    "mult": 1.0,
+    "note": ""
   },
   "Hearts": {
     "mult": 1.0,
