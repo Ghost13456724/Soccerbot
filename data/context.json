@@ -1,12 +1,12 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-30T20:30",
+  "_updated": "2026-12-30T22:55",
   "_world": "",
   "_refs": {
     "A Kitchen": [],
     "A Madley": [
       "Aston Villa will be dreading Andy Madley update after Nottingham Forest shocker - Football Insider",
-      "Ref Watch: Red card missed among three Andy Madley howlers in Man United vs Nottingham Forest - Football Insider"
+      "Ref Watch: Missed red card among three Andy Madley blunders in Aston Villa vs Liverpool - Football Insider"
     ],
     "C Pawson": [],
     "C Scott": [],
@@ -16,15 +16,14 @@
     ],
     "D Nicolson": [],
     "J Beaton": [],
-    "J Smith": [],
+    "J Smith": [
+      "Ref Watch: Missed red card among three Josh Smith blunders in Middlesbrough vs Sheffield United - Football Insider"
+    ],
     "N Walsh": [
       "Celtic handed Nick Walsh referee reunion after Hearts penalty controversy - The Celtic Way",
       "Nick Walsh Returns For Celtic At Tannadice - Vital Football"
     ],
-    "R Hardie": [
-      "On-loan Ryan Hardie gives Bolton victory as Burnley\u2019s struggle continues - The Irish News",
-      "Steven Schumacher likes what he sees from matchwinner Ryan Hardie - The Irish News"
-    ],
+    "R Hardie": [],
     "S Attwell": [
       "'I promoted Stuart Attwell, this is what Howard Webb must do after Newcastle vs Man City' - Football Insider",
       "Ref Watch: Enzo Fernandez at centre of three Stuart Attwell stinkers in Newcastle vs Man City - Football Insider"
@@ -50,7 +49,7 @@
   },
   "Coventry": {
     "mult": 1.06,
-    "note": "key_player_returns: Caoimh\u00edn Kelleher and Kevin Schade start"
+    "note": "key_player_returns: Jensen returns for Coventry City vs Brentford"
   },
   "Brentford": {
     "mult": 1.06,
@@ -93,24 +92,24 @@
     "note": ""
   },
   "Liverpool": {
-    "mult": 0.94,
-    "note": "suspension: Milos Kerkez suspended for Aston Villa v Liverpool"
+    "mult": 1.0,
+    "note": ""
   },
   "Ipswich": {
     "mult": 0.94,
-    "note": "staff_change: Carlos Corber\u00e1n links for Ipswich Town"
+    "note": "staff_change: Corberan links for Ipswich manager"
   },
   "Chelsea": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Alonso press conference - key player returns"
   },
   "Estoril": {
     "mult": 1.06,
     "note": "key_player_returns: Estoril coach confident key players return"
   },
   "Alverca": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: No key player returns mentioned"
   },
   "Aberdeen": {
     "mult": 1.0,
@@ -137,12 +136,12 @@
     "note": ""
   },
   "Kilmarnock": {
-    "mult": 0.94,
-    "note": "staff_change: Derek McInnes names side for match vs Falkirk"
+    "mult": 1.0,
+    "note": ""
   },
   "Falkirk": {
     "mult": 0.94,
-    "note": "staff_change: John McGlynn hails outstanding Finnish winger"
+    "note": "staff_change: John McGlynn hails \u2018outstanding player\u2019"
   },
   "Rangers": {
     "mult": 1.0,
