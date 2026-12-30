@@ -1,133 +1,38 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2026-12-29T23:10",
+  "_updated": "2026-12-30T17:16",
   "_world": "",
   "_refs": {
-    "A Backhouse": [],
-    "A Byrne": [],
-    "A Farmer": [],
-    "A Humphries": [],
     "A Kitchen": [],
     "A Madley": [
       "Aston Villa will be dreading Andy Madley update after Nottingham Forest shocker - Football Insider",
       "Ref Watch: Red card missed among three Andy Madley howlers in Man United vs Nottingham Forest - Football Insider"
     ],
-    "B Speedie": [],
-    "C Hicks": [],
-    "C Jones": [
-      "Referee expert debunks Hapoel owner's accusations against Carlik Jones - BasketNews.com"
-    ],
-    "C Kavanagh": [
-      "Ref Watch: Erling Haaland incident among three Chris Kavanagh blunders in Everton vs Man City - Football Insider"
-    ],
     "C Pawson": [],
     "C Scott": [],
-    "D Bourne": [],
-    "D Brown": [],
-    "D Drysdale": [],
     "D England": [
       "Darren England has 'damaged his reputation' - Ex-refs chief re-analyses Liverpool vs Hull City controversy - Football Insider",
       "Dominik Szoboszlai makes 'scared' claim about referee Darren England and points to Liverpool problem - Liverpool Echo"
     ],
     "D Nicolson": [],
-    "D Rock": [],
-    "D Whitestone": [],
-    "E Duckworth": [],
-    "E Heaslip": [],
-    "E Swallow": [],
-    "G Laflin": [],
-    "G Lowe": [],
-    "I Searle": [],
     "J Beaton": [],
-    "J Bell": [],
-    "J Busby": [],
-    "J Gillett": [
-      "Ref Watch: Missed penalty among three Jarred Gillett stinkers in Tottenham vs Brighton - Football Insider"
-    ],
-    "J O'Connor": [],
-    "J Smith": [
-      "Ref Watch: Missed red card among three Josh Smith blunders in Middlesbrough vs Sheffield United - Football Insider"
-    ],
-    "M Corlett": [],
-    "M Donohue": [],
-    "M Norton": [],
-    "M Russell": [],
-    "M Scholes": [],
+    "J Smith": [],
     "N Walsh": [
-      "Celtic handed Nick Walsh referee reunion after Hearts penalty controversy - The Herald"
+      "Celtic handed Nick Walsh referee reunion after Hearts penalty controversy - The Celtic Way",
+      "Nick Walsh Returns For Celtic At Tannadice - Vital Football"
     ],
-    "O Yates": [],
     "R Hardie": [
       "On-loan Ryan Hardie gives Bolton victory as Burnley\u2019s struggle continues - The Irish News",
       "Steven Schumacher likes what he sees from matchwinner Ryan Hardie - The Irish News"
     ],
-    "R Madley": [],
-    "R Ricardo": [],
-    "R Watkins": [],
     "S Attwell": [
       "'I promoted Stuart Attwell, this is what Howard Webb must do after Newcastle vs Man City' - Football Insider",
-      "Match Officials: Stuart Attwell to referee Newcastle vs Manchester City (Premier League) - Yahoo Sports"
+      "Ref Watch: Enzo Fernandez at centre of three Stuart Attwell stinkers in Newcastle vs Man City - Football Insider"
     ],
-    "S Barrott": [
-      "Ref Watch: Penalty wrongly denied among three Sam Barrott blunders in Tottenham vs Bournemouth - Football Insider"
-    ],
-    "S Gill": [],
     "S Hooper": [],
-    "S Martin": [],
-    "S Mather": [],
-    "S McLean": [],
-    "S Mulhall": [],
-    "S Oldham": [],
-    "T Bramall": [],
-    "T Parsons": [],
-    "T Reeves": [],
-    "T Robinson": []
+    "S McLean": []
   },
   "_matches": {
-    "Hull v Leeds": "",
-    "Tottenham v Brighton": "",
-    "Everton v Man City": "",
-    "Wrexham v Blackburn": "",
-    "Bristol City v Stoke": "",
-    "Burnley v Lincoln": "",
-    "Derby v Sheffield United": "",
-    "Middlesbrough v Bolton": "",
-    "Millwall v Portsmouth": "",
-    "Norwich v Charlton": "",
-    "Swansea v QPR": "",
-    "Watford v Wolves": "",
-    "West Brom v Preston": "",
-    "Birmingham v Cardiff": "",
-    "Southampton v West Ham": "",
-    "AFC Wimbledon v Luton": "",
-    "Barnsley v Burton": "",
-    "Blackpool v Bradford": "",
-    "Bromley v Oxford": "",
-    "Cambridge v Doncaster": "",
-    "Leyton Orient v Leicester": "",
-    "Plymouth v Milton Keynes Dons": "postponement risk: Stern defence pleases Warne in MK Dons\u2019 win over Plymouth",
-    "Sheffield Weds v Mansfield": "",
-    "Stockport v Huddersfield": "",
-    "Wigan v Notts County": "",
-    "Wycombe v Stevenage": "",
-    "Reading v Peterboro": "",
-    "Accrington v Rotherham": "postponement risk: No-one saw 3-0 lead; risk of unexpected changes",
-    "Colchester v Crawley Town": "",
-    "Crewe v Tranmere": "weather: First-minute goal suggests quick play",
-    "Gillingham v Barnet": "",
-    "Grimsby v Oldham": "",
-    "Newport County v Shrewsbury": "",
-    "Northampton v Cheltenham": "",
-    "Port Vale v Bristol Rvs": "",
-    "Rochdale v Salford": "",
-    "Swindon v Exeter": "",
-    "Walsall v Chesterfield": "",
-    "York v Fleetwood Town": "",
-    "Forest Green v Solihull": "",
-    "Boston Utd v Harrogate": "",
-    "Wealdstone v Eastleigh": "",
-    "Casa Pia v Famalicao": "",
-    "Benfica v Sp Lisbon": "",
     "Coventry v Brentford": "",
     "Crystal Palace v Bournemouth": "",
     "Fulham v Arsenal": "",
@@ -136,368 +41,16 @@
     "Aston Villa v Liverpool": "",
     "Ipswich v Chelsea": "",
     "Estoril v Alverca": "",
-    "Aberdeen v Motherwell": "",
+    "Aberdeen v Motherwell": "postponement risk: Celtic away end left Motherwell 'shaking'",
     "Dundee United v Celtic": "",
     "Hibernian v St Mirren": "",
     "Kilmarnock v Falkirk": "",
     "Rangers v Dundee": "",
     "St Johnstone v Hearts": ""
   },
-  "Hull": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Leeds": {
-    "mult": 1.06,
-    "note": "key_player_returns: Captain, defender and attacker return for Hull visit"
-  },
-  "Tottenham": {
-    "mult": 1.06,
-    "note": "key_player_returns: Marmoush back in squad for Brighton clash"
-  },
-  "Brighton": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Everton": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Man City": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Wrexham": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Blackburn": {
-    "mult": 1.06,
-    "note": "key_player_returns: Andri Gudjohnsen returns to lead Blackburn"
-  },
-  "Bristol City": {
-    "mult": 1.06,
-    "note": "key_player_returns: Aaron Ramsey to return after managerial success"
-  },
-  "Stoke": {
-    "mult": 0.94,
-    "note": "staff_change: Viktor Johansson, new Bristol City manager, sends message to Stoke players."
-  },
-  "Burnley": {
-    "mult": 1.06,
-    "note": "key_player_returns: Josh Cullen return for Burnley"
-  },
-  "Lincoln": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Derby": {
-    "mult": 0.94,
-    "note": "injury: REST IN PEACE: Russell Hoult (1972-2026) - Derby County"
-  },
-  "Sheffield United": {
-    "mult": 1.06,
-    "note": "key_player_returns: Ryan One extends deal to summer of 2031"
-  },
-  "Middlesbrough": {
-    "mult": 1.06,
-    "note": "key_player_returns: Joe Lillie - Middlesbrough FC"
-  },
-  "Bolton": {
-    "mult": 0.94,
-    "note": "suspension: Richard Taylor charged with rape"
-  },
-  "Millwall": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Portsmouth": {
-    "mult": 1.06,
-    "note": "key_player_returns: Mousinho relishes quick turnaround"
-  },
-  "Norwich": {
-    "mult": 0.91,
-    "note": "staff_change: Jon Dahl Tomasson appointed as Norwich City Head Coach"
-  },
-  "Charlton": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Swansea": {
-    "mult": 0.94,
-    "note": "injury: Marko Stamenic ruled out for six to eight weeks"
-  },
-  "QPR": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Watford": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Wolves": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "West Brom": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Preston": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Birmingham": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Cardiff": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Southampton": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "West Ham": {
-    "mult": 1.06,
-    "note": "key_player_returns: Sou\u010dek and Taty star in victory over Saints"
-  },
-  "AFC Wimbledon": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Luton": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Barnsley": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Burton": {
-    "mult": 0.94,
-    "note": "staff_change: Adam Benson, CEO message"
-  },
-  "Blackpool": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Bradford": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Bromley": {
-    "mult": 1.06,
-    "note": "key_player_returns: Richard Taylor returns for Bromley vs Oxford"
-  },
-  "Oxford": {
-    "mult": 0.94,
-    "note": "staff_change: Appleton appointed as interim head coach"
-  },
-  "Cambridge": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Doncaster": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Leyton Orient": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Leicester": {
-    "mult": 1.06,
-    "note": "key_player_returns: Russell Martin demand comes into focus"
-  },
-  "Plymouth": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Milton Keynes Dons": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Sheffield Weds": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Mansfield": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Stockport": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Huddersfield": {
-    "mult": 1.06,
-    "note": "key_player_returns: Drury and Humphreys ahead of Stockport trip"
-  },
-  "Wigan": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Notts County": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Wycombe": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Stevenage": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Reading": {
-    "mult": 1.06,
-    "note": "key_player_returns: Leam Richardson returns after impressing on loan"
-  },
-  "Peterboro": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Accrington": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Rotherham": {
-    "mult": 0.94,
-    "note": "off_pitch_distraction: Music played during medical emergency, apology issued"
-  },
-  "Colchester": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Crawley Town": {
-    "mult": 0.94,
-    "note": "staff_change: Defender leaves Crawley Town"
-  },
-  "Crewe": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Tranmere": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Gillingham": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Barnet": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Grimsby": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Oldham": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Newport County": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Shrewsbury": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Northampton": {
-    "mult": 0.94,
-    "note": "staff_change: Northampton signs Gaspar, son of Edu"
-  },
-  "Cheltenham": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Port Vale": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Bristol Rvs": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Rochdale": {
-    "mult": 0.94,
-    "note": "staff_change: Jack Northover, kitman for 26 years, passed away"
-  },
-  "Salford": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Swindon": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Exeter": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Walsall": {
-    "mult": 1.06,
-    "note": "key_player_returns: Webb returns for Walsall vs Chesterfield"
-  },
-  "Chesterfield": {
-    "mult": 1.06,
-    "note": "key_player_returns: Dunkley returns from loan spell."
-  },
-  "York": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Fleetwood Town": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Forest Green": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Solihull": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Boston Utd": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Harrogate": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Wealdstone": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Eastleigh": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Casa Pia": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Famalicao": {
-    "mult": 1.0,
-    "note": ""
-  },
-  "Benfica": {
-    "mult": 1.06,
-    "note": "key_player_returns: Match Preview: Benfica key players return vs Sporting CP"
-  },
-  "Sp Lisbon": {
-    "mult": 1.0,
-    "note": ""
-  },
   "Coventry": {
     "mult": 0.94,
-    "note": "injury: Jensen injury impacts Coventry City v Brentford"
+    "note": "injury: Jensen injury, Andrews confirms"
   },
   "Brentford": {
     "mult": 1.06,
@@ -509,7 +62,7 @@
   },
   "Bournemouth": {
     "mult": 0.94,
-    "note": "staff_change: De Zerbi names four 'unbelievable' Tottenham stars vs Bournemouth but blasts Marmoush"
+    "note": "staff_change: De Zerbi names four 'unbelievable' Tottenham stars vs Bournemouth"
   },
   "Fulham": {
     "mult": 0.91,
@@ -525,7 +78,7 @@
   },
   "Sunderland": {
     "mult": 1.06,
-    "note": "key_player_returns: Sadiki: Everybody stepped up - Sunderland AFC"
+    "note": "key_player_returns: Everybody stepped up - key players return"
   },
   "Newcastle": {
     "mult": 1.0,
@@ -533,7 +86,7 @@
   },
   "Nott'm Forest": {
     "mult": 0.94,
-    "note": "injury: Injury, suspension list for Nott'm Forest"
+    "note": "injury: Key player returns from injury for Nott'm Forest"
   },
   "Aston Villa": {
     "mult": 1.0,
@@ -545,23 +98,23 @@
   },
   "Ipswich": {
     "mult": 0.94,
-    "note": "staff_change: Carlos Corber\u00e1n talks coaching with Ipswich"
+    "note": "staff_change: Carlos Corber\u00e1n likely new manager"
   },
   "Chelsea": {
-    "mult": 0.94,
-    "note": "staff_change: Mike Penders signs new Chelsea contract"
+    "mult": 1.0,
+    "note": ""
   },
   "Estoril": {
-    "mult": 0.94,
-    "note": "staff_change: Estoril coach confident before Alverca visit"
+    "mult": 1.0,
+    "note": ""
   },
   "Alverca": {
     "mult": 1.0,
     "note": ""
   },
   "Aberdeen": {
-    "mult": 1.06,
-    "note": "key_player_returns: Marius returns from loan, boosts young talent"
+    "mult": 1.0,
+    "note": ""
   },
   "Motherwell": {
     "mult": 1.0,
@@ -573,11 +126,11 @@
   },
   "Celtic": {
     "mult": 1.06,
-    "note": "key_player_returns: Owen returns to Celtic"
+    "note": "key_player_returns: James Forrest returns for Celtic vs Dundee United"
   },
   "Hibernian": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Malky Mackay leaves Hibernian as sporting director"
   },
   "St Mirren": {
     "mult": 1.0,
@@ -588,8 +141,8 @@
     "note": ""
   },
   "Falkirk": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: John McGlynn hails outstanding Finnish winger"
   },
   "Rangers": {
     "mult": 1.0,
@@ -597,11 +150,11 @@
   },
   "Dundee": {
     "mult": 0.94,
-    "note": "staff_change: New manager shortlist for Dundee"
+    "note": "staff_change: Dundee have new manager shortlist"
   },
   "St Johnstone": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: St Johnstone boss isn't making a fuss"
   },
   "Hearts": {
     "mult": 1.0,
