@@ -1,6 +1,6 @@
 {
   "_how_to": "Written automatically by the bot. To pin your own view add \"manual\": true, e.g. \"Chelsea\": {\"mult\": 0.93, \"note\": \"why\", \"manual\": true}",
-  "_updated": "2027-01-01T00:17",
+  "_updated": "2027-01-01T18:56",
   "_world": "",
   "_refs": {
     "A Ajibola": [],
@@ -10,7 +10,7 @@
     "A Jackson": [],
     "A Madley": [
       "Ref Watch: Missed red card among three Andy Madley blunders in Aston Villa vs Liverpool - Football Insider",
-      "Aston Villa will be dreading Andy Madley update after Nottingham Forest shocker - Football Insider"
+      "Match Officials: Andy Madley to referee Manchester City vs Tottenham (Premier League) - Yahoo Sports"
     ],
     "A Miller": [],
     "B Atkinson": [],
@@ -23,9 +23,7 @@
     "C Steven": [],
     "C Stirling": [],
     "D Brown": [],
-    "D Dickinson": [
-      "Ref Watch: Missed penalty among three David Dickinson blunders in Rangers win vs Kilmarnock - Football Insider"
-    ],
+    "D Dickinson": [],
     "D England": [
       "Darren England has 'damaged his reputation' - Ex-refs chief re-analyses Liverpool vs Hull City controversy - Football Insider",
       "Dominik Szoboszlai makes 'scared' claim about referee Darren England and points to Liverpool problem - Liverpool Echo"
@@ -39,8 +37,8 @@
     "E Duckworth": [],
     "E Swallow": [],
     "F Hallam": [
-      "Farai Hallam Inspires Essex\u2019s Next Generation of Referees - Your Thurrock",
-      "Ref Watch: VAR snub among four Farai Hallam blunders in Coventry vs Chelsea - Football Insider"
+      "Ref Watch: VAR snub among four Farai Hallam blunders in Coventry vs Chelsea - Football Insider",
+      "Leeds United get Farai Hallam referee boost for Everton clash after 5-0 Hull win - \u61c2\u7403\u5e1d"
     ],
     "G Calder": [],
     "G Irvine": [],
@@ -97,7 +95,9 @@
     "S Murdoch": [],
     "S Stockbridge": [],
     "T Harrington": [],
-    "T Kirk": [],
+    "T Kirk": [
+      "Ref Watch: Missed penalty among three Thomas Kirk shockers in Fulham vs Brighton - Football Insider"
+    ],
     "T Parsons": [],
     "T Reeves": [],
     "T Sangowawa": [],
@@ -118,7 +118,7 @@
     "Watford v QPR": "",
     "West Brom v Stoke": "",
     "Wrexham v Bolton": "",
-    "Burnley v Sheffield United": "postponement risk: Key man missing for Burnley",
+    "Burnley v Sheffield United": "",
     "AFC Wimbledon v Peterboro": "",
     "Barnsley v Notts County": "",
     "Blackpool v Doncaster": "",
@@ -127,37 +127,37 @@
     "Reading v Milton Keynes Dons": "",
     "Sheffield Weds v Huddersfield": "",
     "Wigan v Bradford": "",
-    "Wycombe v Leicester": "",
+    "Wycombe v Leicester": "postponement risk: 11 players set to miss Leicester City's match",
     "Accrington v Shrewsbury": "",
-    "Colchester v Rotherham": "",
+    "Colchester v Rotherham": "postponement risk: Waterlogged pitch forces match cancellation",
     "Crewe v Oldham": "",
     "Grimsby v Tranmere": "",
     "Newport County v Barnet": "",
     "Port Vale v Fleetwood Town": "",
     "Rochdale v Chesterfield": "",
-    "Swindon v Crawley Town": "",
+    "Swindon v Crawley Town": "postponement risk: Heavy snowfall causes match postponement",
     "Walsall v Cheltenham": "",
     "York v Salford": "",
     "Brighton v Man United": "",
-    "Arsenal v Ipswich": "travel or congestion: Aluko expecting to take charge due to travel",
+    "Arsenal v Ipswich": "",
     "Brentford v Crystal Palace": "",
     "Liverpool v Coventry": "",
     "Nott'm Forest v Fulham": "",
     "Sunderland v Hull": "",
     "Bournemouth v Aston Villa": "",
-    "Cambridge v Mansfield": "postponement risk: Mansfield Town hit with fresh injury blows",
+    "Cambridge v Mansfield": "",
     "Plymouth v Luton": "",
     "Stockport v Burton": "",
-    "Gillingham v Exeter": "crowd or protest: Priestfield rocking, Ainsworth wants it to stay that way",
+    "Gillingham v Exeter": "",
     "Northampton v Bristol Rvs": "",
     "Wealdstone v Aldershot": "",
     "Altrincham v Yeovil": "",
-    "Boston Utd v Eastleigh": "postponement risk: No recent match for Boston United, risk of postponement",
+    "Boston Utd v Eastleigh": "",
     "Carlisle v Solihull": "",
-    "Forest Green v Barrow": "postponement risk: Standing water prompts late pitch inspection",
+    "Forest Green v Barrow": "postponement risk: Snow causes match cancellation",
     "Fylde v Boreham Wood": "",
     "Halifax v Southend": "",
-    "Hornchurch v Hartlepool": "",
+    "Hornchurch v Hartlepool": "postponement risk: Hornchurch vs Hartlepool match postponed",
     "Sutton v Harrogate": "",
     "Tamworth v Gateshead": "",
     "Woking v Scunthorpe": "",
@@ -170,12 +170,12 @@
     "Clermont v Pau FC": "",
     "Dijon v Nantes": "",
     "Dunkerque v Boulogne": "",
-    "Grenoble v Sochaux": "postponement risk: Sochaux's 9-game winless run poses risk",
+    "Grenoble v Sochaux": "",
     "Montpellier v Guingamp": "",
     "Rodez v Red Star": "",
     "Cagliari v Genoa": "",
     "Fiorentina v Lazio": "",
-    "Torino v Venezia": "",
+    "Torino v Venezia": "postponement risk: Torino have 5 players out",
     "Roma v Frosinone": "",
     "Monza v Milan": "",
     "Sp Lisbon v Santa Clara": "",
@@ -192,7 +192,7 @@
     "East Fife v Hamilton": "",
     "Montrose v Cove Rangers": "",
     "Peterhead v Ross County": "",
-    "Queen of Sth v Alloa": "travel or congestion: Queen of South players missing due to flu.",
+    "Queen of Sth v Alloa": "",
     "Annan Athletic v Spartans": "",
     "Clyde v Stranraer": "",
     "Edinburgh City v Elgin": "",
@@ -205,7 +205,7 @@
     "Eibar v Sociedad B": "",
     "Girona v Sabadell": "",
     "Valladolid v Burgos": "",
-    "Granada v Almeria": "",
+    "Granada v Almeria": "travel or congestion: Fog at Malaga Airport diverts 25 flights, delays more than 90",
     "Chelsea v Newcastle": "",
     "Man City v Tottenham": "",
     "Le Mans v Lyon": "",
@@ -224,11 +224,11 @@
     "Villarreal v Sevilla": "",
     "Real Madrid v Getafe": "",
     "Malaga v Elche": "",
-    "Santander v Ath Bilbao": "postponement risk: Berenguer injury could affect the match",
+    "Santander v Ath Bilbao": "",
     "Celta v La Coruna": "",
     "Cordoba v Andorra": "",
     "Cadiz v Albacete": "",
-    "Las Palmas v Tenerife": "weather: Overcast skies, light rain possible in northern Tenerife.",
+    "Las Palmas v Tenerife": "",
     "Oviedo v Castellon": "",
     "Mallorca v Sp Gijon": "",
     "Annecy v St Etienne": "",
@@ -240,12 +240,12 @@
     "Eldense v Ceuta": ""
   },
   "Leeds": {
-    "mult": 0.94,
-    "note": "staff_change: Daniel Farke signs new contract with Leeds United"
+    "mult": 1.06,
+    "note": "key_player_returns: Farke on Hull City data defiance and Leeds United's big challenge"
   },
   "Everton": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Kiernan Dewsbury-Hall returns after hitting crossbar"
   },
   "Millwall": {
     "mult": 1.0,
@@ -265,15 +265,15 @@
   },
   "Bristol City": {
     "mult": 0.94,
-    "note": "staff_change: Ramsey appointed as Head Coach"
+    "note": "staff_change: Ramsey appointed Head Coach - Bristol City FC"
   },
   "West Ham": {
-    "mult": 1.06,
-    "note": "key_player_returns: Sou\u010dek and Taty star in victory over Saints"
+    "mult": 1.0,
+    "note": ""
   },
   "Derby": {
-    "mult": 1.06,
-    "note": "key_player_returns: John Eustace updates five players returning from injury"
+    "mult": 0.91,
+    "note": "staff_change: Turki Alalshikh expected, takeover attempt continues"
   },
   "Blackburn": {
     "mult": 1.0,
@@ -301,15 +301,15 @@
   },
   "Cardiff": {
     "mult": 1.06,
-    "note": "key_player_returns: Jack Moylan returns after 19 goals"
+    "note": "key_player_returns: Moylan returns for Cardiff City"
   },
   "Swansea": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Zeidane Inoussa returns to Swansea City"
   },
   "Charlton": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Steve Stacey RIP, Charlton Athletic Football Club"
   },
   "Watford": {
     "mult": 1.0,
@@ -332,16 +332,16 @@
     "note": ""
   },
   "Bolton": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Nathan Broome returns to Bolton Wanderers"
   },
   "Burnley": {
     "mult": 1.0,
     "note": ""
   },
   "Sheffield United": {
-    "mult": 1.06,
-    "note": "key_player_returns: Chris Wilder discusses key player returns"
+    "mult": 1.0,
+    "note": ""
   },
   "AFC Wimbledon": {
     "mult": 1.0,
@@ -361,15 +361,15 @@
   },
   "Blackpool": {
     "mult": 1.06,
-    "note": "key_player_returns: Theo Upton recalled from AFC Fylde"
+    "note": "key_player_returns: Taylor and Earl return from bench against Doncaster"
   },
   "Doncaster": {
     "mult": 1.0,
     "note": ""
   },
   "Bromley": {
-    "mult": 1.06,
-    "note": "key_player_returns: Tariqe Fosu joins Bromley"
+    "mult": 0.94,
+    "note": "staff_change: Byron Webster becomes set-piece coach"
   },
   "Stevenage": {
     "mult": 1.06,
@@ -381,11 +381,11 @@
   },
   "Oxford": {
     "mult": 0.94,
-    "note": "staff_change: Michael Appleton appointed as interim head coach"
+    "note": "staff_change: Michael Appleton returns as interim head coach"
   },
   "Reading": {
-    "mult": 0.94,
-    "note": "injury: Marriott out until March"
+    "mult": 1.0,
+    "note": ""
   },
   "Milton Keynes Dons": {
     "mult": 1.0,
@@ -396,20 +396,20 @@
     "note": ""
   },
   "Huddersfield": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Manager change ahead of Sheffield Wednesday v Huddersfield Town"
   },
   "Wigan": {
     "mult": 0.94,
     "note": "injury: Max Power facing long spell out with hamstring injury"
   },
   "Bradford": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Away day guide for Wigan Athletic"
   },
   "Wycombe": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Prediction: Key players return vs Leicester City"
   },
   "Leicester": {
     "mult": 1.0,
@@ -424,12 +424,12 @@
     "note": ""
   },
   "Colchester": {
-    "mult": 1.06,
-    "note": "key_player_returns: Colchester United trio named in Sky Bet League Two Team of the Week"
+    "mult": 1.0,
+    "note": ""
   },
   "Rotherham": {
     "mult": 0.94,
-    "note": "off_pitch_distraction: Alex Bruce issues candid statement following Rotherham United dismissal"
+    "note": "off_pitch_distraction: Music apology during medical emergency"
   },
   "Crewe": {
     "mult": 1.0,
@@ -448,8 +448,8 @@
     "note": ""
   },
   "Newport County": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Connor Smith returns for Newport County vs Barnet"
   },
   "Barnet": {
     "mult": 1.0,
@@ -457,19 +457,19 @@
   },
   "Port Vale": {
     "mult": 1.06,
-    "note": "key_player_returns: Connor Hall returns from injury, boosts squad morale"
+    "note": "key_player_returns: Connor Hall returns for Port Vale"
   },
   "Fleetwood Town": {
+    "mult": 0.94,
+    "note": "off_pitch_distraction: Harrison Neal contract terminated over non-football incident"
+  },
+  "Rochdale": {
     "mult": 1.0,
     "note": ""
   },
-  "Rochdale": {
-    "mult": 1.06,
-    "note": "key_player_returns: Henderson returns for Rochdale AFC"
-  },
   "Chesterfield": {
-    "mult": 1.06,
-    "note": "key_player_returns: Bonis scores first-half hat-trick in Boxing Day victory"
+    "mult": 1.0,
+    "note": ""
   },
   "Swindon": {
     "mult": 1.0,
@@ -488,8 +488,8 @@
     "note": ""
   },
   "York": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Jamal Blackman signed on free transfer"
   },
   "Salford": {
     "mult": 1.0,
@@ -500,12 +500,12 @@
     "note": ""
   },
   "Man United": {
-    "mult": 1.06,
-    "note": "key_player_returns: Rashford and Fernandes return vs Sunderland"
+    "mult": 1.0,
+    "note": ""
   },
   "Arsenal": {
     "mult": 0.94,
-    "note": "off_pitch_distraction: Scott amid Lewis-Skelly saga"
+    "note": "off_pitch_distraction: Lewis-Skelly saga may affect Scott"
   },
   "Ipswich": {
     "mult": 0.94,
@@ -520,24 +520,24 @@
     "note": ""
   },
   "Liverpool": {
-    "mult": 0.94,
-    "note": "suspension: Milos Kerkez suspended for Aston Villa v Liverpool"
+    "mult": 1.06,
+    "note": "key_player_returns: Andoni Iraola press conference | Every word after Hull City 1-1 Liverpool"
   },
   "Coventry": {
     "mult": 0.94,
-    "note": "injury: Jensen injured for Coventry City"
+    "note": "staff_change: Sakamoto signs new Coventry City contract"
   },
   "Nott'm Forest": {
     "mult": 0.94,
-    "note": "injury: Key player returns from injury for Nott'm Forest"
+    "note": "injury: Nottingham Forest injury, suspension list"
   },
   "Fulham": {
-    "mult": 1.06,
-    "note": "key_player_returns: Alvaro Arbeloa vows to turn form around"
-  },
-  "Sunderland": {
     "mult": 1.0,
     "note": ""
+  },
+  "Sunderland": {
+    "mult": 0.94,
+    "note": "staff_change: Tom Proctor signs first professional contract"
   },
   "Hull": {
     "mult": 1.0,
@@ -545,15 +545,15 @@
   },
   "Bournemouth": {
     "mult": 0.94,
-    "note": "staff_change: De Zerbi names four 'unbelievable' Tottenham stars vs Bournemouth but blasts Marmoush"
+    "note": "staff_change: Marco Rose press conference: Bournemouth vs Aston Villa"
   },
   "Aston Villa": {
     "mult": 1.0,
     "note": ""
   },
   "Cambridge": {
-    "mult": 0.94,
-    "note": "staff_change: Manager's bizarre comment suggests staff change"
+    "mult": 1.0,
+    "note": ""
   },
   "Mansfield": {
     "mult": 1.0,
@@ -568,8 +568,8 @@
     "note": ""
   },
   "Stockport": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Martin Drury returns after drama"
   },
   "Burton": {
     "mult": 1.0,
@@ -580,12 +580,12 @@
     "note": ""
   },
   "Exeter": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Kevin Nicholson departs Exeter City"
   },
   "Northampton": {
-    "mult": 0.91,
-    "note": "staff_change: Colin Calderwood leaves Northampton Town"
+    "mult": 0.94,
+    "note": "staff_change: Colin Calderwood parts company with Northampton Town"
   },
   "Bristol Rvs": {
     "mult": 1.0,
@@ -593,11 +593,11 @@
   },
   "Wealdstone": {
     "mult": 0.94,
-    "note": "staff_change: Frank Norris signed as a striker"
+    "note": "staff_change: Stevenage striker Frank Norris signed by Wealdstone"
   },
   "Aldershot": {
     "mult": 0.94,
-    "note": "staff_change: Tyrese Dyce departs Aldershot Town FC"
+    "note": "staff_change: Tyrese Dyce leaves Aldershot Town FC"
   },
   "Altrincham": {
     "mult": 1.0,
@@ -612,16 +612,16 @@
     "note": ""
   },
   "Eastleigh": {
-    "mult": 1.06,
-    "note": "key_player_returns: Akinyemi returns on loan until end of season"
+    "mult": 1.0,
+    "note": ""
   },
   "Carlisle": {
     "mult": 0.94,
     "note": "staff_change: Marc Tierney leaves Carlisle United"
   },
   "Solihull": {
-    "mult": 1.06,
-    "note": "key_player_returns: Kahrel Reddin joins Solihull Moors on loan"
+    "mult": 1.0,
+    "note": ""
   },
   "Forest Green": {
     "mult": 1.0,
@@ -633,7 +633,7 @@
   },
   "Fylde": {
     "mult": 0.94,
-    "note": "staff_change: Sean McGurk joins AFC Fylde - South Shields Football Club"
+    "note": "staff_change: Sean McGurk joins AFC Fylde from South Shields FC"
   },
   "Boreham Wood": {
     "mult": 1.0,
@@ -668,8 +668,8 @@
     "note": ""
   },
   "Gateshead": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Levi Amantchi returns from loan"
   },
   "Woking": {
     "mult": 1.0,
@@ -688,36 +688,36 @@
     "note": ""
   },
   "Brest": {
-    "mult": 1.06,
-    "note": "key_player_returns: Angel Gomes returns for Brest"
-  },
-  "Marseille": {
     "mult": 1.0,
     "note": ""
+  },
+  "Marseille": {
+    "mult": 1.06,
+    "note": "key_player_returns: Nayef Aguerd attracting Premier League interest"
   },
   "Lorient": {
     "mult": 1.0,
     "note": ""
   },
   "Auxerre": {
-    "mult": 1.06,
-    "note": "key_player_returns: Cameron Archer gets his career back on track at Auxerre"
+    "mult": 1.0,
+    "note": ""
   },
   "Monaco": {
     "mult": 1.0,
     "note": ""
   },
   "Nice": {
+    "mult": 1.06,
+    "note": "key_player_returns: Elye Wahi returns to OGC Nice"
+  },
+  "Toulouse": {
     "mult": 1.0,
     "note": ""
   },
-  "Toulouse": {
-    "mult": 0.94,
-    "note": "staff_change: Toulouse submit offer for Lorient\u2019s Montassar Talbi"
-  },
   "Angers": {
-    "mult": 1.06,
-    "note": "key_player_returns: Formose Mendy joins Angers on loan from Lorient"
+    "mult": 1.0,
+    "note": ""
   },
   "Troyes": {
     "mult": 1.0,
@@ -736,8 +736,8 @@
     "note": ""
   },
   "Dijon": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Bruno Ecuele Manga signs for Dijon FCO"
   },
   "Nantes": {
     "mult": 1.0,
@@ -756,8 +756,8 @@
     "note": ""
   },
   "Sochaux": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Hognon returns for Sochaux vs Grenoble"
   },
   "Montpellier": {
     "mult": 1.0,
@@ -768,20 +768,20 @@
     "note": ""
   },
   "Rodez": {
-    "mult": 1.06,
-    "note": "key_player_returns: Didier Santini returns to Rodez bench against Red Star"
+    "mult": 1.0,
+    "note": ""
   },
   "Red Star": {
     "mult": 1.0,
     "note": ""
   },
   "Cagliari": {
-    "mult": 0.91,
+    "mult": 0.94,
     "note": "off_pitch_distraction: Mina agent criticizes Cagliari over lack of respect"
   },
   "Genoa": {
     "mult": 1.06,
-    "note": "key_player_returns: Lorenzo Lucca returns on loan from Napoli"
+    "note": "key_player_returns: Terracciano returns for Genoa"
   },
   "Fiorentina": {
     "mult": 0.94,
@@ -792,24 +792,24 @@
     "note": ""
   },
   "Torino": {
-    "mult": 1.06,
-    "note": "key_player_returns: Kulenovic returns after five bench games"
+    "mult": 1.0,
+    "note": ""
   },
   "Venezia": {
     "mult": 1.0,
     "note": ""
   },
   "Roma": {
-    "mult": 0.94,
-    "note": "staff_change: Hermoso signs new Roma deal until 2028"
+    "mult": 1.0,
+    "note": ""
   },
   "Frosinone": {
-    "mult": 0.94,
-    "note": "injury: Wesley and Pellegrini fitness updates"
+    "mult": 1.06,
+    "note": "key_player_returns: Wesley and Pellegrini fitness updates"
   },
   "Monza": {
-    "mult": 1.06,
-    "note": "key_player_returns: No key players returning for Monza vs AC Milan"
+    "mult": 1.0,
+    "note": ""
   },
   "Milan": {
     "mult": 1.0,
@@ -820,23 +820,23 @@
     "note": ""
   },
   "Santa Clara": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Mikel Villanueva signs for CD Santa Clara"
   },
   "Dundee": {
-    "mult": 0.94,
-    "note": "staff_change: New manager shortlist for Dundee"
+    "mult": 1.06,
+    "note": "key_player_returns: New manager shortlist for Dundee"
   },
   "Dundee United": {
     "mult": 1.0,
     "note": ""
   },
   "Falkirk": {
-    "mult": 1.06,
-    "note": "key_player_returns: John McGlynn hails Finnish winger as outstanding player"
+    "mult": 0.94,
+    "note": "staff_change: Boss praises new Finnish winger"
   },
   "Hibernian": {
-    "mult": 0.91,
+    "mult": 0.94,
     "note": "staff_change: Malky Mackay leaves Hibernian amid restructure"
   },
   "Hearts": {
@@ -865,7 +865,7 @@
   },
   "Morton": {
     "mult": 1.06,
-    "note": "key_player_returns: Sandilands on Morton's readiness vs Livingston"
+    "note": "key_player_returns: Tyler Morton returns from injury"
   },
   "Livingston": {
     "mult": 1.0,
@@ -924,8 +924,8 @@
     "note": ""
   },
   "Ross County": {
-    "mult": 0.94,
-    "note": "staff_change: Ex-Ross County manager leaves role"
+    "mult": 1.06,
+    "note": "key_player_returns: Stuart Kettlewell on loan players winning fight for minutes"
   },
   "Queen of Sth": {
     "mult": 1.0,
@@ -956,8 +956,8 @@
     "note": ""
   },
   "Elgin": {
-    "mult": 0.91,
-    "note": "staff_change: Stefan Laird repairing a broken dressing room after Allan Hale sacking"
+    "mult": 1.0,
+    "note": ""
   },
   "Forfar": {
     "mult": 1.0,
@@ -977,11 +977,11 @@
   },
   "Vallecano": {
     "mult": 1.06,
-    "note": "key_player_returns: No specific key player return mentioned"
+    "note": "key_player_returns: No specific key player mentioned, but implies important players returning."
   },
   "Ath Madrid": {
     "mult": 1.06,
-    "note": "key_player_returns: Diego Simeone returns after 'astronomical' offer"
+    "note": "key_player_returns: Diego Simeone receives astronomical offer, but stays"
   },
   "Levante": {
     "mult": 1.06,
@@ -989,15 +989,15 @@
   },
   "Valencia": {
     "mult": 0.94,
-    "note": "staff_change: Ilias Akhomach joins Valencia"
+    "note": "staff_change: Ilias Akhomach joins Valencia, strengthens squad"
   },
   "Sociedad": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Juanmi signs for Real Sociedad"
   },
   "Osasuna": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Enrique Gonz\u00e1lez Cas\u00edn signs for CA Osasuna"
   },
   "Espanol": {
     "mult": 1.0,
@@ -1009,7 +1009,7 @@
   },
   "Eibar": {
     "mult": 0.94,
-    "note": "staff_change: Sergio Le\u00f3n signs for SD Eibar"
+    "note": "staff_change: Sergio Le\u00f3n signs for Eibar"
   },
   "Sociedad B": {
     "mult": 1.0,
@@ -1032,12 +1032,12 @@
     "note": ""
   },
   "Granada": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Pau Casades\u00fas returns to Granada training"
   },
   "Almeria": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.97,
+    "note": "off_pitch_distraction: Children's hospital visit, morale boost"
   },
   "Chelsea": {
     "mult": 1.0,
@@ -1060,8 +1060,8 @@
     "note": ""
   },
   "Lyon": {
-    "mult": 1.06,
-    "note": "key_player_returns: Tyler Morton returns to Lyon"
+    "mult": 1.0,
+    "note": ""
   },
   "Lille": {
     "mult": 1.06,
@@ -1089,19 +1089,19 @@
   },
   "Inter": {
     "mult": 0.94,
-    "note": "off_pitch_distraction: Donnarumma deal remains unlikely"
+    "note": "off_pitch_distraction: Donnarumma move gossip distracts Inter"
   },
   "Sassuolo": {
     "mult": 1.06,
-    "note": "key_player_returns: Chivu's press conference on key players for Inter vs. Sassuolo"
+    "note": "key_player_returns: Chivu's press conference on Saturday"
   },
   "Como": {
     "mult": 1.06,
-    "note": "key_player_returns: Matteo Albini and Riccardo Cassano extend their contracts"
+    "note": "key_player_returns: Matteo Albini and Riccardo Cassano extend their contracts with Como 1907"
   },
   "Lecce": {
-    "mult": 0.91,
-    "note": "staff_change: Calabro as new head coach for Lecce"
+    "mult": 0.94,
+    "note": "staff_change: Calabro appointed, no GPS needed"
   },
   "Udinese": {
     "mult": 1.0,
@@ -1112,20 +1112,20 @@
     "note": ""
   },
   "Parma": {
-    "mult": 0.91,
-    "note": "staff_change: Pep\u00edn Mach\u00edn signs for Parma"
+    "mult": 1.06,
+    "note": "key_player_returns: Leoni earns Premier League debut after 16 months"
   },
   "Napoli": {
-    "mult": 0.94,
-    "note": "staff_change: Napoli signs Lucca from Genoa"
+    "mult": 1.0,
+    "note": ""
   },
   "Bologna": {
     "mult": 1.0,
     "note": ""
   },
   "Juventus": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 1.06,
+    "note": "key_player_returns: Thuram targets mid-January return to training"
   },
   "Moreirense": {
     "mult": 1.0,
@@ -1137,7 +1137,7 @@
   },
   "Guimaraes": {
     "mult": 1.06,
-    "note": "key_player_returns: Bruno Guimaraes returns to face Rio Ave"
+    "note": "key_player_returns: Bruno Guimaraes returns to face Fulham"
   },
   "Rio Ave": {
     "mult": 1.0,
@@ -1148,8 +1148,8 @@
     "note": ""
   },
   "Celtic": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: David Haley leaves for new opportunity"
   },
   "St Mirren": {
     "mult": 1.0,
@@ -1164,24 +1164,24 @@
     "note": ""
   },
   "Sevilla": {
-    "mult": 0.91,
-    "note": "staff_change: Luuk de Jong signs for Sevilla FC"
+    "mult": 1.06,
+    "note": "key_player_returns: Timoth\u00e9e Kolodziejczak signs for Sevilla FC"
   },
   "Real Madrid": {
-    "mult": 0.94,
-    "note": "off_pitch_distraction: JJ Gabriel transfer signed from Manchester United"
+    "mult": 1.0,
+    "note": ""
   },
   "Getafe": {
-    "mult": 1.06,
-    "note": "key_player_returns: Rodrygo returns, impacts Getafe vs Real Madrid"
+    "mult": 1.0,
+    "note": ""
   },
   "Malaga": {
     "mult": 1.0,
     "note": ""
   },
   "Elche": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Guido Carrillo signs for Elche CF"
   },
   "Santander": {
     "mult": 1.06,
@@ -1189,7 +1189,7 @@
   },
   "Ath Bilbao": {
     "mult": 1.06,
-    "note": "key_player_returns: Kristof returns vs Sevilla FC"
+    "note": "key_player_returns: Pitarch joins Racing training, returns for Ath. Bilbao match"
   },
   "Celta": {
     "mult": 1.0,
@@ -1204,8 +1204,8 @@
     "note": ""
   },
   "Andorra": {
-    "mult": 0.94,
-    "note": "off_pitch_distraction: Drizners apologises for drink-driving, 2.8 g/l"
+    "mult": 1.0,
+    "note": ""
   },
   "Cadiz": {
     "mult": 1.0,
@@ -1216,16 +1216,16 @@
     "note": "injury: Higinio Mar\u00edn fractures foot but played"
   },
   "Las Palmas": {
-    "mult": 0.94,
-    "note": "off_pitch_distraction: McBurnie recalls Las Palmas as 'basically moving to Africa'"
+    "mult": 1.06,
+    "note": "key_player_returns: Kirian: Key is to be ourselves, maintain possession"
   },
   "Tenerife": {
-    "mult": 1.06,
-    "note": "key_player_returns: Jes\u00e9 returns to Tenerife after considering offer from Granada"
+    "mult": 1.0,
+    "note": ""
   },
   "Oviedo": {
     "mult": 0.94,
-    "note": "injury: Nacho Vidal injured, adductor muscle"
+    "note": "injury: Nacho Vidal injured at Oviedo"
   },
   "Castellon": {
     "mult": 1.0,
@@ -1233,15 +1233,15 @@
   },
   "Mallorca": {
     "mult": 0.94,
-    "note": "staff_change: Rodrigo Battaglia signs for RCD Mallorca"
+    "note": "staff_change: Alex Alegr\u00eda signs for RCD Mallorca"
   },
   "Sp Gijon": {
     "mult": 1.0,
     "note": ""
   },
   "Annecy": {
-    "mult": 1.06,
-    "note": "key_player_returns: Augustine Boakye back at Saint-\u00c9tienne training"
+    "mult": 1.0,
+    "note": ""
   },
   "St Etienne": {
     "mult": 1.0,
@@ -1264,8 +1264,8 @@
     "note": ""
   },
   "Estoril": {
-    "mult": 1.06,
-    "note": "key_player_returns: Estoril coach confident key players return before Alverca visit"
+    "mult": 0.94,
+    "note": "staff_change: Victor Andrade signs for GD Estoril Praia"
   },
   "Maritimo": {
     "mult": 1.0,
@@ -1276,20 +1276,20 @@
     "note": ""
   },
   "Alaves": {
-    "mult": 1.0,
-    "note": ""
+    "mult": 0.94,
+    "note": "staff_change: Coudet unveiled as Alaves manager instead of Elche"
   },
   "Leganes": {
     "mult": 0.94,
     "note": "injury: Team news and injuries for Leganes"
   },
   "Celta B": {
-    "mult": 0.94,
-    "note": "staff_change: Ferran Jutgl\u00e0 signs for Celta de Vigo"
+    "mult": 1.0,
+    "note": ""
   },
   "Eldense": {
     "mult": 1.06,
-    "note": "key_player_returns: Mart\u00edn Pino nears return to CD Eldense"
+    "note": "key_player_returns: Mart\u00edn Pino nears return after scoring 20 goals"
   },
   "Ceuta": {
     "mult": 1.0,
